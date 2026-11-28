@@ -6,7 +6,7 @@ invisible(lapply(packages, library, character.only = TRUE))
 
 dir.create("output", showWarnings = FALSE)
 
-#setwd('C:/Users/vomba/Desktop/Studijos/Data Mining/Group Project/Nutrient Project/Git')
+### DATA PREPARTION 
 
 # 1. Read the five files into one table ---------------------------------
 file_names <- paste0("FOOD-DATA-GROUP", 1:5, ".csv")
@@ -191,9 +191,9 @@ ggsave("output/fig3_correlations.png", width = 10, height = 6, dpi = 300)
 
 # 7. Save the cleaned dataset - for modelling  --------------
 write.csv(food100, "output/food_per100g_clean.csv", row.names = FALSE)
-cat("Done:", nrow(food100), "foods saved\n")   # 2198
+cat("Done:", nrow(food100), "foods saved\n")   
 
-##########
+########## MODEL A (Without categories)
 
 df <- step4
 
@@ -498,7 +498,7 @@ for (target in targets){
   
   
   RF <- train(reformulate(predictors, response = target), data = tr,
-                     method = 'rf', ntree = 50, #increase ntree???
+                     method = 'rf', ntree = 500,
                      preProcess = c('zv'),
                      trControl = ctr1, tuneGrid = tunegrid)
   
@@ -524,27 +524,7 @@ round(performance_table_RF,3)
 
 ### Category addition
 
-#approach (sentence-transformer embeddings + hierarchical clustering)
-
-py_install("sentence-transformers", pip = TRUE)
-
-st <- import("sentence_transformers")
-model <- st$SentenceTransformer('all-mpnet-base-v2')
-
-embeddings <- model$encode(df$food)
-
-dist_matrix <- proxy::dist(embeddings, method = "cosine")
-
-hc <- hclust(dist_matrix, method = "average")
-
-cluster_labels <- cutree(hc, h = 0.70)
-
-df$group <- cluster_labels
-
-df$group <- as.factor(df$group)
-
 # Food categories from keywords in the food name --------------------------
-# Rules are checked from top to bottom; the first match wins.
 df$category <- case_when(
   # 1. Fast food chains
   grepl("mcdonalds|burger king|taco bell|wendys|kfc|subway|pizza hut|dominos|starbucks|dunkin|arbys|dairy queen", df$food) ~ "Fast food",
