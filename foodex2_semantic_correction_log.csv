@@ -1,0 +1,177 @@
+food,old_category,new_category,reason
+baked potato with cheese sauce bacon,Composite dishes,Composite dishes,Prepared potato dish
+baked potato with sour cream,,Composite dishes,Prepared potato dish
+baked potato with cheese sauce,,Composite dishes,Prepared potato dish
+crispy chicken sandwich,Meat and meat products,Composite dishes,Prepared mixed dish
+ham cheese roll,,Composite dishes,Prepared mixed dish
+blueberry pancakes,,Composite dishes,Prepared mixed dish
+chimichanga with beef cheese,,Composite dishes,Prepared mixed dish
+egg cheese sandwich,,Composite dishes,Prepared mixed dish
+ham egg cheese sandwich,Composite dishes,Composite dishes,Prepared mixed dish
+fish sandwich with cheese,Milk and dairy products,Composite dishes,Prepared mixed dish
+kung pao chicken,Meat and meat products,Composite dishes,Prepared mixed dish
+frijoles with cheese,Milk and dairy products,Composite dishes,Prepared mixed dish
+sweet sour pork,Meat and meat products,Composite dishes,Prepared mixed dish
+sweet sour chicken,Meat and meat products,Composite dishes,Prepared mixed dish
+chicken chow mein,Meat and meat products,Composite dishes,Prepared mixed dish
+meat ravioli canned,Grains and grain-based products,Composite dishes,Prepared mixed dish
+pork blade roll raw,Meat and meat products,Meat and meat products,Standalone pork cut
+pork blade roll roasted,Meat and meat products,Meat and meat products,Standalone pork cut
+emu drums cooked,Milk and dairy products,Meat and meat products,Standalone meat product
+honey smoked ham cooked,Meat and meat products,Meat and meat products,Standalone meat product
+salt pork raw,Eggs and egg products,Meat and meat products,Standalone meat product
+turkey taco meat cooked,Composite dishes,Meat and meat products,Standalone meat product
+peppered loaf,,Meat and meat products,Likely luncheon-meat loaf; verify product identity
+salt mackerel,Fish and seafood,Fish and seafood,Standalone fish product
+quail egg,Eggs and egg products,Eggs and egg products,Standalone bird egg
+duck egg,Eggs and egg products,Eggs and egg products,Standalone bird egg
+cottonseed flour low fat,Grains and grain-based products,"Legumes, nuts, oilseeds and spices","Legume, nut or oilseed product"
+black turtle beans raw,"Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices","Legume, nut or oilseed product"
+cranberry beans canned,Fruit and vegetable juices and nectars (including concentrates),"Legumes, nuts, oilseeds and spices","Legume, nut or oilseed product"
+cranberry beans raw,"Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices","Legume, nut or oilseed product"
+studentenfutter alnatura,Grains and grain-based products,"Legumes, nuts, oilseeds and spices","Legume, nut or oilseed product"
+hickorynuts dried,Fruit and fruit products,"Legumes, nuts, oilseeds and spices","Legume, nut or oilseed product"
+soybean curd cheese,Milk and dairy products,"Legumes, nuts, oilseeds and spices","Legume, nut or oilseed product"
+sweet potato leaves cooked,"Starchy roots or tubers and products thereof, sugar plants",Vegetables and vegetable products,"Edible leaves or shoots, not the root"
+taro shoots raw,"Starchy roots or tubers and products thereof, sugar plants",Vegetables and vegetable products,"Edible leaves or shoots, not the root"
+taro shoots cooked,"Starchy roots or tubers and products thereof, sugar plants",Vegetables and vegetable products,"Edible leaves or shoots, not the root"
+sweet potato leaves raw,"Starchy roots or tubers and products thereof, sugar plants",Vegetables and vegetable products,"Edible leaves or shoots, not the root"
+taro leaves raw,"Starchy roots or tubers and products thereof, sugar plants",Vegetables and vegetable products,"Edible leaves or shoots, not the root"
+taro leaves cooked,"Starchy roots or tubers and products thereof, sugar plants",Vegetables and vegetable products,"Edible leaves or shoots, not the root"
+mustard spinach cooked,Vegetables and vegetable products,Vegetables and vegetable products,Leafy vegetable
+mustard spinach raw,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Leafy vegetable
+acorn squash raw,Vegetables and vegetable products,Vegetables and vegetable products,Standalone squash
+acorn squash cooked,Vegetables and vegetable products,Vegetables and vegetable products,Standalone squash
+spaghetti squash raw,Grains and grain-based products,Vegetables and vegetable products,Standalone squash
+spaghetti squash cooked,Composite dishes,Vegetables and vegetable products,Standalone squash
+peas onions cooked,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Simple vegetable mixture
+peas carrots cooked,Composite dishes,Vegetables and vegetable products,Simple vegetable mixture
+peas onions canned,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Simple vegetable mixture
+tomatoes in tomato juice canned,Fruit and vegetable juices and nectars (including concentrates),Vegetables and vegetable products,Canned tomato product
+jute cooked,Meat and meat products,Vegetables and vegetable products,"Vegetable, edible fungus or sprout"
+navy bean sprouts raw,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,"Vegetable, edible fungus or sprout"
+lambs quarters cooked,Meat and meat products,Vegetables and vegetable products,"Vegetable, edible fungus or sprout"
+pimento canned,Water and water-based beverages,Vegetables and vegetable products,"Vegetable, edible fungus or sprout"
+cloud ear fungus dried,,Vegetables and vegetable products,"Vegetable, edible fungus or sprout"
+truffles,"Sugar and similar, confectionery and water-based sweet desserts",Vegetables and vegetable products,"Vegetable, edible fungus or sprout"
+prairie turnips boiled,Composite dishes,"Starchy roots or tubers and products thereof, sugar plants",Edible root
+chicken flavored rice raw,Composite dishes,Grains and grain-based products,Grain-based product
+vegetable macaroni dry,Composite dishes,Grains and grain-based products,Grain-based product
+baked taco shell,Composite dishes,Grains and grain-based products,Grain-based product
+corn tostada shell,Composite dishes,Grains and grain-based products,Grain-based product
+cornnuts,Milk and dairy products,Grains and grain-based products,Grain-based product
+nacho cheese tortilla chips low fat,Composite dishes,Grains and grain-based products,Grain-based product
+taco flavor tortilla chips,Composite dishes,Grains and grain-based products,Grain-based product
+hominy canned,Fruit and fruit products,Grains and grain-based products,Grain-based product
+cottage fries,Composite dishes,"Starchy roots or tubers and products thereof, sugar plants",Potato-based product
+potato chips cheese,Composite dishes,"Starchy roots or tubers and products thereof, sugar plants",Potato-based product
+potato chips sour cream and onion,Composite dishes,"Starchy roots or tubers and products thereof, sugar plants",Potato-based product
+fruit salad canned,Composite dishes,Fruit and fruit products,Canned fruit mixture
+chocolate hazelnut spread,"Sugar and similar, confectionery and water-based sweet desserts","Sugar and similar, confectionery and water-based sweet desserts",Sweet or confectionery product
+orange marmalade,Fruit and fruit products,"Sugar and similar, confectionery and water-based sweet desserts",Sweet or confectionery product
+m ms milk chocolate mars,"Sugar and similar, confectionery and water-based sweet desserts","Sugar and similar, confectionery and water-based sweet desserts",Sweet or confectionery product
+m ms peanut chocolate mars,"Sugar and similar, confectionery and water-based sweet desserts","Sugar and similar, confectionery and water-based sweet desserts",Sweet or confectionery product
+milk chocolate,"Sugar and similar, confectionery and water-based sweet desserts","Sugar and similar, confectionery and water-based sweet desserts",Sweet or confectionery product
+lemon pudding,Milk and dairy products,"Sugar and similar, confectionery and water-based sweet desserts",Sweet or confectionery product
+blue cheese dressing light,Milk and dairy products,"Seasoning, sauces and condiments",Prepared salad dressing
+roquefort cheese dressing,Milk and dairy products,"Seasoning, sauces and condiments",Prepared salad dressing
+blue cheese dressing,Milk and dairy products,"Seasoning, sauces and condiments",Prepared salad dressing
+buttermilk dressing light,Milk and dairy products,"Seasoning, sauces and condiments",Prepared salad dressing
+chicken gravy,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+chili pepper sauce red,Vegetables and vegetable products,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+chili pepper sauce green,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+guava sauce cooked,,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+sweet sour dressing,Composite dishes,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+turkey gravy instant,Meat and meat products,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+cranberry sauce sweetened,Fruit and vegetable juices and nectars (including concentrates),"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+onion gravy dry,Vegetables and vegetable products,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+mushroom gravy,Vegetables and vegetable products,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+marinara pasta sauce,Grains and grain-based products,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+tomato sauce with mushrooms,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+pork gravy powder,Composite dishes,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+beef gravy,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+tomato sauce with onions,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+brown gravy dry,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+spanish tomato sauce,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+cheese sauce,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+tomato sauce with herbs cheese,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+gravy dry,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+cranberry orange relish,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+brown gravy instant,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+duck sauce,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+tomato chili sauce,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+turkey gravy dry,Meat and meat products,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+plum sauce,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+beef gravy instant,Composite dishes,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+sweet sour sauce,"Seasoning, sauces and condiments","Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+tomato paste canned,Vegetables and vegetable products,"Seasoning, sauces and condiments","Sauce, gravy, dressing or condiment product"
+margarine with yoghurt,Animal and vegetable fats and oils and primary derivatives thereof,Animal and vegetable fats and oils and primary derivatives thereof,Standalone fat or oil product
+lard vegetable oil,Animal and vegetable fats and oils and primary derivatives thereof,Animal and vegetable fats and oils and primary derivatives thereof,Standalone fat or oil product
+vegetable oil spread,Animal and vegetable fats and oils and primary derivatives thereof,Animal and vegetable fats and oils and primary derivatives thereof,Standalone fat or oil product
+vegetable oil spread fat free,Animal and vegetable fats and oils and primary derivatives thereof,Animal and vegetable fats and oils and primary derivatives thereof,Standalone fat or oil product
+nutmeg butter oil,Vegetables and vegetable products,Animal and vegetable fats and oils and primary derivatives thereof,Standalone fat or oil product
+beef tallow,Animal and vegetable fats and oils and primary derivatives thereof,Animal and vegetable fats and oils and primary derivatives thereof,Standalone fat or oil product
+mutton tallow,Meat and meat products,Animal and vegetable fats and oils and primary derivatives thereof,Standalone fat or oil product
+bacon meatless,Meat and meat products,"Products for non-standard diets, food imitates and food supplements",Plant-based meat analogue
+meatless chicken fried,Meat and meat products,"Products for non-standard diets, food imitates and food supplements",Plant-based meat analogue
+meatless meatloaf,Composite dishes,"Products for non-standard diets, food imitates and food supplements",Plant-based meat analogue
+meatless chicken,Meat and meat products,"Products for non-standard diets, food imitates and food supplements",Plant-based meat analogue
+profeel proteiinirahka valio,Composite dishes,Milk and dairy products,Quark/high-protein dairy product
+chicken broth,Composite dishes,"Seasoning, sauces and condiments",Broth/stock used as a culinary ingredient
+soy chips,Composite dishes,"Legumes, nuts, oilseeds and spices",Soy-based snack; verify product formulation
+meat extender,,"Products for non-standard diets, food imitates and food supplements",Likely meat-extender ingredient; verify product identity
+lemon chicken,Fruit and fruit products,Composite dishes,Recognizable prepared mixed meal
+enchirito with cheese beef beans,Animal and vegetable fats and oils and primary derivatives thereof,Composite dishes,Recognizable prepared mixed meal
+egg dinner roll,Grains and grain-based products,Composite dishes,Recognizable prepared mixed meal
+nachos with cinnamon sugar,Grains and grain-based products,Composite dishes,Recognizable prepared mixed meal
+chicken sandwich with cheese,Meat and meat products,Composite dishes,Recognizable prepared mixed meal
+biscuit with egg steak,Food products for young population,Composite dishes,Recognizable prepared mixed meal
+nachos with cheese jalapeno peppers,Vegetables and vegetable products,Composite dishes,Recognizable prepared mixed meal
+ham cheese sandwich,Meat and meat products,Composite dishes,Recognizable prepared mixed meal
+pasta with sliced franks in tomato sauce,Composite dishes,Composite dishes,Recognizable prepared mixed meal
+hotcakes sausage mcdonalds,Meat and meat products,Composite dishes,Recognizable prepared mixed meal
+roast beef sandwich with cheese,Meat and meat products,Composite dishes,Recognizable prepared mixed meal
+pasta marinara and ground beef sauce,Grains and grain-based products,Composite dishes,Recognizable prepared mixed meal
+sweet gefilte fish,Fish and seafood,Fish and seafood,Prepared fish product
+beef flavored rice cooked,Meat and meat products,Grains and grain-based products,Grain-based food or pasta product
+chicken flavored rice cooked,Meat and meat products,Grains and grain-based products,Grain-based food or pasta product
+vegetable macaroni cooked,Grains and grain-based products,Grains and grain-based products,Grain-based food or pasta product
+spinach egg noodles dry,Grains and grain-based products,Grains and grain-based products,Grain-based food or pasta product
+egg bread toasted,Grains and grain-based products,Grains and grain-based products,Grain-based food or pasta product
+egg bread,Grains and grain-based products,Grains and grain-based products,Grain-based food or pasta product
+cheese bread,Grains and grain-based products,Grains and grain-based products,Grain-based food or pasta product
+egg bagel,Grains and grain-based products,Grains and grain-based products,Grain-based food or pasta product
+chocolate cream pie,Grains and grain-based products,"Sugar and similar, confectionery and water-based sweet desserts",Sweet bakery or confectionery product
+warm cinnamon roll mcdonalds,Grains and grain-based products,"Sugar and similar, confectionery and water-based sweet desserts",Sweet bakery or confectionery product
+cinnamon toaster pastry,Grains and grain-based products,"Sugar and similar, confectionery and water-based sweet desserts",Sweet bakery or confectionery product
+peanut butter sandwich cookies,Grains and grain-based products,"Sugar and similar, confectionery and water-based sweet desserts",Sweet bakery or confectionery product
+chocolate covered graham crackers,Grains and grain-based products,"Sugar and similar, confectionery and water-based sweet desserts",Sweet bakery or confectionery product
+chocolate coffee beans,"Coffee, cocoa, tea and infusions","Sugar and similar, confectionery and water-based sweet desserts",Chocolate-coated confectionery
+chocolate yogurt,Milk and dairy products,Milk and dairy products,Yogurt-based dairy dessert
+chocolate powder for milk,"Sugar and similar, confectionery and water-based sweet desserts","Coffee, cocoa, tea and infusions",Cocoa-based drink powder
+amp energy sugar free pepsi,Water and water-based beverages,Water and water-based beverages,Non-alcoholic beverage
+lemon lime soda,Water and water-based beverages,Water and water-based beverages,Non-alcoholic beverage
+ice tea lemon flavor nestle,Water and water-based beverages,Water and water-based beverages,Non-alcoholic beverage
+cream soda,Water and water-based beverages,Water and water-based beverages,Non-alcoholic beverage
+cranberry apple juice,Fruit and vegetable juices and nectars (including concentrates),Fruit and vegetable juices and nectars (including concentrates),Fruit or vegetable juice
+pineapple orange juice,Fruit and vegetable juices and nectars (including concentrates),Fruit and vegetable juices and nectars (including concentrates),Fruit or vegetable juice
+tomato vegetable juice,Fruit and vegetable juices and nectars (including concentrates),Fruit and vegetable juices and nectars (including concentrates),Fruit or vegetable juice
+carrot juice,Fruit and vegetable juices and nectars (including concentrates),Fruit and vegetable juices and nectars (including concentrates),Fruit or vegetable juice
+safflower seed kernels dried,"Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Seed or soybean product
+woca seeds dried,"Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Seed or soybean product
+green soybean raw,"Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Seed or soybean product
+soybean raw,"Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Seed or soybean product
+vegetable oil,Animal and vegetable fats and oils and primary derivatives thereof,Animal and vegetable fats and oils and primary derivatives thereof,Standalone vegetable oil
+waxgourd cooked,Vegetables and vegetable products,Vegetables and vegetable products,Standalone vegetable
+mustard greens raw,Vegetables and vegetable products,Vegetables and vegetable products,Standalone vegetable
+tree fern cooked,Vegetables and vegetable products,Vegetables and vegetable products,Standalone vegetable
+corn dried,Grains and grain-based products,Grains and grain-based products,Dried cereal grain
+honey mustard dressing fat free,"Seasoning, sauces and condiments","Seasoning, sauces and condiments",Prepared salad dressing
+pickle pimiento loaf,Meat and meat products,Meat and meat products,Likely luncheon-meat loaf; verify product identity
+trail mix with chocolate chips,Grains and grain-based products,"Legumes, nuts, oilseeds and spices",Nut and dried-fruit snack mix
+beef empanada,Meat and meat products,Composite dishes,Prepared filled pastry
+sausage mcmuffin mcdonalds,Meat and meat products,Composite dishes,Prepared fast-food sandwich
+sausage mcgriddles mcdonalds,Meat and meat products,Composite dishes,Prepared fast-food sandwich
+original chicken sandwich burger king,Meat and meat products,Composite dishes,Prepared fast-food sandwich
+cheese tortellini,Milk and dairy products,Composite dishes,Prepared filled pasta dish
+cheese ravioli canned,Milk and dairy products,Composite dishes,Prepared filled pasta dish
