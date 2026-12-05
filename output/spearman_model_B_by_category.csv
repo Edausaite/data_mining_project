@@ -1,0 +1,1621 @@
+"Food_Category","macronutrient","mineral","rho","n_foods"
+"Alcoholic beverages","Fat","Calcium",0.0683184650196113,39
+"Alcoholic beverages","Saturated Fats","Calcium",0.138060231393798,39
+"Alcoholic beverages","Monounsaturated Fats","Calcium",0.136636930039223,39
+"Alcoholic beverages","Polyunsaturated Fats","Calcium",0.233638660998403,39
+"Alcoholic beverages","Carbohydrates","Calcium",0.146943899941779,39
+"Alcoholic beverages","Sugars","Calcium",0.73230329628102,39
+"Alcoholic beverages","Protein","Calcium",0.278022882212534,39
+"Alcoholic beverages","Dietary Fiber","Calcium",-0.0216254161159232,39
+"Alcoholic beverages","Water","Calcium",-0.0822355598162747,39
+"Alcoholic beverages","Fat","Copper",0.0555238816427025,39
+"Alcoholic beverages","Saturated Fats","Copper",0.0966526828595192,39
+"Alcoholic beverages","Monounsaturated Fats","Copper",0.0928825427479776,39
+"Alcoholic beverages","Polyunsaturated Fats","Copper",0.186705407576106,39
+"Alcoholic beverages","Carbohydrates","Copper",-0.0990242519640061,39
+"Alcoholic beverages","Sugars","Copper",0.473797328492427,39
+"Alcoholic beverages","Protein","Copper",0.0553917646675047,39
+"Alcoholic beverages","Dietary Fiber","Copper",0.0478530483374308,39
+"Alcoholic beverages","Water","Copper",0.169185178716338,39
+"Alcoholic beverages","Fat","Iron",0.167712484580403,39
+"Alcoholic beverages","Saturated Fats","Iron",0.181396139180059,39
+"Alcoholic beverages","Monounsaturated Fats","Iron",0.181045276241606,39
+"Alcoholic beverages","Polyunsaturated Fats","Iron",0.274749835470911,39
+"Alcoholic beverages","Carbohydrates","Iron",0.0667727185473325,39
+"Alcoholic beverages","Sugars","Iron",0.768636715552368,39
+"Alcoholic beverages","Protein","Iron",-0.0183131419241621,39
+"Alcoholic beverages","Dietary Fiber","Iron",-0.0270870202030065,39
+"Alcoholic beverages","Water","Iron",0.00187297243217091,39
+"Alcoholic beverages","Fat","Magnesium",0.133327916612036,39
+"Alcoholic beverages","Saturated Fats","Magnesium",0.0747338058904305,39
+"Alcoholic beverages","Monounsaturated Fats","Magnesium",0.0743829429519777,39
+"Alcoholic beverages","Polyunsaturated Fats","Magnesium",0.165342896156407,39
+"Alcoholic beverages","Carbohydrates","Magnesium",0.186214347103947,39
+"Alcoholic beverages","Sugars","Magnesium",0.64810229381047,39
+"Alcoholic beverages","Protein","Magnesium",0.34596393418176,39
+"Alcoholic beverages","Dietary Fiber","Magnesium",-0.0599372361938867,39
+"Alcoholic beverages","Water","Magnesium",-0.119429536263133,39
+"Alcoholic beverages","Fat","Manganese",0.0535517134658933,39
+"Alcoholic beverages","Saturated Fats","Manganese",0.0512388487647085,39
+"Alcoholic beverages","Monounsaturated Fats","Manganese",0.0487480713942018,39
+"Alcoholic beverages","Polyunsaturated Fats","Manganese",0.130856879678529,39
+"Alcoholic beverages","Carbohydrates","Manganese",-0.0214549268356057,39
+"Alcoholic beverages","Sugars","Manganese",0.550875304430327,39
+"Alcoholic beverages","Protein","Manganese",0.0686945873957729,39
+"Alcoholic beverages","Dietary Fiber","Manganese",0.0116894141167153,39
+"Alcoholic beverages","Water","Manganese",0.0819562270723335,39
+"Alcoholic beverages","Fat","Phosphorus",0.118245303498348,39
+"Alcoholic beverages","Saturated Fats","Phosphorus",0.0805439023829326,39
+"Alcoholic beverages","Monounsaturated Fats","Phosphorus",0.0808866423930728,39
+"Alcoholic beverages","Polyunsaturated Fats","Phosphorus",0.186890631194733,39
+"Alcoholic beverages","Carbohydrates","Phosphorus",0.0579076603876471,39
+"Alcoholic beverages","Sugars","Phosphorus",0.655543623693772,39
+"Alcoholic beverages","Protein","Phosphorus",0.252172625140002,39
+"Alcoholic beverages","Dietary Fiber","Phosphorus",-0.0912022803607505,39
+"Alcoholic beverages","Water","Phosphorus",0.0135606440955844,39
+"Alcoholic beverages","Fat","Potassium",0.149434644421101,39
+"Alcoholic beverages","Saturated Fats","Potassium",0.141208884177737,39
+"Alcoholic beverages","Monounsaturated Fats","Potassium",0.139495184127037,39
+"Alcoholic beverages","Polyunsaturated Fats","Potassium",0.235233995656403,39
+"Alcoholic beverages","Carbohydrates","Potassium",0.162744205401714,39
+"Alcoholic beverages","Sugars","Potassium",0.737374347997553,39
+"Alcoholic beverages","Protein","Potassium",0.274587969596891,39
+"Alcoholic beverages","Dietary Fiber","Potassium",-0.0377194616306808,39
+"Alcoholic beverages","Water","Potassium",-0.0907271664490288,39
+"Alcoholic beverages","Fat","Selenium",0.306202861587187,39
+"Alcoholic beverages","Saturated Fats","Selenium",0.44458300095832,39
+"Alcoholic beverages","Monounsaturated Fats","Selenium",0.44237480724495,39
+"Alcoholic beverages","Polyunsaturated Fats","Selenium",0.549936586576416,39
+"Alcoholic beverages","Carbohydrates","Selenium",0.387995061485233,39
+"Alcoholic beverages","Sugars","Selenium",0.780976893598384,39
+"Alcoholic beverages","Protein","Selenium",0.258515367176503,39
+"Alcoholic beverages","Dietary Fiber","Selenium",0.116068140009953,39
+"Alcoholic beverages","Water","Selenium",-0.325550025167342,39
+"Alcoholic beverages","Fat","Zinc",0.404194105097539,39
+"Alcoholic beverages","Saturated Fats","Zinc",0.337530146791522,39
+"Alcoholic beverages","Monounsaturated Fats","Zinc",0.3347232432839,39
+"Alcoholic beverages","Polyunsaturated Fats","Zinc",0.437058917018943,39
+"Alcoholic beverages","Carbohydrates","Zinc",0.230068376776948,39
+"Alcoholic beverages","Sugars","Zinc",0.722943928225374,39
+"Alcoholic beverages","Protein","Zinc",0.0805336964134837,39
+"Alcoholic beverages","Dietary Fiber","Zinc",0.0605135557726741,39
+"Alcoholic beverages","Water","Zinc",-0.160634929770893,39
+"Amphibians, reptiles, and terrestrial invertebrates","Fat","Calcium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Saturated Fats","Calcium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Monounsaturated Fats","Calcium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Polyunsaturated Fats","Calcium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Carbohydrates","Calcium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Sugars","Calcium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Protein","Calcium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Dietary Fiber","Calcium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Water","Calcium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Fat","Copper",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Saturated Fats","Copper",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Monounsaturated Fats","Copper",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Polyunsaturated Fats","Copper",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Carbohydrates","Copper",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Sugars","Copper",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Protein","Copper",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Dietary Fiber","Copper",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Water","Copper",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Fat","Iron",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Saturated Fats","Iron",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Monounsaturated Fats","Iron",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Polyunsaturated Fats","Iron",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Carbohydrates","Iron",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Sugars","Iron",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Protein","Iron",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Dietary Fiber","Iron",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Water","Iron",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Fat","Magnesium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Saturated Fats","Magnesium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Monounsaturated Fats","Magnesium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Polyunsaturated Fats","Magnesium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Carbohydrates","Magnesium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Sugars","Magnesium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Protein","Magnesium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Dietary Fiber","Magnesium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Water","Magnesium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Fat","Manganese",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Saturated Fats","Manganese",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Monounsaturated Fats","Manganese",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Polyunsaturated Fats","Manganese",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Carbohydrates","Manganese",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Sugars","Manganese",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Protein","Manganese",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Dietary Fiber","Manganese",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Water","Manganese",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Fat","Phosphorus",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Saturated Fats","Phosphorus",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Monounsaturated Fats","Phosphorus",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Polyunsaturated Fats","Phosphorus",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Carbohydrates","Phosphorus",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Sugars","Phosphorus",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Protein","Phosphorus",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Dietary Fiber","Phosphorus",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Water","Phosphorus",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Fat","Potassium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Saturated Fats","Potassium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Monounsaturated Fats","Potassium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Polyunsaturated Fats","Potassium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Carbohydrates","Potassium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Sugars","Potassium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Protein","Potassium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Dietary Fiber","Potassium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Water","Potassium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Fat","Selenium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Saturated Fats","Selenium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Monounsaturated Fats","Selenium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Polyunsaturated Fats","Selenium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Carbohydrates","Selenium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Sugars","Selenium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Protein","Selenium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Dietary Fiber","Selenium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Water","Selenium",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Fat","Zinc",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Saturated Fats","Zinc",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Monounsaturated Fats","Zinc",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Polyunsaturated Fats","Zinc",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Carbohydrates","Zinc",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Sugars","Zinc",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Protein","Zinc",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Dietary Fiber","Zinc",NA,1
+"Amphibians, reptiles, and terrestrial invertebrates","Water","Zinc",NA,1
+"Animal and vegetable fats and oils and primary derivatives thereof","Fat","Calcium",-0.718677175643516,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Saturated Fats","Calcium",-0.537600431751527,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Monounsaturated Fats","Calcium",-0.109813237501575,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Polyunsaturated Fats","Calcium",0.0576623977458664,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Carbohydrates","Calcium",0.735480464816662,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Sugars","Calcium",NA,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Protein","Calcium",0.775493903251525,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Dietary Fiber","Calcium",0.319076722358638,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Water","Calcium",0.699828171774495,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Fat","Copper",-0.802321130467389,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Saturated Fats","Copper",-0.382019097240152,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Monounsaturated Fats","Copper",-0.150081950805251,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Polyunsaturated Fats","Copper",-0.0539652831103784,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Carbohydrates","Copper",0.899903710097419,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Sugars","Copper",NA,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Protein","Copper",0.851709868621136,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Dietary Fiber","Copper",0.432194924577081,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Water","Copper",0.777428112099666,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Fat","Iron",-0.422822442094098,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Saturated Fats","Iron",-0.374048568524909,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Monounsaturated Fats","Iron",-0.0512026360255072,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Polyunsaturated Fats","Iron",0.0464564596516715,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Carbohydrates","Iron",0.489908170564109,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Sugars","Iron",NA,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Protein","Iron",0.450771055753262,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Dietary Fiber","Iron",0.383141165923098,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Water","Iron",0.386042972390362,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Fat","Magnesium",-0.738737396665258,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Saturated Fats","Magnesium",-0.392370666974209,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Monounsaturated Fats","Magnesium",-0.225601173658096,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Polyunsaturated Fats","Magnesium",-0.00543163100798055,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Carbohydrates","Magnesium",0.849452823981162,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Sugars","Magnesium",NA,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Protein","Magnesium",0.761861550233453,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Dietary Fiber","Magnesium",0.350905013298769,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Water","Magnesium",0.720599333611393,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Fat","Manganese",-0.498625361701607,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Saturated Fats","Manganese",-0.194555651639702,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Monounsaturated Fats","Manganese",-0.00350401922928024,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Polyunsaturated Fats","Manganese",0.0620038626994354,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Carbohydrates","Manganese",0.594740204318448,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Sugars","Manganese",NA,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Protein","Manganese",0.562889224258156,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Dietary Fiber","Manganese",0.536836722052104,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Water","Manganese",0.47180816909588,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Fat","Phosphorus",-0.824022736223866,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Saturated Fats","Phosphorus",-0.471669813580223,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Monounsaturated Fats","Phosphorus",-0.294142783227528,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Polyunsaturated Fats","Phosphorus",0.0245296741410811,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Carbohydrates","Phosphorus",0.791392147253779,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Sugars","Phosphorus",NA,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Protein","Phosphorus",0.867767242420748,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Dietary Fiber","Phosphorus",0.432194924577081,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Water","Phosphorus",0.791470327589151,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Fat","Potassium",-0.836732935759983,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Saturated Fats","Potassium",-0.443441299789308,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Monounsaturated Fats","Potassium",-0.127512356125298,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Polyunsaturated Fats","Potassium",-0.0662251658864253,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Carbohydrates","Potassium",0.945818876141838,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Sugars","Potassium",NA,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Protein","Potassium",0.858244365361803,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Dietary Fiber","Potassium",0.383141165923098,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Water","Potassium",0.818060281910394,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Fat","Selenium",-0.290737688884563,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Saturated Fats","Selenium",0.0441563229734677,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Monounsaturated Fats","Selenium",0.106596095817103,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Polyunsaturated Fats","Selenium",-0.102801634354894,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Carbohydrates","Selenium",0.3778464517259,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Sugars","Selenium",NA,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Protein","Selenium",0.346906179795804,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Dietary Fiber","Selenium",0.373259253043843,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Water","Selenium",0.271270071955959,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Fat","Zinc",-0.493835110522079,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Saturated Fats","Zinc",-0.336979801823841,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Monounsaturated Fats","Zinc",-0.137298188107007,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Polyunsaturated Fats","Zinc",0.124938223403644,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Carbohydrates","Zinc",0.439930330330674,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Sugars","Zinc",NA,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Protein","Zinc",0.566132858837485,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Dietary Fiber","Zinc",0.383141165923098,45
+"Animal and vegetable fats and oils and primary derivatives thereof","Water","Zinc",0.457055640818344,45
+"Coffee, cocoa, tea and infusions","Fat","Calcium",0.6221302010929,19
+"Coffee, cocoa, tea and infusions","Saturated Fats","Calcium",0.525066166138834,19
+"Coffee, cocoa, tea and infusions","Monounsaturated Fats","Calcium",0.268241905705591,19
+"Coffee, cocoa, tea and infusions","Polyunsaturated Fats","Calcium",0.445910462700819,19
+"Coffee, cocoa, tea and infusions","Carbohydrates","Calcium",0.583479789103691,19
+"Coffee, cocoa, tea and infusions","Sugars","Calcium",0.349835641253328,19
+"Coffee, cocoa, tea and infusions","Protein","Calcium",0.7529025765206,19
+"Coffee, cocoa, tea and infusions","Dietary Fiber","Calcium",0.620799496151494,19
+"Coffee, cocoa, tea and infusions","Water","Calcium",-0.573561759309097,19
+"Coffee, cocoa, tea and infusions","Fat","Copper",0.864020312538119,19
+"Coffee, cocoa, tea and infusions","Saturated Fats","Copper",0.783832493464467,19
+"Coffee, cocoa, tea and infusions","Monounsaturated Fats","Copper",0.561979032915404,19
+"Coffee, cocoa, tea and infusions","Polyunsaturated Fats","Copper",0.618630129371059,19
+"Coffee, cocoa, tea and infusions","Carbohydrates","Copper",0.493415466725491,19
+"Coffee, cocoa, tea and infusions","Sugars","Copper",0.310165164307337,19
+"Coffee, cocoa, tea and infusions","Protein","Copper",0.794721385266875,19
+"Coffee, cocoa, tea and infusions","Dietary Fiber","Copper",0.802682547942893,19
+"Coffee, cocoa, tea and infusions","Water","Copper",-0.491443662931122,19
+"Coffee, cocoa, tea and infusions","Fat","Iron",0.607078663969685,19
+"Coffee, cocoa, tea and infusions","Saturated Fats","Iron",0.501319455107429,19
+"Coffee, cocoa, tea and infusions","Monounsaturated Fats","Iron",0.641367324714752,19
+"Coffee, cocoa, tea and infusions","Polyunsaturated Fats","Iron",0.68513658864682,19
+"Coffee, cocoa, tea and infusions","Carbohydrates","Iron",0.259226713532513,19
+"Coffee, cocoa, tea and infusions","Sugars","Iron",0.0892389424092613,19
+"Coffee, cocoa, tea and infusions","Protein","Iron",0.597007454793982,19
+"Coffee, cocoa, tea and infusions","Dietary Fiber","Iron",0.486394376478172,19
+"Coffee, cocoa, tea and infusions","Water","Iron",-0.258234544007465,19
+"Coffee, cocoa, tea and infusions","Fat","Magnesium",0.741304650197328,19
+"Coffee, cocoa, tea and infusions","Saturated Fats","Magnesium",0.722637990942615,19
+"Coffee, cocoa, tea and infusions","Monounsaturated Fats","Magnesium",0.301523671779215,19
+"Coffee, cocoa, tea and infusions","Polyunsaturated Fats","Magnesium",0.730550085733958,19
+"Coffee, cocoa, tea and infusions","Carbohydrates","Magnesium",0.328502447138748,19
+"Coffee, cocoa, tea and infusions","Sugars","Magnesium",0.00189786722461061,19
+"Coffee, cocoa, tea and infusions","Protein","Magnesium",0.819860783610667,19
+"Coffee, cocoa, tea and infusions","Dietary Fiber","Magnesium",0.481618113511333,19
+"Coffee, cocoa, tea and infusions","Water","Magnesium",-0.357330992098332,19
+"Coffee, cocoa, tea and infusions","Fat","Manganese",0.570635639742212,19
+"Coffee, cocoa, tea and infusions","Saturated Fats","Manganese",0.670774647887324,19
+"Coffee, cocoa, tea and infusions","Monounsaturated Fats","Manganese",0.369737772531214,19
+"Coffee, cocoa, tea and infusions","Polyunsaturated Fats","Manganese",0.566901408450704,19
+"Coffee, cocoa, tea and infusions","Carbohydrates","Manganese",0.358839188919002,19
+"Coffee, cocoa, tea and infusions","Sugars","Manganese",0.0380074311792643,19
+"Coffee, cocoa, tea and infusions","Protein","Manganese",0.551432308214943,19
+"Coffee, cocoa, tea and infusions","Dietary Fiber","Manganese",0.376665469628103,19
+"Coffee, cocoa, tea and infusions","Water","Manganese",-0.331428859592903,19
+"Coffee, cocoa, tea and infusions","Fat","Phosphorus",0.860062036219462,19
+"Coffee, cocoa, tea and infusions","Saturated Fats","Phosphorus",0.713028169014085,19
+"Coffee, cocoa, tea and infusions","Monounsaturated Fats","Phosphorus",0.41618724144217,19
+"Coffee, cocoa, tea and infusions","Polyunsaturated Fats","Phosphorus",0.596830985915493,19
+"Coffee, cocoa, tea and infusions","Carbohydrates","Phosphorus",0.52682518177079,19
+"Coffee, cocoa, tea and infusions","Sugars","Phosphorus",0.273653504490703,19
+"Coffee, cocoa, tea and infusions","Protein","Phosphorus",0.941513040714259,19
+"Coffee, cocoa, tea and infusions","Dietary Fiber","Phosphorus",0.676170357876864,19
+"Coffee, cocoa, tea and infusions","Water","Phosphorus",-0.567912581689695,19
+"Coffee, cocoa, tea and infusions","Fat","Potassium",0.783248086739858,19
+"Coffee, cocoa, tea and infusions","Saturated Fats","Potassium",0.690989611777245,19
+"Coffee, cocoa, tea and infusions","Monounsaturated Fats","Potassium",0.390589125597076,19
+"Coffee, cocoa, tea and infusions","Polyunsaturated Fats","Potassium",0.628571975089988,19
+"Coffee, cocoa, tea and infusions","Carbohydrates","Potassium",0.480456787660147,19
+"Coffee, cocoa, tea and infusions","Sugars","Potassium",0.219203664442526,19
+"Coffee, cocoa, tea and infusions","Protein","Potassium",0.812777753082713,19
+"Coffee, cocoa, tea and infusions","Dietary Fiber","Potassium",0.562732743155346,19
+"Coffee, cocoa, tea and infusions","Water","Potassium",-0.482001755926251,19
+"Coffee, cocoa, tea and infusions","Fat","Selenium",0.569128787878788,19
+"Coffee, cocoa, tea and infusions","Saturated Fats","Selenium",0.596200116402663,19
+"Coffee, cocoa, tea and infusions","Monounsaturated Fats","Selenium",0.387341480427662,19
+"Coffee, cocoa, tea and infusions","Polyunsaturated Fats","Selenium",0.511289533209022,19
+"Coffee, cocoa, tea and infusions","Carbohydrates","Selenium",0.523154941828121,19
+"Coffee, cocoa, tea and infusions","Sugars","Selenium",0.424759404452158,19
+"Coffee, cocoa, tea and infusions","Protein","Selenium",0.731014780683621,19
+"Coffee, cocoa, tea and infusions","Dietary Fiber","Selenium",0.697629742963765,19
+"Coffee, cocoa, tea and infusions","Water","Selenium",-0.503321238510363,19
+"Coffee, cocoa, tea and infusions","Fat","Zinc",0.838868730850605,19
+"Coffee, cocoa, tea and infusions","Saturated Fats","Zinc",0.74901164024709,19
+"Coffee, cocoa, tea and infusions","Monounsaturated Fats","Zinc",0.42955526164239,19
+"Coffee, cocoa, tea and infusions","Polyunsaturated Fats","Zinc",0.484396025558858,19
+"Coffee, cocoa, tea and infusions","Carbohydrates","Zinc",0.613087454820443,19
+"Coffee, cocoa, tea and infusions","Sugars","Zinc",0.470671071703432,19
+"Coffee, cocoa, tea and infusions","Protein","Zinc",0.805694722554759,19
+"Coffee, cocoa, tea and infusions","Dietary Fiber","Zinc",0.774644713100333,19
+"Coffee, cocoa, tea and infusions","Water","Zinc",-0.590869183494293,19
+"Composite dishes","Fat","Calcium",0.501578082968189,214
+"Composite dishes","Saturated Fats","Calcium",0.606098964870048,214
+"Composite dishes","Monounsaturated Fats","Calcium",0.495928667734314,214
+"Composite dishes","Polyunsaturated Fats","Calcium",0.354070153952157,214
+"Composite dishes","Carbohydrates","Calcium",0.353353205153764,214
+"Composite dishes","Sugars","Calcium",0.129567424579851,214
+"Composite dishes","Protein","Calcium",0.557766266912549,214
+"Composite dishes","Dietary Fiber","Calcium",0.0918061983826513,214
+"Composite dishes","Water","Calcium",-0.487621142257122,214
+"Composite dishes","Fat","Copper",0.0332948442005528,214
+"Composite dishes","Saturated Fats","Copper",0.0783408578468812,214
+"Composite dishes","Monounsaturated Fats","Copper",0.0527015422753104,214
+"Composite dishes","Polyunsaturated Fats","Copper",-0.0205292547093042,214
+"Composite dishes","Carbohydrates","Copper",0.00598916654772729,214
+"Composite dishes","Sugars","Copper",-0.160967631728648,214
+"Composite dishes","Protein","Copper",0.0526957242803001,214
+"Composite dishes","Dietary Fiber","Copper",-0.128265466467544,214
+"Composite dishes","Water","Copper",-0.0134769385026516,214
+"Composite dishes","Fat","Iron",0.53522446094991,214
+"Composite dishes","Saturated Fats","Iron",0.521746623727087,214
+"Composite dishes","Monounsaturated Fats","Iron",0.544573838002482,214
+"Composite dishes","Polyunsaturated Fats","Iron",0.425548230445166,214
+"Composite dishes","Carbohydrates","Iron",0.557329861527283,214
+"Composite dishes","Sugars","Iron",0.126696889564722,214
+"Composite dishes","Protein","Iron",0.66665085046729,214
+"Composite dishes","Dietary Fiber","Iron",0.124269819665747,214
+"Composite dishes","Water","Iron",-0.653698592063127,214
+"Composite dishes","Fat","Magnesium",0.340976544071531,214
+"Composite dishes","Saturated Fats","Magnesium",0.412007325711582,214
+"Composite dishes","Monounsaturated Fats","Magnesium",0.359773828653194,214
+"Composite dishes","Polyunsaturated Fats","Magnesium",0.303398820306813,214
+"Composite dishes","Carbohydrates","Magnesium",0.400317054488398,214
+"Composite dishes","Sugars","Magnesium",-0.00782103434437886,214
+"Composite dishes","Protein","Magnesium",0.495053030282381,214
+"Composite dishes","Dietary Fiber","Magnesium",0.186549978988957,214
+"Composite dishes","Water","Magnesium",-0.418866023145728,214
+"Composite dishes","Fat","Manganese",0.100394355859212,214
+"Composite dishes","Saturated Fats","Manganese",0.108228026451637,214
+"Composite dishes","Monounsaturated Fats","Manganese",0.130704668504854,214
+"Composite dishes","Polyunsaturated Fats","Manganese",0.203748503241921,214
+"Composite dishes","Carbohydrates","Manganese",0.266726070640883,214
+"Composite dishes","Sugars","Manganese",0.132988263600879,214
+"Composite dishes","Protein","Manganese",0.0368251181919704,214
+"Composite dishes","Dietary Fiber","Manganese",0.154629157250252,214
+"Composite dishes","Water","Manganese",-0.199291327894581,214
+"Composite dishes","Fat","Phosphorus",0.546303482942122,214
+"Composite dishes","Saturated Fats","Phosphorus",0.544195647396301,214
+"Composite dishes","Monounsaturated Fats","Phosphorus",0.513805512150702,214
+"Composite dishes","Polyunsaturated Fats","Phosphorus",0.438904575135611,214
+"Composite dishes","Carbohydrates","Phosphorus",0.379810928393902,214
+"Composite dishes","Sugars","Phosphorus",0.0846369883115702,214
+"Composite dishes","Protein","Phosphorus",0.670630535368815,214
+"Composite dishes","Dietary Fiber","Phosphorus",0.094161274146012,214
+"Composite dishes","Water","Phosphorus",-0.540557043001663,214
+"Composite dishes","Fat","Potassium",0.119772142370633,214
+"Composite dishes","Saturated Fats","Potassium",0.213257218123559,214
+"Composite dishes","Monounsaturated Fats","Potassium",0.153193192640407,214
+"Composite dishes","Polyunsaturated Fats","Potassium",0.153956720152673,214
+"Composite dishes","Carbohydrates","Potassium",0.0731348531987343,214
+"Composite dishes","Sugars","Potassium",-0.0311094983474607,214
+"Composite dishes","Protein","Potassium",0.290307304097291,214
+"Composite dishes","Dietary Fiber","Potassium",0.0600502195817245,214
+"Composite dishes","Water","Potassium",-0.096123120050091,214
+"Composite dishes","Fat","Selenium",0.207197034608154,214
+"Composite dishes","Saturated Fats","Selenium",0.189657304361233,214
+"Composite dishes","Monounsaturated Fats","Selenium",0.203813421015236,214
+"Composite dishes","Polyunsaturated Fats","Selenium",0.201533891233445,214
+"Composite dishes","Carbohydrates","Selenium",0.230164957240035,214
+"Composite dishes","Sugars","Selenium",0.00456126801799384,214
+"Composite dishes","Protein","Selenium",0.0397947437822337,214
+"Composite dishes","Dietary Fiber","Selenium",0.00706066450352898,214
+"Composite dishes","Water","Selenium",-0.231530308527309,214
+"Composite dishes","Fat","Zinc",0.387295761704418,214
+"Composite dishes","Saturated Fats","Zinc",0.531879446516711,214
+"Composite dishes","Monounsaturated Fats","Zinc",0.434608746312499,214
+"Composite dishes","Polyunsaturated Fats","Zinc",0.203417002122595,214
+"Composite dishes","Carbohydrates","Zinc",0.127782551884651,214
+"Composite dishes","Sugars","Zinc",-0.140538119500199,214
+"Composite dishes","Protein","Zinc",0.587385289903922,214
+"Composite dishes","Dietary Fiber","Zinc",-0.0168188747790486,214
+"Composite dishes","Water","Zinc",-0.311954427074911,214
+"Eggs and egg products","Fat","Calcium",0.263736263736264,13
+"Eggs and egg products","Saturated Fats","Calcium",0.25967247145162,13
+"Eggs and egg products","Monounsaturated Fats","Calcium",0.314921933462603,13
+"Eggs and egg products","Polyunsaturated Fats","Calcium",0.0662993544131796,13
+"Eggs and egg products","Carbohydrates","Calcium",0.846153846153846,13
+"Eggs and egg products","Sugars","Calcium",0.0659340659340659,13
+"Eggs and egg products","Protein","Calcium",0.681318681318681,13
+"Eggs and egg products","Dietary Fiber","Calcium",NA,13
+"Eggs and egg products","Water","Calcium",-0.708791208791209,13
+"Eggs and egg products","Fat","Copper",0.148351648351648,13
+"Eggs and egg products","Saturated Fats","Copper",0.0331496772065898,13
+"Eggs and egg products","Monounsaturated Fats","Copper",-0.0110498924021966,13
+"Eggs and egg products","Polyunsaturated Fats","Copper",0.0110498924021966,13
+"Eggs and egg products","Carbohydrates","Copper",0.0494505494505495,13
+"Eggs and egg products","Sugars","Copper",-0.478021978021978,13
+"Eggs and egg products","Protein","Copper",0.472527472527473,13
+"Eggs and egg products","Dietary Fiber","Copper",NA,13
+"Eggs and egg products","Water","Copper",-0.28021978021978,13
+"Eggs and egg products","Fat","Iron",0.604395604395604,13
+"Eggs and egg products","Saturated Fats","Iron",0.58564429731642,13
+"Eggs and egg products","Monounsaturated Fats","Iron",0.734817844746074,13
+"Eggs and egg products","Polyunsaturated Fats","Iron",0.232047740446129,13
+"Eggs and egg products","Carbohydrates","Iron",0.450549450549451,13
+"Eggs and egg products","Sugars","Iron",0.406593406593407,13
+"Eggs and egg products","Protein","Iron",0.362637362637363,13
+"Eggs and egg products","Dietary Fiber","Iron",NA,13
+"Eggs and egg products","Water","Iron",-0.450549450549451,13
+"Eggs and egg products","Fat","Magnesium",-0.148351648351648,13
+"Eggs and egg products","Saturated Fats","Magnesium",-0.19337311703844,13
+"Eggs and egg products","Monounsaturated Fats","Magnesium",-0.0607744082120813,13
+"Eggs and egg products","Polyunsaturated Fats","Magnesium",-0.45304558849006,13
+"Eggs and egg products","Carbohydrates","Magnesium",0.505494505494506,13
+"Eggs and egg products","Sugars","Magnesium",0.203296703296703,13
+"Eggs and egg products","Protein","Magnesium",0.351648351648352,13
+"Eggs and egg products","Dietary Fiber","Magnesium",NA,13
+"Eggs and egg products","Water","Magnesium",-0.39010989010989,13
+"Eggs and egg products","Fat","Manganese",0.00549450549450549,13
+"Eggs and egg products","Saturated Fats","Manganese",-0.0773492468153762,13
+"Eggs and egg products","Monounsaturated Fats","Manganese",-0.121548816424163,13
+"Eggs and egg products","Polyunsaturated Fats","Manganese",-0.22652279424503,13
+"Eggs and egg products","Carbohydrates","Manganese",0.0714285714285714,13
+"Eggs and egg products","Sugars","Manganese",-0.175824175824176,13
+"Eggs and egg products","Protein","Manganese",0.478021978021978,13
+"Eggs and egg products","Dietary Fiber","Manganese",NA,13
+"Eggs and egg products","Water","Manganese",-0.351648351648352,13
+"Eggs and egg products","Fat","Phosphorus",0.835164835164835,13
+"Eggs and egg products","Saturated Fats","Phosphorus",0.834266876365843,13
+"Eggs and egg products","Monounsaturated Fats","Phosphorus",0.801117199159253,13
+"Eggs and egg products","Polyunsaturated Fats","Phosphorus",0.613269028321911,13
+"Eggs and egg products","Carbohydrates","Phosphorus",0.478021978021978,13
+"Eggs and egg products","Sugars","Phosphorus",0.104395604395604,13
+"Eggs and egg products","Protein","Phosphorus",0.67032967032967,13
+"Eggs and egg products","Dietary Fiber","Phosphorus",NA,13
+"Eggs and egg products","Water","Phosphorus",-0.703296703296703,13
+"Eggs and egg products","Fat","Potassium",-0.313186813186813,13
+"Eggs and egg products","Saturated Fats","Potassium",-0.331496772065898,13
+"Eggs and egg products","Monounsaturated Fats","Potassium",-0.220997848043932,13
+"Eggs and egg products","Polyunsaturated Fats","Potassium",-0.513819996702142,13
+"Eggs and egg products","Carbohydrates","Potassium",0.340659340659341,13
+"Eggs and egg products","Sugars","Potassium",0.17032967032967,13
+"Eggs and egg products","Protein","Potassium",0.197802197802198,13
+"Eggs and egg products","Dietary Fiber","Potassium",NA,13
+"Eggs and egg products","Water","Potassium",-0.21978021978022,13
+"Eggs and egg products","Fat","Selenium",0.203296703296703,13
+"Eggs and egg products","Saturated Fats","Selenium",0.138123655027457,13
+"Eggs and egg products","Monounsaturated Fats","Selenium",0.270722363853817,13
+"Eggs and egg products","Polyunsaturated Fats","Selenium",-0.0276247310054915,13
+"Eggs and egg products","Carbohydrates","Selenium",0.164835164835165,13
+"Eggs and egg products","Sugars","Selenium",-0.0824175824175824,13
+"Eggs and egg products","Protein","Selenium",0.406593406593407,13
+"Eggs and egg products","Dietary Fiber","Selenium",NA,13
+"Eggs and egg products","Water","Selenium",-0.39010989010989,13
+"Eggs and egg products","Fat","Zinc",0.84456751149692,13
+"Eggs and egg products","Saturated Fats","Zinc",0.865844244945035,13
+"Eggs and egg products","Monounsaturated Fats","Zinc",0.868610520487991,13
+"Eggs and egg products","Polyunsaturated Fats","Zinc",0.697101436824757,13
+"Eggs and egg products","Carbohydrates","Zinc",0.382393759277107,13
+"Eggs and egg products","Sugars","Zinc",0.220082739152292,13
+"Eggs and egg products","Protein","Zinc",0.478679957656235,13
+"Eggs and egg products","Dietary Fiber","Zinc",NA,13
+"Eggs and egg products","Water","Zinc",-0.552957882120133,13
+"Fish and seafood","Fat","Calcium",0.0131263199015453,183
+"Fish and seafood","Saturated Fats","Calcium",-0.072216853487047,183
+"Fish and seafood","Monounsaturated Fats","Calcium",-0.0813503662831186,183
+"Fish and seafood","Polyunsaturated Fats","Calcium",0.0304387014241221,183
+"Fish and seafood","Carbohydrates","Calcium",0.17142346144309,183
+"Fish and seafood","Sugars","Calcium",0.0028063415850865,183
+"Fish and seafood","Protein","Calcium",0.212999641662086,183
+"Fish and seafood","Dietary Fiber","Calcium",0.00246618791538545,183
+"Fish and seafood","Water","Calcium",-0.153576157805738,183
+"Fish and seafood","Fat","Copper",-0.0305654645203909,183
+"Fish and seafood","Saturated Fats","Copper",-0.0536205172133213,183
+"Fish and seafood","Monounsaturated Fats","Copper",-0.0851103204452213,183
+"Fish and seafood","Polyunsaturated Fats","Copper",-0.012694642246883,183
+"Fish and seafood","Carbohydrates","Copper",0.432892391800891,183
+"Fish and seafood","Sugars","Copper",-0.00420951855972058,183
+"Fish and seafood","Protein","Copper",0.0686394541505427,183
+"Fish and seafood","Dietary Fiber","Copper",-0.10825730437563,183
+"Fish and seafood","Water","Copper",-0.0941274607615043,183
+"Fish and seafood","Fat","Iron",0.103079016019101,183
+"Fish and seafood","Saturated Fats","Iron",0.107139203177335,183
+"Fish and seafood","Monounsaturated Fats","Iron",0.0818361310685308,183
+"Fish and seafood","Polyunsaturated Fats","Iron",0.125922724168088,183
+"Fish and seafood","Carbohydrates","Iron",0.435676285111201,183
+"Fish and seafood","Sugars","Iron",-0.0350793213310049,183
+"Fish and seafood","Protein","Iron",0.0913724121422048,183
+"Fish and seafood","Dietary Fiber","Iron",0.0609744597308142,183
+"Fish and seafood","Water","Iron",-0.285413082875185,183
+"Fish and seafood","Fat","Magnesium",-0.0116930207558862,183
+"Fish and seafood","Saturated Fats","Magnesium",-0.0541900501448669,183
+"Fish and seafood","Monounsaturated Fats","Magnesium",-0.098193658636433,183
+"Fish and seafood","Polyunsaturated Fats","Magnesium",0.0215863405323404,183
+"Fish and seafood","Carbohydrates","Magnesium",0.0314055742815733,183
+"Fish and seafood","Sugars","Magnesium",-0.120673219820873,183
+"Fish and seafood","Protein","Magnesium",0.449846408406978,183
+"Fish and seafood","Dietary Fiber","Magnesium",-0.105149748024811,183
+"Fish and seafood","Water","Magnesium",-0.296645316427731,183
+"Fish and seafood","Fat","Manganese",-0.0653321016682522,183
+"Fish and seafood","Saturated Fats","Manganese",-0.0498209387235465,183
+"Fish and seafood","Monounsaturated Fats","Manganese",-0.0639632085559387,183
+"Fish and seafood","Polyunsaturated Fats","Manganese",-0.0275629910720985,183
+"Fish and seafood","Carbohydrates","Manganese",0.30928109052495,183
+"Fish and seafood","Sugars","Manganese",0.0322729756245245,183
+"Fish and seafood","Protein","Manganese",-0.0372867897908806,183
+"Fish and seafood","Dietary Fiber","Manganese",0.0725709716613608,183
+"Fish and seafood","Water","Manganese",0.014666417331052,183
+"Fish and seafood","Fat","Phosphorus",0.217182976415311,183
+"Fish and seafood","Saturated Fats","Phosphorus",0.174708876248306,183
+"Fish and seafood","Monounsaturated Fats","Phosphorus",0.167556199454339,183
+"Fish and seafood","Polyunsaturated Fats","Phosphorus",0.194375102557648,183
+"Fish and seafood","Carbohydrates","Phosphorus",-0.119475860539907,183
+"Fish and seafood","Sugars","Phosphorus",-0.0715617104197059,183
+"Fish and seafood","Protein","Phosphorus",0.541206913770034,183
+"Fish and seafood","Dietary Fiber","Phosphorus",-0.0969080423804284,183
+"Fish and seafood","Water","Phosphorus",-0.421055774893394,183
+"Fish and seafood","Fat","Potassium",0.0145361730124743,183
+"Fish and seafood","Saturated Fats","Potassium",-0.0460354902521457,183
+"Fish and seafood","Monounsaturated Fats","Potassium",-0.0258302222171866,183
+"Fish and seafood","Polyunsaturated Fats","Potassium",-0.0588789665370326,183
+"Fish and seafood","Carbohydrates","Potassium",-0.368905896532466,183
+"Fish and seafood","Sugars","Potassium",-0.123479029743806,183
+"Fish and seafood","Protein","Potassium",0.543626184914426,183
+"Fish and seafood","Dietary Fiber","Potassium",-0.096467375574231,183
+"Fish and seafood","Water","Potassium",-0.287088333704597,183
+"Fish and seafood","Fat","Selenium",0.108999321997404,183
+"Fish and seafood","Saturated Fats","Selenium",0.132806912428958,183
+"Fish and seafood","Monounsaturated Fats","Selenium",0.0661524641968168,183
+"Fish and seafood","Polyunsaturated Fats","Selenium",0.083581873545946,183
+"Fish and seafood","Carbohydrates","Selenium",0.360205664559462,183
+"Fish and seafood","Sugars","Selenium",0.0715617454515024,183
+"Fish and seafood","Protein","Selenium",-0.0329690717914942,183
+"Fish and seafood","Dietary Fiber","Selenium",0.0679554933800183,183
+"Fish and seafood","Water","Selenium",-0.122720000939903,183
+"Fish and seafood","Fat","Zinc",0.00318393853791022,183
+"Fish and seafood","Saturated Fats","Zinc",-0.00215462270244391,183
+"Fish and seafood","Monounsaturated Fats","Zinc",-0.0084655442381107,183
+"Fish and seafood","Polyunsaturated Fats","Zinc",0.0629026764014216,183
+"Fish and seafood","Carbohydrates","Zinc",0.3609649549678,183
+"Fish and seafood","Sugars","Zinc",-0.075771705003961,183
+"Fish and seafood","Protein","Zinc",0.142773642017176,183
+"Fish and seafood","Dietary Fiber","Zinc",-0.068257403367054,183
+"Fish and seafood","Water","Zinc",-0.126576304908506,183
+"Fruit and fruit products","Fat","Calcium",0.377085565280208,92
+"Fruit and fruit products","Saturated Fats","Calcium",0.228524296103023,92
+"Fruit and fruit products","Monounsaturated Fats","Calcium",0.240323318460709,92
+"Fruit and fruit products","Polyunsaturated Fats","Calcium",0.353534758167852,92
+"Fruit and fruit products","Carbohydrates","Calcium",0.331717542497011,92
+"Fruit and fruit products","Sugars","Calcium",-0.0166592100548453,92
+"Fruit and fruit products","Protein","Calcium",0.487758263630723,92
+"Fruit and fruit products","Dietary Fiber","Calcium",0.4249794934226,92
+"Fruit and fruit products","Water","Calcium",-0.397661855552186,92
+"Fruit and fruit products","Fat","Copper",0.294957001059384,92
+"Fruit and fruit products","Saturated Fats","Copper",0.321533572501782,92
+"Fruit and fruit products","Monounsaturated Fats","Copper",0.352619729641245,92
+"Fruit and fruit products","Polyunsaturated Fats","Copper",0.42086220552352,92
+"Fruit and fruit products","Carbohydrates","Copper",0.23016559437658,92
+"Fruit and fruit products","Sugars","Copper",0.106350666149095,92
+"Fruit and fruit products","Protein","Copper",0.367017687516356,92
+"Fruit and fruit products","Dietary Fiber","Copper",0.335441842577954,92
+"Fruit and fruit products","Water","Copper",-0.2854136623951,92
+"Fruit and fruit products","Fat","Iron",0.381200823334603,92
+"Fruit and fruit products","Saturated Fats","Iron",0.246048904251831,92
+"Fruit and fruit products","Monounsaturated Fats","Iron",0.290645543697925,92
+"Fruit and fruit products","Polyunsaturated Fats","Iron",0.393437468581648,92
+"Fruit and fruit products","Carbohydrates","Iron",0.401969775500513,92
+"Fruit and fruit products","Sugars","Iron",-0.0274562641186931,92
+"Fruit and fruit products","Protein","Iron",0.686130656099256,92
+"Fruit and fruit products","Dietary Fiber","Iron",0.360482569267773,92
+"Fruit and fruit products","Water","Iron",-0.49340711036082,92
+"Fruit and fruit products","Fat","Magnesium",0.32117204694781,92
+"Fruit and fruit products","Saturated Fats","Magnesium",0.15826941077983,92
+"Fruit and fruit products","Monounsaturated Fats","Magnesium",0.193605767196397,92
+"Fruit and fruit products","Polyunsaturated Fats","Magnesium",0.254543670855042,92
+"Fruit and fruit products","Carbohydrates","Magnesium",0.250932520243334,92
+"Fruit and fruit products","Sugars","Magnesium",0.0167698699264814,92
+"Fruit and fruit products","Protein","Magnesium",0.587641421024391,92
+"Fruit and fruit products","Dietary Fiber","Magnesium",0.450442043681668,92
+"Fruit and fruit products","Water","Magnesium",-0.281913746637013,92
+"Fruit and fruit products","Fat","Manganese",0.234023450567176,92
+"Fruit and fruit products","Saturated Fats","Manganese",0.177850257109511,92
+"Fruit and fruit products","Monounsaturated Fats","Manganese",0.147281115409305,92
+"Fruit and fruit products","Polyunsaturated Fats","Manganese",0.331698971861969,92
+"Fruit and fruit products","Carbohydrates","Manganese",0.221401700882949,92
+"Fruit and fruit products","Sugars","Manganese",0.217760702353923,92
+"Fruit and fruit products","Protein","Manganese",0.277917804514891,92
+"Fruit and fruit products","Dietary Fiber","Manganese",0.323317428525029,92
+"Fruit and fruit products","Water","Manganese",-0.282904746591961,92
+"Fruit and fruit products","Fat","Phosphorus",0.379858820673335,92
+"Fruit and fruit products","Saturated Fats","Phosphorus",0.1188921192142,92
+"Fruit and fruit products","Monounsaturated Fats","Phosphorus",0.199098060306311,92
+"Fruit and fruit products","Polyunsaturated Fats","Phosphorus",0.267319496748004,92
+"Fruit and fruit products","Carbohydrates","Phosphorus",0.339924786575931,92
+"Fruit and fruit products","Sugars","Phosphorus",0.00804652674510064,92
+"Fruit and fruit products","Protein","Phosphorus",0.701812521275675,92
+"Fruit and fruit products","Dietary Fiber","Phosphorus",0.40353938238132,92
+"Fruit and fruit products","Water","Phosphorus",-0.38610092171905,92
+"Fruit and fruit products","Fat","Potassium",0.204892070959205,92
+"Fruit and fruit products","Saturated Fats","Potassium",0.1262561322947,92
+"Fruit and fruit products","Monounsaturated Fats","Potassium",0.262658602840376,92
+"Fruit and fruit products","Polyunsaturated Fats","Potassium",0.255588217781627,92
+"Fruit and fruit products","Carbohydrates","Potassium",0.346799115554038,92
+"Fruit and fruit products","Sugars","Potassium",0.0249259501386647,92
+"Fruit and fruit products","Protein","Potassium",0.549209701319394,92
+"Fruit and fruit products","Dietary Fiber","Potassium",0.396662452570376,92
+"Fruit and fruit products","Water","Potassium",-0.357518823332435,92
+"Fruit and fruit products","Fat","Selenium",-0.0597508265089947,92
+"Fruit and fruit products","Saturated Fats","Selenium",0.386182955093961,92
+"Fruit and fruit products","Monounsaturated Fats","Selenium",0.36820841080395,92
+"Fruit and fruit products","Polyunsaturated Fats","Selenium",0.471319413606155,92
+"Fruit and fruit products","Carbohydrates","Selenium",-0.0575663538933318,92
+"Fruit and fruit products","Sugars","Selenium",0.331907119850007,92
+"Fruit and fruit products","Protein","Selenium",-0.061793858451701,92
+"Fruit and fruit products","Dietary Fiber","Selenium",0.28304010896978,92
+"Fruit and fruit products","Water","Selenium",0.0558847814481812,92
+"Fruit and fruit products","Fat","Zinc",0.396287965695713,92
+"Fruit and fruit products","Saturated Fats","Zinc",0.2989484069033,92
+"Fruit and fruit products","Monounsaturated Fats","Zinc",0.369989786029257,92
+"Fruit and fruit products","Polyunsaturated Fats","Zinc",0.437276170715977,92
+"Fruit and fruit products","Carbohydrates","Zinc",0.24434879080335,92
+"Fruit and fruit products","Sugars","Zinc",0.140681497001668,92
+"Fruit and fruit products","Protein","Zinc",0.546276236647365,92
+"Fruit and fruit products","Dietary Fiber","Zinc",0.39228797317878,92
+"Fruit and fruit products","Water","Zinc",-0.334468215131763,92
+"Fruit and vegetable juices and nectars (including concentrates)","Fat","Calcium",0.355462498077446,29
+"Fruit and vegetable juices and nectars (including concentrates)","Saturated Fats","Calcium",0.351518445307361,29
+"Fruit and vegetable juices and nectars (including concentrates)","Monounsaturated Fats","Calcium",0.389890353785624,29
+"Fruit and vegetable juices and nectars (including concentrates)","Polyunsaturated Fats","Calcium",0.323951604792253,29
+"Fruit and vegetable juices and nectars (including concentrates)","Carbohydrates","Calcium",-0.213793103448276,29
+"Fruit and vegetable juices and nectars (including concentrates)","Sugars","Calcium",-0.230816604780711,29
+"Fruit and vegetable juices and nectars (including concentrates)","Protein","Calcium",0.320197044334975,29
+"Fruit and vegetable juices and nectars (including concentrates)","Dietary Fiber","Calcium",0.449070085928748,29
+"Fruit and vegetable juices and nectars (including concentrates)","Water","Calcium",0.0655172413793103,29
+"Fruit and vegetable juices and nectars (including concentrates)","Fat","Copper",0.137209016929409,29
+"Fruit and vegetable juices and nectars (including concentrates)","Saturated Fats","Copper",0.422762155545588,29
+"Fruit and vegetable juices and nectars (including concentrates)","Monounsaturated Fats","Copper",0.288201393828814,29
+"Fruit and vegetable juices and nectars (including concentrates)","Polyunsaturated Fats","Copper",0.436544540604194,29
+"Fruit and vegetable juices and nectars (including concentrates)","Carbohydrates","Copper",-0.366502463054187,29
+"Fruit and vegetable juices and nectars (including concentrates)","Sugars","Copper",-0.0529621878632369,29
+"Fruit and vegetable juices and nectars (including concentrates)","Protein","Copper",0.109852216748768,29
+"Fruit and vegetable juices and nectars (including concentrates)","Dietary Fiber","Copper",0.0633082896783808,29
+"Fruit and vegetable juices and nectars (including concentrates)","Water","Copper",0.216256157635468,29
+"Fruit and vegetable juices and nectars (including concentrates)","Fat","Iron",0.234018969628256,29
+"Fruit and vegetable juices and nectars (including concentrates)","Saturated Fats","Iron",0.329254785857915,29
+"Fruit and vegetable juices and nectars (including concentrates)","Monounsaturated Fats","Iron",0.174111341194344,29
+"Fruit and vegetable juices and nectars (including concentrates)","Polyunsaturated Fats","Iron",0.346173894755136,29
+"Fruit and vegetable juices and nectars (including concentrates)","Carbohydrates","Iron",-0.101477832512315,29
+"Fruit and vegetable juices and nectars (including concentrates)","Sugars","Iron",0.155930534499669,29
+"Fruit and vegetable juices and nectars (including concentrates)","Protein","Iron",0.407881773399015,29
+"Fruit and vegetable juices and nectars (including concentrates)","Dietary Fiber","Iron",0.497598230156923,29
+"Fruit and vegetable juices and nectars (including concentrates)","Water","Iron",-0.0793103448275862,29
+"Fruit and vegetable juices and nectars (including concentrates)","Fat","Magnesium",0.388964161097912,29
+"Fruit and vegetable juices and nectars (including concentrates)","Saturated Fats","Magnesium",0.41484618774134,29
+"Fruit and vegetable juices and nectars (including concentrates)","Monounsaturated Fats","Magnesium",0.39733100939222,29
+"Fruit and vegetable juices and nectars (including concentrates)","Polyunsaturated Fats","Magnesium",0.646915552252822,29
+"Fruit and vegetable juices and nectars (including concentrates)","Carbohydrates","Magnesium",-0.291625615763547,29
+"Fruit and vegetable juices and nectars (including concentrates)","Sugars","Magnesium",0.05246951634823,29
+"Fruit and vegetable juices and nectars (including concentrates)","Protein","Magnesium",0.626600985221675,29
+"Fruit and vegetable juices and nectars (including concentrates)","Dietary Fiber","Magnesium",0.435275283508556,29
+"Fruit and vegetable juices and nectars (including concentrates)","Water","Magnesium",0.0748768472906404,29
+"Fruit and vegetable juices and nectars (including concentrates)","Fat","Manganese",-0.069638418571777,29
+"Fruit and vegetable juices and nectars (including concentrates)","Saturated Fats","Manganese",0.0860509857830464,29
+"Fruit and vegetable juices and nectars (including concentrates)","Monounsaturated Fats","Manganese",-0.103929434644309,29
+"Fruit and vegetable juices and nectars (including concentrates)","Polyunsaturated Fats","Manganese",-0.195049504950495,29
+"Fruit and vegetable juices and nectars (including concentrates)","Carbohydrates","Manganese",0.225185871623883,29
+"Fruit and vegetable juices and nectars (including concentrates)","Sugars","Manganese",0.0281517011247609,29
+"Fruit and vegetable juices and nectars (including concentrates)","Protein","Manganese",0.00938274465099513,29
+"Fruit and vegetable juices and nectars (including concentrates)","Dietary Fiber","Manganese",-0.0493889493416858,29
+"Fruit and vegetable juices and nectars (including concentrates)","Water","Manganese",-0.374322128708121,29
+"Fruit and vegetable juices and nectars (including concentrates)","Fat","Phosphorus",0.278147326927815,29
+"Fruit and vegetable juices and nectars (including concentrates)","Saturated Fats","Phosphorus",0.264846479021576,29
+"Fruit and vegetable juices and nectars (including concentrates)","Monounsaturated Fats","Phosphorus",0.28922910278424,29
+"Fruit and vegetable juices and nectars (including concentrates)","Polyunsaturated Fats","Phosphorus",0.521300360301494,29
+"Fruit and vegetable juices and nectars (including concentrates)","Carbohydrates","Phosphorus",-0.258159873863592,29
+"Fruit and vegetable juices and nectars (including concentrates)","Sugars","Phosphorus",-0.0236511456023651,29
+"Fruit and vegetable juices and nectars (including concentrates)","Protein","Phosphorus",0.702303244642271,29
+"Fruit and vegetable juices and nectars (including concentrates)","Dietary Fiber","Phosphorus",0.456516383345652,29
+"Fruit and vegetable juices and nectars (including concentrates)","Water","Phosphorus",0.0391673854430449,29
+"Fruit and vegetable juices and nectars (including concentrates)","Fat","Potassium",0.271954676283784,29
+"Fruit and vegetable juices and nectars (including concentrates)","Saturated Fats","Potassium",0.332223273784508,29
+"Fruit and vegetable juices and nectars (including concentrates)","Monounsaturated Fats","Potassium",0.334333458589708,29
+"Fruit and vegetable juices and nectars (including concentrates)","Polyunsaturated Fats","Potassium",0.564939993723075,29
+"Fruit and vegetable juices and nectars (including concentrates)","Carbohydrates","Potassium",-0.141379310344828,29
+"Fruit and vegetable juices and nectars (including concentrates)","Sugars","Potassium",0.123906886024224,29
+"Fruit and vegetable juices and nectars (including concentrates)","Protein","Potassium",0.594581280788177,29
+"Fruit and vegetable juices and nectars (including concentrates)","Dietary Fiber","Potassium",0.402758963518104,29
+"Fruit and vegetable juices and nectars (including concentrates)","Water","Potassium",-0.00788177339901478,29
+"Fruit and vegetable juices and nectars (including concentrates)","Fat","Selenium",0.217344821878052,29
+"Fruit and vegetable juices and nectars (including concentrates)","Saturated Fats","Selenium",0.212173913043478,29
+"Fruit and vegetable juices and nectars (including concentrates)","Monounsaturated Fats","Selenium",0.279986011863757,29
+"Fruit and vegetable juices and nectars (including concentrates)","Polyunsaturated Fats","Selenium",0.115561266210085,29
+"Fruit and vegetable juices and nectars (including concentrates)","Carbohydrates","Selenium",-0.349044705368534,29
+"Fruit and vegetable juices and nectars (including concentrates)","Sugars","Selenium",-0.122217805358859,29
+"Fruit and vegetable juices and nectars (including concentrates)","Protein","Selenium",0.160545722029893,29
+"Fruit and vegetable juices and nectars (including concentrates)","Dietary Fiber","Selenium",0.0901789272334091,29
+"Fruit and vegetable juices and nectars (including concentrates)","Water","Selenium",0.186519991387579,29
+"Fruit and vegetable juices and nectars (including concentrates)","Fat","Zinc",0.329597243539586,29
+"Fruit and vegetable juices and nectars (including concentrates)","Saturated Fats","Zinc",0.20556778891655,29
+"Fruit and vegetable juices and nectars (including concentrates)","Monounsaturated Fats","Zinc",0.217763187419706,29
+"Fruit and vegetable juices and nectars (including concentrates)","Polyunsaturated Fats","Zinc",0.417285222636362,29
+"Fruit and vegetable juices and nectars (including concentrates)","Carbohydrates","Zinc",-0.432512315270936,29
+"Fruit and vegetable juices and nectars (including concentrates)","Sugars","Zinc",-0.137209016929409,29
+"Fruit and vegetable juices and nectars (including concentrates)","Protein","Zinc",0.525615763546798,29
+"Fruit and vegetable juices and nectars (including concentrates)","Dietary Fiber","Zinc",0.458430844713878,29
+"Fruit and vegetable juices and nectars (including concentrates)","Water","Zinc",0.233497536945813,29
+"Grains and grain-based products","Fat","Calcium",0.486768288899053,264
+"Grains and grain-based products","Saturated Fats","Calcium",0.485983077744479,264
+"Grains and grain-based products","Monounsaturated Fats","Calcium",0.457701121042376,264
+"Grains and grain-based products","Polyunsaturated Fats","Calcium",0.427231683732006,264
+"Grains and grain-based products","Carbohydrates","Calcium",-0.0663108279716623,264
+"Grains and grain-based products","Sugars","Calcium",0.214079591362047,264
+"Grains and grain-based products","Protein","Calcium",0.34263030836514,264
+"Grains and grain-based products","Dietary Fiber","Calcium",0.0908965569675791,264
+"Grains and grain-based products","Water","Calcium",-0.064929906641602,264
+"Grains and grain-based products","Fat","Copper",-0.0299164579498896,264
+"Grains and grain-based products","Saturated Fats","Copper",-0.063860323549678,264
+"Grains and grain-based products","Monounsaturated Fats","Copper",-0.0763749080016276,264
+"Grains and grain-based products","Polyunsaturated Fats","Copper",0.0489689313920443,264
+"Grains and grain-based products","Carbohydrates","Copper",0.298778364193312,264
+"Grains and grain-based products","Sugars","Copper",0.0381952231414068,264
+"Grains and grain-based products","Protein","Copper",0.368350280247732,264
+"Grains and grain-based products","Dietary Fiber","Copper",0.36226941260546,264
+"Grains and grain-based products","Water","Copper",-0.267324661460189,264
+"Grains and grain-based products","Fat","Iron",0.152388719734796,264
+"Grains and grain-based products","Saturated Fats","Iron",0.128940942862516,264
+"Grains and grain-based products","Monounsaturated Fats","Iron",0.0765617724082548,264
+"Grains and grain-based products","Polyunsaturated Fats","Iron",0.170077913645679,264
+"Grains and grain-based products","Carbohydrates","Iron",0.385568405809407,264
+"Grains and grain-based products","Sugars","Iron",0.159646156337444,264
+"Grains and grain-based products","Protein","Iron",0.606786565462286,264
+"Grains and grain-based products","Dietary Fiber","Iron",0.333039789566592,264
+"Grains and grain-based products","Water","Iron",-0.317862515912281,264
+"Grains and grain-based products","Fat","Magnesium",0.0313158616444048,264
+"Grains and grain-based products","Saturated Fats","Magnesium",-0.0596015724406028,264
+"Grains and grain-based products","Monounsaturated Fats","Magnesium",-0.0624760717447533,264
+"Grains and grain-based products","Polyunsaturated Fats","Magnesium",0.169374389421848,264
+"Grains and grain-based products","Carbohydrates","Magnesium",0.4455424154503,264
+"Grains and grain-based products","Sugars","Magnesium",0.00465523389732695,264
+"Grains and grain-based products","Protein","Magnesium",0.575169803433488,264
+"Grains and grain-based products","Dietary Fiber","Magnesium",0.721319474808208,264
+"Grains and grain-based products","Water","Magnesium",-0.418744714151696,264
+"Grains and grain-based products","Fat","Manganese",-0.178155195489766,264
+"Grains and grain-based products","Saturated Fats","Manganese",-0.225148428274372,264
+"Grains and grain-based products","Monounsaturated Fats","Manganese",-0.218945713267985,264
+"Grains and grain-based products","Polyunsaturated Fats","Manganese",-0.0931237498709973,264
+"Grains and grain-based products","Carbohydrates","Manganese",0.256208766130642,264
+"Grains and grain-based products","Sugars","Manganese",0.0579930549526668,264
+"Grains and grain-based products","Protein","Manganese",0.438145115984402,264
+"Grains and grain-based products","Dietary Fiber","Manganese",0.469459827781641,264
+"Grains and grain-based products","Water","Manganese",-0.167482817848378,264
+"Grains and grain-based products","Fat","Phosphorus",0.301447728995814,264
+"Grains and grain-based products","Saturated Fats","Phosphorus",0.235762829116095,264
+"Grains and grain-based products","Monounsaturated Fats","Phosphorus",0.203329610906773,264
+"Grains and grain-based products","Polyunsaturated Fats","Phosphorus",0.381256142156265,264
+"Grains and grain-based products","Carbohydrates","Phosphorus",0.36604364621692,264
+"Grains and grain-based products","Sugars","Phosphorus",0.0710200995189969,264
+"Grains and grain-based products","Protein","Phosphorus",0.628692858221845,264
+"Grains and grain-based products","Dietary Fiber","Phosphorus",0.562554189792467,264
+"Grains and grain-based products","Water","Phosphorus",-0.403725867511213,264
+"Grains and grain-based products","Fat","Potassium",0.24676954954297,264
+"Grains and grain-based products","Saturated Fats","Potassium",0.162388471523371,264
+"Grains and grain-based products","Monounsaturated Fats","Potassium",0.146210876518948,264
+"Grains and grain-based products","Polyunsaturated Fats","Potassium",0.334708255665309,264
+"Grains and grain-based products","Carbohydrates","Potassium",0.436012138661212,264
+"Grains and grain-based products","Sugars","Potassium",0.106342930455876,264
+"Grains and grain-based products","Protein","Potassium",0.657082314684663,264
+"Grains and grain-based products","Dietary Fiber","Potassium",0.660889677657613,264
+"Grains and grain-based products","Water","Potassium",-0.450964451710296,264
+"Grains and grain-based products","Fat","Selenium",0.165966141484819,264
+"Grains and grain-based products","Saturated Fats","Selenium",0.139843998706473,264
+"Grains and grain-based products","Monounsaturated Fats","Selenium",0.159734447876436,264
+"Grains and grain-based products","Polyunsaturated Fats","Selenium",0.163918033396368,264
+"Grains and grain-based products","Carbohydrates","Selenium",0.14465412381513,264
+"Grains and grain-based products","Sugars","Selenium",0.251464908999756,264
+"Grains and grain-based products","Protein","Selenium",0.128111074561541,264
+"Grains and grain-based products","Dietary Fiber","Selenium",0.211315508562333,264
+"Grains and grain-based products","Water","Selenium",-0.187800850455818,264
+"Grains and grain-based products","Fat","Zinc",0.0728608643694078,264
+"Grains and grain-based products","Saturated Fats","Zinc",0.000637707059220228,264
+"Grains and grain-based products","Monounsaturated Fats","Zinc",-0.0139393389000633,264
+"Grains and grain-based products","Polyunsaturated Fats","Zinc",0.162820934908567,264
+"Grains and grain-based products","Carbohydrates","Zinc",0.450542321164113,264
+"Grains and grain-based products","Sugars","Zinc",0.0728635205751433,264
+"Grains and grain-based products","Protein","Zinc",0.629527747297382,264
+"Grains and grain-based products","Dietary Fiber","Zinc",0.632673926403301,264
+"Grains and grain-based products","Water","Zinc",-0.416595141898587,264
+"Legumes, nuts, oilseeds and spices","Fat","Calcium",0.177557021873922,163
+"Legumes, nuts, oilseeds and spices","Saturated Fats","Calcium",0.12111307928431,163
+"Legumes, nuts, oilseeds and spices","Monounsaturated Fats","Calcium",0.135196471949131,163
+"Legumes, nuts, oilseeds and spices","Polyunsaturated Fats","Calcium",0.227062256331988,163
+"Legumes, nuts, oilseeds and spices","Carbohydrates","Calcium",0.117708917117616,163
+"Legumes, nuts, oilseeds and spices","Sugars","Calcium",-0.110289568046444,163
+"Legumes, nuts, oilseeds and spices","Protein","Calcium",0.529342000986472,163
+"Legumes, nuts, oilseeds and spices","Dietary Fiber","Calcium",0.330519699199806,163
+"Legumes, nuts, oilseeds and spices","Water","Calcium",-0.228331341681448,163
+"Legumes, nuts, oilseeds and spices","Fat","Copper",0.434964832469372,163
+"Legumes, nuts, oilseeds and spices","Saturated Fats","Copper",0.420222497631582,163
+"Legumes, nuts, oilseeds and spices","Monounsaturated Fats","Copper",0.374199519509622,163
+"Legumes, nuts, oilseeds and spices","Polyunsaturated Fats","Copper",0.480870239905505,163
+"Legumes, nuts, oilseeds and spices","Carbohydrates","Copper",0.251828688326793,163
+"Legumes, nuts, oilseeds and spices","Sugars","Copper",0.0479672479000676,163
+"Legumes, nuts, oilseeds and spices","Protein","Copper",0.584458013114651,163
+"Legumes, nuts, oilseeds and spices","Dietary Fiber","Copper",0.354968944299162,163
+"Legumes, nuts, oilseeds and spices","Water","Copper",-0.595910410602048,163
+"Legumes, nuts, oilseeds and spices","Fat","Iron",0.216121009754142,163
+"Legumes, nuts, oilseeds and spices","Saturated Fats","Iron",0.17483419026587,163
+"Legumes, nuts, oilseeds and spices","Monounsaturated Fats","Iron",0.108290977058708,163
+"Legumes, nuts, oilseeds and spices","Polyunsaturated Fats","Iron",0.238399291729711,163
+"Legumes, nuts, oilseeds and spices","Carbohydrates","Iron",0.235813517217823,163
+"Legumes, nuts, oilseeds and spices","Sugars","Iron",-0.0963951243685197,163
+"Legumes, nuts, oilseeds and spices","Protein","Iron",0.65713119916045,163
+"Legumes, nuts, oilseeds and spices","Dietary Fiber","Iron",0.478248097016304,163
+"Legumes, nuts, oilseeds and spices","Water","Iron",-0.351661217025387,163
+"Legumes, nuts, oilseeds and spices","Fat","Magnesium",0.414573809456283,163
+"Legumes, nuts, oilseeds and spices","Saturated Fats","Magnesium",0.355405490595652,163
+"Legumes, nuts, oilseeds and spices","Monounsaturated Fats","Magnesium",0.34090654031618,163
+"Legumes, nuts, oilseeds and spices","Polyunsaturated Fats","Magnesium",0.4493970261487,163
+"Legumes, nuts, oilseeds and spices","Carbohydrates","Magnesium",0.193590264928653,163
+"Legumes, nuts, oilseeds and spices","Sugars","Magnesium",-0.064371282199277,163
+"Legumes, nuts, oilseeds and spices","Protein","Magnesium",0.747154879312115,163
+"Legumes, nuts, oilseeds and spices","Dietary Fiber","Magnesium",0.355259465019669,163
+"Legumes, nuts, oilseeds and spices","Water","Magnesium",-0.611028173473203,163
+"Legumes, nuts, oilseeds and spices","Fat","Manganese",0.64445494366429,163
+"Legumes, nuts, oilseeds and spices","Saturated Fats","Manganese",0.537604329527406,163
+"Legumes, nuts, oilseeds and spices","Monounsaturated Fats","Manganese",0.554514714685133,163
+"Legumes, nuts, oilseeds and spices","Polyunsaturated Fats","Manganese",0.589556028345624,163
+"Legumes, nuts, oilseeds and spices","Carbohydrates","Manganese",0.0342416785860937,163
+"Legumes, nuts, oilseeds and spices","Sugars","Manganese",0.0698565927324184,163
+"Legumes, nuts, oilseeds and spices","Protein","Manganese",0.613805979274385,163
+"Legumes, nuts, oilseeds and spices","Dietary Fiber","Manganese",0.37986128958469,163
+"Legumes, nuts, oilseeds and spices","Water","Manganese",-0.706785304140851,163
+"Legumes, nuts, oilseeds and spices","Fat","Phosphorus",0.424842052760328,163
+"Legumes, nuts, oilseeds and spices","Saturated Fats","Phosphorus",0.359267125822808,163
+"Legumes, nuts, oilseeds and spices","Monounsaturated Fats","Phosphorus",0.348751549183126,163
+"Legumes, nuts, oilseeds and spices","Polyunsaturated Fats","Phosphorus",0.480805480531953,163
+"Legumes, nuts, oilseeds and spices","Carbohydrates","Phosphorus",0.104565084564405,163
+"Legumes, nuts, oilseeds and spices","Sugars","Phosphorus",-0.0315909346807105,163
+"Legumes, nuts, oilseeds and spices","Protein","Phosphorus",0.762605098780278,163
+"Legumes, nuts, oilseeds and spices","Dietary Fiber","Phosphorus",0.358665534782291,163
+"Legumes, nuts, oilseeds and spices","Water","Phosphorus",-0.585678064731221,163
+"Legumes, nuts, oilseeds and spices","Fat","Potassium",0.12437513855033,163
+"Legumes, nuts, oilseeds and spices","Saturated Fats","Potassium",0.0924668969371526,163
+"Legumes, nuts, oilseeds and spices","Monounsaturated Fats","Potassium",0.0536809954087616,163
+"Legumes, nuts, oilseeds and spices","Polyunsaturated Fats","Potassium",0.141776543443317,163
+"Legumes, nuts, oilseeds and spices","Carbohydrates","Potassium",0.438386113964615,163
+"Legumes, nuts, oilseeds and spices","Sugars","Potassium",-0.100037471539232,163
+"Legumes, nuts, oilseeds and spices","Protein","Potassium",0.58966569982266,163
+"Legumes, nuts, oilseeds and spices","Dietary Fiber","Potassium",0.490907847090029,163
+"Legumes, nuts, oilseeds and spices","Water","Potassium",-0.357257260031378,163
+"Legumes, nuts, oilseeds and spices","Fat","Selenium",0.3304045198337,163
+"Legumes, nuts, oilseeds and spices","Saturated Fats","Selenium",0.271074212311523,163
+"Legumes, nuts, oilseeds and spices","Monounsaturated Fats","Selenium",0.245089051022068,163
+"Legumes, nuts, oilseeds and spices","Polyunsaturated Fats","Selenium",0.222123311327826,163
+"Legumes, nuts, oilseeds and spices","Carbohydrates","Selenium",-0.00273448604293275,163
+"Legumes, nuts, oilseeds and spices","Sugars","Selenium",0.382892293629619,163
+"Legumes, nuts, oilseeds and spices","Protein","Selenium",0.203762948976082,163
+"Legumes, nuts, oilseeds and spices","Dietary Fiber","Selenium",0.502842659894207,163
+"Legumes, nuts, oilseeds and spices","Water","Selenium",-0.338819031207895,163
+"Legumes, nuts, oilseeds and spices","Fat","Zinc",0.380872615727367,163
+"Legumes, nuts, oilseeds and spices","Saturated Fats","Zinc",0.3309539709769,163
+"Legumes, nuts, oilseeds and spices","Monounsaturated Fats","Zinc",0.323879762615993,163
+"Legumes, nuts, oilseeds and spices","Polyunsaturated Fats","Zinc",0.435042843405086,163
+"Legumes, nuts, oilseeds and spices","Carbohydrates","Zinc",0.122088721767126,163
+"Legumes, nuts, oilseeds and spices","Sugars","Zinc",0.0236484903493553,163
+"Legumes, nuts, oilseeds and spices","Protein","Zinc",0.724541660173713,163
+"Legumes, nuts, oilseeds and spices","Dietary Fiber","Zinc",0.400714230853751,163
+"Legumes, nuts, oilseeds and spices","Water","Zinc",-0.575172390860686,163
+"Major isolated ingredients, additives, flavours, baking and processing aids","Fat","Calcium",0.357142857142857,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Saturated Fats","Calcium",-0.0238095238095238,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Monounsaturated Fats","Calcium",0.452380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Polyunsaturated Fats","Calcium",0.380952380952381,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Carbohydrates","Calcium",-0.0476190476190476,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Sugars","Calcium",-0.577350269189626,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Protein","Calcium",0.714285714285714,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Dietary Fiber","Calcium",-0.0718575757147955,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Water","Calcium",-0.714285714285714,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Fat","Copper",0.452380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Saturated Fats","Copper",0.619047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Monounsaturated Fats","Copper",0.19047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Polyunsaturated Fats","Copper",0.690476190476191,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Carbohydrates","Copper",-0.619047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Sugars","Copper",0.577350269189626,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Protein","Copper",0.452380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Dietary Fiber","Copper",-0.658694444052292,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Water","Copper",0.119047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Fat","Iron",0.619047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Saturated Fats","Iron",-0.119047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Monounsaturated Fats","Iron",0.452380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Polyunsaturated Fats","Iron",0.428571428571429,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Carbohydrates","Iron",0.0714285714285714,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Sugars","Iron",-0.577350269189626,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Protein","Iron",0.523809523809524,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Dietary Fiber","Iron",0.167667676667856,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Water","Iron",-0.761904761904762,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Fat","Magnesium",0.404761904761905,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Saturated Fats","Magnesium",-0.0476190476190476,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Monounsaturated Fats","Magnesium",0.523809523809524,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Polyunsaturated Fats","Magnesium",0.261904761904762,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Carbohydrates","Magnesium",0.0952380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Sugars","Magnesium",-0.577350269189626,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Protein","Magnesium",0.5,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Dietary Fiber","Magnesium",-0.0958101009530607,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Water","Magnesium",-0.547619047619048,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Fat","Manganese",0.19047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Saturated Fats","Manganese",0.357142857142857,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Monounsaturated Fats","Manganese",0.0238095238095238,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Polyunsaturated Fats","Manganese",0.428571428571429,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Carbohydrates","Manganese",-0.452380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Sugars","Manganese",0.577350269189626,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Protein","Manganese",0.380952380952381,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Dietary Fiber","Manganese",-0.335335353335713,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Water","Manganese",-0.0952380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Fat","Phosphorus",0.357142857142857,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Saturated Fats","Phosphorus",-0.0714285714285714,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Monounsaturated Fats","Phosphorus",0.476190476190476,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Polyunsaturated Fats","Phosphorus",0.333333333333333,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Carbohydrates","Phosphorus",-0.0238095238095238,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Sugars","Phosphorus",-0.577350269189626,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Protein","Phosphorus",0.642857142857143,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Dietary Fiber","Phosphorus",0.0479050504765304,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Water","Phosphorus",-0.761904761904762,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Fat","Potassium",0.619047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Saturated Fats","Potassium",0.19047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Monounsaturated Fats","Potassium",0.690476190476191,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Polyunsaturated Fats","Potassium",0.404761904761905,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Carbohydrates","Potassium",-0.0952380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Sugars","Potassium",-0.412393049421161,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Protein","Potassium",0.523809523809524,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Dietary Fiber","Potassium",0,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Water","Potassium",-0.30952380952381,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Fat","Selenium",-0.119047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Saturated Fats","Selenium",0.666666666666667,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Monounsaturated Fats","Selenium",0.238095238095238,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Polyunsaturated Fats","Selenium",0.142857142857143,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Carbohydrates","Selenium",-0.642857142857143,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Sugars","Selenium",0.577350269189626,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Protein","Selenium",0.0952380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Dietary Fiber","Selenium",-0.37126414119311,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Water","Selenium",0.666666666666667,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Fat","Zinc",0.547619047619048,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Saturated Fats","Zinc",0.19047619047619,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Monounsaturated Fats","Zinc",0.571428571428572,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Polyunsaturated Fats","Zinc",0.261904761904762,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Carbohydrates","Zinc",-0.0952380952380952,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Sugars","Zinc",-0.0824786098842323,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Protein","Zinc",0.261904761904762,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Dietary Fiber","Zinc",0.203596464525254,8
+"Major isolated ingredients, additives, flavours, baking and processing aids","Water","Zinc",-0.119047619047619,8
+"Meat and meat products","Fat","Calcium",0.0779689860300452,280
+"Meat and meat products","Saturated Fats","Calcium",0.0641061156506911,280
+"Meat and meat products","Monounsaturated Fats","Calcium",0.0849944684667617,280
+"Meat and meat products","Polyunsaturated Fats","Calcium",0.198388138745971,280
+"Meat and meat products","Carbohydrates","Calcium",0.142465649562103,280
+"Meat and meat products","Sugars","Calcium",0.0716731410804957,280
+"Meat and meat products","Protein","Calcium",0.0712988267666137,280
+"Meat and meat products","Dietary Fiber","Calcium",0.234682022051334,280
+"Meat and meat products","Water","Calcium",-0.107263073744137,280
+"Meat and meat products","Fat","Copper",-0.0505300775342859,280
+"Meat and meat products","Saturated Fats","Copper",-0.0542071862364235,280
+"Meat and meat products","Monounsaturated Fats","Copper",-0.0798657251783456,280
+"Meat and meat products","Polyunsaturated Fats","Copper",0.0126334457157527,280
+"Meat and meat products","Carbohydrates","Copper",0.00372115619621683,280
+"Meat and meat products","Sugars","Copper",-0.175474792331119,280
+"Meat and meat products","Protein","Copper",0.289663881740734,280
+"Meat and meat products","Dietary Fiber","Copper",-0.198914705951675,280
+"Meat and meat products","Water","Copper",-0.0217191708288823,280
+"Meat and meat products","Fat","Iron",-0.200858801976691,280
+"Meat and meat products","Saturated Fats","Iron",-0.13693142946818,280
+"Meat and meat products","Monounsaturated Fats","Iron",-0.173641875968592,280
+"Meat and meat products","Polyunsaturated Fats","Iron",-0.248469075660745,280
+"Meat and meat products","Carbohydrates","Iron",-0.15948207388238,280
+"Meat and meat products","Sugars","Iron",-0.15364538249413,280
+"Meat and meat products","Protein","Iron",0.423050767408123,280
+"Meat and meat products","Dietary Fiber","Iron",-0.10137707196364,280
+"Meat and meat products","Water","Iron",0.0503883538552101,280
+"Meat and meat products","Fat","Magnesium",-0.267064428456189,280
+"Meat and meat products","Saturated Fats","Magnesium",-0.217161076473453,280
+"Meat and meat products","Monounsaturated Fats","Magnesium",-0.207140209804884,280
+"Meat and meat products","Polyunsaturated Fats","Magnesium",-0.117340292256133,280
+"Meat and meat products","Carbohydrates","Magnesium",-0.165484504734022,280
+"Meat and meat products","Sugars","Magnesium",-0.220339621587326,280
+"Meat and meat products","Protein","Magnesium",0.582481653819067,280
+"Meat and meat products","Dietary Fiber","Magnesium",-0.0493311464681428,280
+"Meat and meat products","Water","Magnesium",0.0548272687526202,280
+"Meat and meat products","Fat","Manganese",0.0173314579317002,280
+"Meat and meat products","Saturated Fats","Manganese",-0.047676713459185,280
+"Meat and meat products","Monounsaturated Fats","Manganese",0.00529183160219985,280
+"Meat and meat products","Polyunsaturated Fats","Manganese",0.162759326358409,280
+"Meat and meat products","Carbohydrates","Manganese",0.27141768642889,280
+"Meat and meat products","Sugars","Manganese",0.075607836128096,280
+"Meat and meat products","Protein","Manganese",0.134286468723606,280
+"Meat and meat products","Dietary Fiber","Manganese",0.099373452618161,280
+"Meat and meat products","Water","Manganese",-0.108950795173688,280
+"Meat and meat products","Fat","Phosphorus",-0.349930354280672,280
+"Meat and meat products","Saturated Fats","Phosphorus",-0.339024727727777,280
+"Meat and meat products","Monounsaturated Fats","Phosphorus",-0.331097534934846,280
+"Meat and meat products","Polyunsaturated Fats","Phosphorus",-0.156758089513255,280
+"Meat and meat products","Carbohydrates","Phosphorus",-0.152248307549374,280
+"Meat and meat products","Sugars","Phosphorus",-0.212707300775384,280
+"Meat and meat products","Protein","Phosphorus",0.562398951005969,280
+"Meat and meat products","Dietary Fiber","Phosphorus",-0.162594495804532,280
+"Meat and meat products","Water","Phosphorus",0.161197198982521,280
+"Meat and meat products","Fat","Potassium",-0.140855730375541,280
+"Meat and meat products","Saturated Fats","Potassium",-0.101965884376074,280
+"Meat and meat products","Monounsaturated Fats","Potassium",-0.0659042516905652,280
+"Meat and meat products","Polyunsaturated Fats","Potassium",-0.181487027109429,280
+"Meat and meat products","Carbohydrates","Potassium",-0.147760929657152,280
+"Meat and meat products","Sugars","Potassium",-0.0778914882865882,280
+"Meat and meat products","Protein","Potassium",0.383046306450041,280
+"Meat and meat products","Dietary Fiber","Potassium",-0.123585913187973,280
+"Meat and meat products","Water","Potassium",0.0916782092508933,280
+"Meat and meat products","Fat","Selenium",0.0590736042033892,280
+"Meat and meat products","Saturated Fats","Selenium",0.0606918152052903,280
+"Meat and meat products","Monounsaturated Fats","Selenium",0.116647127434041,280
+"Meat and meat products","Polyunsaturated Fats","Selenium",0.148038021988046,280
+"Meat and meat products","Carbohydrates","Selenium",0.149560505440292,280
+"Meat and meat products","Sugars","Selenium",0.0174363253197901,280
+"Meat and meat products","Protein","Selenium",0.144850822319415,280
+"Meat and meat products","Dietary Fiber","Selenium",-0.00911735030890102,280
+"Meat and meat products","Water","Selenium",-0.123416723888194,280
+"Meat and meat products","Fat","Zinc",-0.105155139966164,280
+"Meat and meat products","Saturated Fats","Zinc",0.02639331618385,280
+"Meat and meat products","Monounsaturated Fats","Zinc",-0.0346653473770588,280
+"Meat and meat products","Polyunsaturated Fats","Zinc",-0.316058552102808,280
+"Meat and meat products","Carbohydrates","Zinc",-0.38385956021622,280
+"Meat and meat products","Sugars","Zinc",-0.268057391190273,280
+"Meat and meat products","Protein","Zinc",0.617266236232014,280
+"Meat and meat products","Dietary Fiber","Zinc",-0.289684225795883,280
+"Meat and meat products","Water","Zinc",-0.00404755771165964,280
+"Milk and dairy products","Fat","Calcium",0.529226895489426,69
+"Milk and dairy products","Saturated Fats","Calcium",0.50784805118039,69
+"Milk and dairy products","Monounsaturated Fats","Calcium",0.355784168838678,69
+"Milk and dairy products","Polyunsaturated Fats","Calcium",0.287849716610584,69
+"Milk and dairy products","Carbohydrates","Calcium",-0.525448357496463,69
+"Milk and dairy products","Sugars","Calcium",-0.367174798584589,69
+"Milk and dairy products","Protein","Calcium",0.658060636978553,69
+"Milk and dairy products","Dietary Fiber","Calcium",-0.276226659723957,69
+"Milk and dairy products","Water","Calcium",-0.292494380379758,69
+"Milk and dairy products","Fat","Copper",0.149542275064236,69
+"Milk and dairy products","Saturated Fats","Copper",0.124709925136047,69
+"Milk and dairy products","Monounsaturated Fats","Copper",0.0413507048473077,69
+"Milk and dairy products","Polyunsaturated Fats","Copper",0.0778283356427423,69
+"Milk and dairy products","Carbohydrates","Copper",-0.183268318172602,69
+"Milk and dairy products","Sugars","Copper",-0.263042940388041,69
+"Milk and dairy products","Protein","Copper",0.161376969201571,69
+"Milk and dairy products","Dietary Fiber","Copper",-0.059029422313525,69
+"Milk and dairy products","Water","Copper",-0.0555931212193205,69
+"Milk and dairy products","Fat","Iron",0.293861295605932,69
+"Milk and dairy products","Saturated Fats","Iron",0.300713551908147,69
+"Milk and dairy products","Monounsaturated Fats","Iron",0.197947980058392,69
+"Milk and dairy products","Polyunsaturated Fats","Iron",0.283557952441229,69
+"Milk and dairy products","Carbohydrates","Iron",-0.158310191211695,69
+"Milk and dairy products","Sugars","Iron",-0.232593830452675,69
+"Milk and dairy products","Protein","Iron",0.115698404241604,69
+"Milk and dairy products","Dietary Fiber","Iron",0.161272959084422,69
+"Milk and dairy products","Water","Iron",-0.14335188282441,69
+"Milk and dairy products","Fat","Magnesium",0.358485225603747,69
+"Milk and dairy products","Saturated Fats","Magnesium",0.363345670581096,69
+"Milk and dairy products","Monounsaturated Fats","Magnesium",0.187784936211311,69
+"Milk and dairy products","Polyunsaturated Fats","Magnesium",0.171571628627617,69
+"Milk and dairy products","Carbohydrates","Magnesium",-0.276398256948555,69
+"Milk and dairy products","Sugars","Magnesium",-0.217611595505134,69
+"Milk and dairy products","Protein","Magnesium",0.410071357094579,69
+"Milk and dairy products","Dietary Fiber","Magnesium",-0.0343191179849008,69
+"Milk and dairy products","Water","Magnesium",-0.243331901800197,69
+"Milk and dairy products","Fat","Manganese",0.274777611400968,69
+"Milk and dairy products","Saturated Fats","Manganese",0.221997855225205,69
+"Milk and dairy products","Monounsaturated Fats","Manganese",0.17474006867367,69
+"Milk and dairy products","Polyunsaturated Fats","Manganese",0.173853848982205,69
+"Milk and dairy products","Carbohydrates","Manganese",-0.275779051615345,69
+"Milk and dairy products","Sugars","Manganese",-0.305966474494892,69
+"Milk and dairy products","Protein","Manganese",0.160131268062424,69
+"Milk and dairy products","Dietary Fiber","Manganese",-0.183667314175873,69
+"Milk and dairy products","Water","Manganese",-0.0827132166103771,69
+"Milk and dairy products","Fat","Phosphorus",0.473130269823834,69
+"Milk and dairy products","Saturated Fats","Phosphorus",0.455515563914508,69
+"Milk and dairy products","Monounsaturated Fats","Phosphorus",0.29775065642372,69
+"Milk and dairy products","Polyunsaturated Fats","Phosphorus",0.261754655963053,69
+"Milk and dairy products","Carbohydrates","Phosphorus",-0.496066956138382,69
+"Milk and dairy products","Sugars","Phosphorus",-0.373921369679013,69
+"Milk and dairy products","Protein","Phosphorus",0.612600276995139,69
+"Milk and dairy products","Dietary Fiber","Phosphorus",-0.23993759120361,69
+"Milk and dairy products","Water","Phosphorus",-0.245636798918109,69
+"Milk and dairy products","Fat","Potassium",-0.377068205084812,69
+"Milk and dairy products","Saturated Fats","Potassium",-0.337892287673403,69
+"Milk and dairy products","Monounsaturated Fats","Potassium",-0.446028052244634,69
+"Milk and dairy products","Polyunsaturated Fats","Potassium",-0.371284732181906,69
+"Milk and dairy products","Carbohydrates","Potassium",0.293208357853735,69
+"Milk and dairy products","Sugars","Potassium",0.321045851767978,69
+"Milk and dairy products","Protein","Potassium",-0.534446695852446,69
+"Milk and dairy products","Dietary Fiber","Potassium",0.178996582324726,69
+"Milk and dairy products","Water","Potassium",0.52310419505286,69
+"Milk and dairy products","Fat","Selenium",0.205847960950423,69
+"Milk and dairy products","Saturated Fats","Selenium",0.181067258264985,69
+"Milk and dairy products","Monounsaturated Fats","Selenium",0.0720577512453408,69
+"Milk and dairy products","Polyunsaturated Fats","Selenium",0.11389721701033,69
+"Milk and dairy products","Carbohydrates","Selenium",-0.292846517885729,69
+"Milk and dairy products","Sugars","Selenium",-0.131978348544824,69
+"Milk and dairy products","Protein","Selenium",0.164559051835421,69
+"Milk and dairy products","Dietary Fiber","Selenium",-0.07157263219413,69
+"Milk and dairy products","Water","Selenium",0.00250402107620447,69
+"Milk and dairy products","Fat","Zinc",0.479461322859803,69
+"Milk and dairy products","Saturated Fats","Zinc",0.460238284190322,69
+"Milk and dairy products","Monounsaturated Fats","Zinc",0.327358115745012,69
+"Milk and dairy products","Polyunsaturated Fats","Zinc",0.337231827729852,69
+"Milk and dairy products","Carbohydrates","Zinc",-0.532300955391114,69
+"Milk and dairy products","Sugars","Zinc",-0.412565862133627,69
+"Milk and dairy products","Protein","Zinc",0.627594662581955,69
+"Milk and dairy products","Dietary Fiber","Zinc",-0.190879213924941,69
+"Milk and dairy products","Water","Zinc",-0.253207354112244,69
+"Products for non-standard diets, food imitates and food supplements","Fat","Calcium",-0.240786967586074,17
+"Products for non-standard diets, food imitates and food supplements","Saturated Fats","Calcium",-0.218807993353103,17
+"Products for non-standard diets, food imitates and food supplements","Monounsaturated Fats","Calcium",-0.0540873691434637,17
+"Products for non-standard diets, food imitates and food supplements","Polyunsaturated Fats","Calcium",-0.0368551480999092,17
+"Products for non-standard diets, food imitates and food supplements","Carbohydrates","Calcium",-0.312040253912565,17
+"Products for non-standard diets, food imitates and food supplements","Sugars","Calcium",0.109474668929178,17
+"Products for non-standard diets, food imitates and food supplements","Protein","Calcium",0.586206896551724,17
+"Products for non-standard diets, food imitates and food supplements","Dietary Fiber","Calcium",0.251414192639348,17
+"Products for non-standard diets, food imitates and food supplements","Water","Calcium",0.317733990147783,17
+"Products for non-standard diets, food imitates and food supplements","Fat","Copper",-0.0570763534156096,17
+"Products for non-standard diets, food imitates and food supplements","Saturated Fats","Copper",0.0881501408318097,17
+"Products for non-standard diets, food imitates and food supplements","Monounsaturated Fats","Copper",0.125396679211448,17
+"Products for non-standard diets, food imitates and food supplements","Polyunsaturated Fats","Copper",0.196044866079703,17
+"Products for non-standard diets, food imitates and food supplements","Carbohydrates","Copper",0.181155382579978,17
+"Products for non-standard diets, food imitates and food supplements","Sugars","Copper",-0.231424415272311,17
+"Products for non-standard diets, food imitates and food supplements","Protein","Copper",0.781133197323471,17
+"Products for non-standard diets, food imitates and food supplements","Dietary Fiber","Copper",0.497800224036816,17
+"Products for non-standard diets, food imitates and food supplements","Water","Copper",0.0696551895702458,17
+"Products for non-standard diets, food imitates and food supplements","Fat","Iron",0.0761673060731457,17
+"Products for non-standard diets, food imitates and food supplements","Saturated Fats","Iron",0.0983406711699341,17
+"Products for non-standard diets, food imitates and food supplements","Monounsaturated Fats","Iron",0.227412802080473,17
+"Products for non-standard diets, food imitates and food supplements","Polyunsaturated Fats","Iron",0.309583244039237,17
+"Products for non-standard diets, food imitates and food supplements","Carbohydrates","Iron",-0.0442261777198911,17
+"Products for non-standard diets, food imitates and food supplements","Sugars","Iron",-0.333515851854009,17
+"Products for non-standard diets, food imitates and food supplements","Protein","Iron",0.800492610837438,17
+"Products for non-standard diets, food imitates and food supplements","Dietary Fiber","Iron",0.552613373920151,17
+"Products for non-standard diets, food imitates and food supplements","Water","Iron",0.0147783251231527,17
+"Products for non-standard diets, food imitates and food supplements","Fat","Magnesium",-0.180028082382065,17
+"Products for non-standard diets, food imitates and food supplements","Saturated Fats","Magnesium",-0.0586067022054122,17
+"Products for non-standard diets, food imitates and food supplements","Monounsaturated Fats","Magnesium",0.00308456327396907,17
+"Products for non-standard diets, food imitates and food supplements","Polyunsaturated Fats","Magnesium",0.057954245698336,17
+"Products for non-standard diets, food imitates and food supplements","Carbohydrates","Magnesium",0.12330690574114,17
+"Products for non-standard diets, food imitates and food supplements","Sugars","Magnesium",-0.307923422735745,17
+"Products for non-standard diets, food imitates and food supplements","Protein","Magnesium",0.736717055557224,17
+"Products for non-standard diets, food imitates and food supplements","Dietary Fiber","Magnesium",0.0287327206684595,17
+"Products for non-standard diets, food imitates and food supplements","Water","Magnesium",0.11742973200996,17
+"Products for non-standard diets, food imitates and food supplements","Fat","Manganese",-0.177808892087939,17
+"Products for non-standard diets, food imitates and food supplements","Saturated Fats","Manganese",-0.0918286161840519,17
+"Products for non-standard diets, food imitates and food supplements","Monounsaturated Fats","Manganese",-0.111916125974313,17
+"Products for non-standard diets, food imitates and food supplements","Polyunsaturated Fats","Manganese",0,17
+"Products for non-standard diets, food imitates and food supplements","Carbohydrates","Manganese",0.0315467389188278,17
+"Products for non-standard diets, food imitates and food supplements","Sugars","Manganese",-0.508154972926633,17
+"Products for non-standard diets, food imitates and food supplements","Protein","Manganese",0.319118388334384,17
+"Products for non-standard diets, food imitates and food supplements","Dietary Fiber","Manganese",-0.0130748229069603,17
+"Products for non-standard diets, food imitates and food supplements","Water","Manganese",0.0919980939342367,17
+"Products for non-standard diets, food imitates and food supplements","Fat","Phosphorus",-0.078624315946473,17
+"Products for non-standard diets, food imitates and food supplements","Saturated Fats","Phosphorus",0.0712969865982022,17
+"Products for non-standard diets, food imitates and food supplements","Monounsaturated Fats","Phosphorus",0.129072130910538,17
+"Products for non-standard diets, food imitates and food supplements","Polyunsaturated Fats","Phosphorus",0.174447701006237,17
+"Products for non-standard diets, food imitates and food supplements","Carbohydrates","Phosphorus",0.0270271086066001,17
+"Products for non-standard diets, food imitates and food supplements","Sugars","Phosphorus",-0.213857492791883,17
+"Products for non-standard diets, food imitates and food supplements","Protein","Phosphorus",0.955665024630542,17
+"Products for non-standard diets, food imitates and food supplements","Dietary Fiber","Phosphorus",0.331070174465676,17
+"Products for non-standard diets, food imitates and food supplements","Water","Phosphorus",0.0467980295566502,17
+"Products for non-standard diets, food imitates and food supplements","Fat","Potassium",-0.208845839232819,17
+"Products for non-standard diets, food imitates and food supplements","Saturated Fats","Potassium",-0.192993567170996,17
+"Products for non-standard diets, food imitates and food supplements","Monounsaturated Fats","Potassium",-0.00860480872736923,17
+"Products for non-standard diets, food imitates and food supplements","Polyunsaturated Fats","Potassium",0.0343981382265819,17
+"Products for non-standard diets, food imitates and food supplements","Carbohydrates","Potassium",0.186732750372873,17
+"Products for non-standard diets, food imitates and food supplements","Sugars","Potassium",-0.0738317534638645,17
+"Products for non-standard diets, food imitates and food supplements","Protein","Potassium",0.608374384236453,17
+"Products for non-standard diets, food imitates and food supplements","Dietary Fiber","Potassium",0.571282744660696,17
+"Products for non-standard diets, food imitates and food supplements","Water","Potassium",0.226600985221675,17
+"Products for non-standard diets, food imitates and food supplements","Fat","Selenium",-0.215897510746001,17
+"Products for non-standard diets, food imitates and food supplements","Saturated Fats","Selenium",-0.114222717697556,17
+"Products for non-standard diets, food imitates and food supplements","Monounsaturated Fats","Selenium",-0.0347634358209954,17
+"Products for non-standard diets, food imitates and food supplements","Polyunsaturated Fats","Selenium",-0.0297789669994485,17
+"Products for non-standard diets, food imitates and food supplements","Carbohydrates","Selenium",0.183636963163266,17
+"Products for non-standard diets, food imitates and food supplements","Sugars","Selenium",-0.20828197374508,17
+"Products for non-standard diets, food imitates and food supplements","Protein","Selenium",0.711478007753225,17
+"Products for non-standard diets, food imitates and food supplements","Dietary Fiber","Selenium",-0.0527969934584502,17
+"Products for non-standard diets, food imitates and food supplements","Water","Selenium",0.141798064482286,17
+"Products for non-standard diets, food imitates and food supplements","Fat","Zinc",0.155366701233837,17
+"Products for non-standard diets, food imitates and food supplements","Saturated Fats","Zinc",0.232576070857268,17
+"Products for non-standard diets, food imitates and food supplements","Monounsaturated Fats","Zinc",0.294267336336649,17
+"Products for non-standard diets, food imitates and food supplements","Polyunsaturated Fats","Zinc",0.376086062510478,17
+"Products for non-standard diets, food imitates and food supplements","Carbohydrates","Zinc",-0.103577800822558,17
+"Products for non-standard diets, food imitates and food supplements","Sugars","Zinc",-0.129046745627843,17
+"Products for non-standard diets, food imitates and food supplements","Protein","Zinc",0.929549036542,17
+"Products for non-standard diets, food imitates and food supplements","Dietary Fiber","Zinc",0.40600583553258,17
+"Products for non-standard diets, food imitates and food supplements","Water","Zinc",-0.0556246098994548,17
+"Seasoning, sauces and condiments","Fat","Calcium",0.429398463645166,83
+"Seasoning, sauces and condiments","Saturated Fats","Calcium",0.441572206031192,83
+"Seasoning, sauces and condiments","Monounsaturated Fats","Calcium",0.430019427881553,83
+"Seasoning, sauces and condiments","Polyunsaturated Fats","Calcium",0.408176398433493,83
+"Seasoning, sauces and condiments","Carbohydrates","Calcium",0.385312916615988,83
+"Seasoning, sauces and condiments","Sugars","Calcium",0.00521754906671009,83
+"Seasoning, sauces and condiments","Protein","Calcium",0.65597363890926,83
+"Seasoning, sauces and condiments","Dietary Fiber","Calcium",0.187712865900708,83
+"Seasoning, sauces and condiments","Water","Calcium",-0.420891888297087,83
+"Seasoning, sauces and condiments","Fat","Copper",-0.120165232163907,83
+"Seasoning, sauces and condiments","Saturated Fats","Copper",-0.0612434812002578,83
+"Seasoning, sauces and condiments","Monounsaturated Fats","Copper",-0.0258540126570274,83
+"Seasoning, sauces and condiments","Polyunsaturated Fats","Copper",-0.0206531529157314,83
+"Seasoning, sauces and condiments","Carbohydrates","Copper",0.155891181809569,83
+"Seasoning, sauces and condiments","Sugars","Copper",0.0446720590014536,83
+"Seasoning, sauces and condiments","Protein","Copper",0.154427550554995,83
+"Seasoning, sauces and condiments","Dietary Fiber","Copper",0.125940461530875,83
+"Seasoning, sauces and condiments","Water","Copper",-0.00620290099302871,83
+"Seasoning, sauces and condiments","Fat","Iron",0.145898286057856,83
+"Seasoning, sauces and condiments","Saturated Fats","Iron",0.11140866026643,83
+"Seasoning, sauces and condiments","Monounsaturated Fats","Iron",0.079965122731162,83
+"Seasoning, sauces and condiments","Polyunsaturated Fats","Iron",0.0488620835200177,83
+"Seasoning, sauces and condiments","Carbohydrates","Iron",0.44890719702557,83
+"Seasoning, sauces and condiments","Sugars","Iron",0.0209647307451724,83
+"Seasoning, sauces and condiments","Protein","Iron",0.581907509309246,83
+"Seasoning, sauces and condiments","Dietary Fiber","Iron",0.419915906025922,83
+"Seasoning, sauces and condiments","Water","Iron",-0.320247684521503,83
+"Seasoning, sauces and condiments","Fat","Magnesium",0.0567376638044555,83
+"Seasoning, sauces and condiments","Saturated Fats","Magnesium",0.0447852236032159,83
+"Seasoning, sauces and condiments","Monounsaturated Fats","Magnesium",0.0462505564292461,83
+"Seasoning, sauces and condiments","Polyunsaturated Fats","Magnesium",0.0360525956382226,83
+"Seasoning, sauces and condiments","Carbohydrates","Magnesium",0.506242095881148,83
+"Seasoning, sauces and condiments","Sugars","Magnesium",0.10585882880852,83
+"Seasoning, sauces and condiments","Protein","Magnesium",0.646046782253541,83
+"Seasoning, sauces and condiments","Dietary Fiber","Magnesium",0.517277840275256,83
+"Seasoning, sauces and condiments","Water","Magnesium",-0.302758696794516,83
+"Seasoning, sauces and condiments","Fat","Manganese",0.0563137762229758,83
+"Seasoning, sauces and condiments","Saturated Fats","Manganese",0.039105075960872,83
+"Seasoning, sauces and condiments","Monounsaturated Fats","Manganese",0.0393501238433672,83
+"Seasoning, sauces and condiments","Polyunsaturated Fats","Manganese",0.0104937000851304,83
+"Seasoning, sauces and condiments","Carbohydrates","Manganese",0.316831803710358,83
+"Seasoning, sauces and condiments","Sugars","Manganese",0.123748072588168,83
+"Seasoning, sauces and condiments","Protein","Manganese",0.237980846308695,83
+"Seasoning, sauces and condiments","Dietary Fiber","Manganese",0.274976395133376,83
+"Seasoning, sauces and condiments","Water","Manganese",-0.210772094268977,83
+"Seasoning, sauces and condiments","Fat","Phosphorus",0.429989348708464,83
+"Seasoning, sauces and condiments","Saturated Fats","Phosphorus",0.368354722349559,83
+"Seasoning, sauces and condiments","Monounsaturated Fats","Phosphorus",0.374369684599609,83
+"Seasoning, sauces and condiments","Polyunsaturated Fats","Phosphorus",0.319418589232902,83
+"Seasoning, sauces and condiments","Carbohydrates","Phosphorus",0.346701232661112,83
+"Seasoning, sauces and condiments","Sugars","Phosphorus",-0.095141577288136,83
+"Seasoning, sauces and condiments","Protein","Phosphorus",0.761115461422738,83
+"Seasoning, sauces and condiments","Dietary Fiber","Phosphorus",0.313362583553352,83
+"Seasoning, sauces and condiments","Water","Phosphorus",-0.347645836873249,83
+"Seasoning, sauces and condiments","Fat","Potassium",-0.0205531940500239,83
+"Seasoning, sauces and condiments","Saturated Fats","Potassium",-0.0184121344149617,83
+"Seasoning, sauces and condiments","Monounsaturated Fats","Potassium",-0.0229878662224396,83
+"Seasoning, sauces and condiments","Polyunsaturated Fats","Potassium",-0.0265573107972867,83
+"Seasoning, sauces and condiments","Carbohydrates","Potassium",0.357631254432547,83
+"Seasoning, sauces and condiments","Sugars","Potassium",0.00788417224604775,83
+"Seasoning, sauces and condiments","Protein","Potassium",0.507610277350035,83
+"Seasoning, sauces and condiments","Dietary Fiber","Potassium",0.491909511319068,83
+"Seasoning, sauces and condiments","Water","Potassium",-0.13718153910928,83
+"Seasoning, sauces and condiments","Fat","Selenium",0.265808578962929,83
+"Seasoning, sauces and condiments","Saturated Fats","Selenium",0.297536857732032,83
+"Seasoning, sauces and condiments","Monounsaturated Fats","Selenium",0.312521801651657,83
+"Seasoning, sauces and condiments","Polyunsaturated Fats","Selenium",0.288897044817946,83
+"Seasoning, sauces and condiments","Carbohydrates","Selenium",0.260893672145779,83
+"Seasoning, sauces and condiments","Sugars","Selenium",0.0344632530138237,83
+"Seasoning, sauces and condiments","Protein","Selenium",0.323734847830666,83
+"Seasoning, sauces and condiments","Dietary Fiber","Selenium",0.214350493281828,83
+"Seasoning, sauces and condiments","Water","Selenium",-0.248896986938915,83
+"Seasoning, sauces and condiments","Fat","Zinc",0.226755967301843,83
+"Seasoning, sauces and condiments","Saturated Fats","Zinc",0.180438080164187,83
+"Seasoning, sauces and condiments","Monounsaturated Fats","Zinc",0.171987004781288,83
+"Seasoning, sauces and condiments","Polyunsaturated Fats","Zinc",0.11993924023627,83
+"Seasoning, sauces and condiments","Carbohydrates","Zinc",0.00545768458340522,83
+"Seasoning, sauces and condiments","Sugars","Zinc",-0.162728557709148,83
+"Seasoning, sauces and condiments","Protein","Zinc",0.512838281661192,83
+"Seasoning, sauces and condiments","Dietary Fiber","Zinc",0.240516731144454,83
+"Seasoning, sauces and condiments","Water","Zinc",0.0274143694843354,83
+"Starchy roots or tubers and products thereof, sugar plants","Fat","Calcium",0.226025285229726,46
+"Starchy roots or tubers and products thereof, sugar plants","Saturated Fats","Calcium",0.0980876049129051,46
+"Starchy roots or tubers and products thereof, sugar plants","Monounsaturated Fats","Calcium",0.0570018534210845,46
+"Starchy roots or tubers and products thereof, sugar plants","Polyunsaturated Fats","Calcium",0.0579888985019691,46
+"Starchy roots or tubers and products thereof, sugar plants","Carbohydrates","Calcium",-0.0302806043786617,46
+"Starchy roots or tubers and products thereof, sugar plants","Sugars","Calcium",-0.270426129582937,46
+"Starchy roots or tubers and products thereof, sugar plants","Protein","Calcium",0.405982115325316,46
+"Starchy roots or tubers and products thereof, sugar plants","Dietary Fiber","Calcium",0.299938323953802,46
+"Starchy roots or tubers and products thereof, sugar plants","Water","Calcium",0.0136293555349985,46
+"Starchy roots or tubers and products thereof, sugar plants","Fat","Copper",0.46395312981807,46
+"Starchy roots or tubers and products thereof, sugar plants","Saturated Fats","Copper",0.345465778309603,46
+"Starchy roots or tubers and products thereof, sugar plants","Monounsaturated Fats","Copper",0.364713157386852,46
+"Starchy roots or tubers and products thereof, sugar plants","Polyunsaturated Fats","Copper",0.407896379675553,46
+"Starchy roots or tubers and products thereof, sugar plants","Carbohydrates","Copper",0.397841504779525,46
+"Starchy roots or tubers and products thereof, sugar plants","Sugars","Copper",-0.0444141919971975,46
+"Starchy roots or tubers and products thereof, sugar plants","Protein","Copper",0.39377119950663,46
+"Starchy roots or tubers and products thereof, sugar plants","Dietary Fiber","Copper",0.432819267967888,46
+"Starchy roots or tubers and products thereof, sugar plants","Water","Copper",-0.4527289546716,46
+"Starchy roots or tubers and products thereof, sugar plants","Fat","Iron",0.464939870490287,46
+"Starchy roots or tubers and products thereof, sugar plants","Saturated Fats","Iron",0.381739685032111,46
+"Starchy roots or tubers and products thereof, sugar plants","Monounsaturated Fats","Iron",0.215792730808391,46
+"Starchy roots or tubers and products thereof, sugar plants","Polyunsaturated Fats","Iron",0.390993232665404,46
+"Starchy roots or tubers and products thereof, sugar plants","Carbohydrates","Iron",0.18149861239593,46
+"Starchy roots or tubers and products thereof, sugar plants","Sugars","Iron",-0.18747793438817,46
+"Starchy roots or tubers and products thereof, sugar plants","Protein","Iron",0.691396854764107,46
+"Starchy roots or tubers and products thereof, sugar plants","Dietary Fiber","Iron",0.202961144756892,46
+"Starchy roots or tubers and products thereof, sugar plants","Water","Iron",-0.243169904409497,46
+"Starchy roots or tubers and products thereof, sugar plants","Fat","Magnesium",0.702497687326549,46
+"Starchy roots or tubers and products thereof, sugar plants","Saturated Fats","Magnesium",0.540592252736973,46
+"Starchy roots or tubers and products thereof, sugar plants","Monounsaturated Fats","Magnesium",0.316903161281505,46
+"Starchy roots or tubers and products thereof, sugar plants","Polyunsaturated Fats","Magnesium",0.511597803485989,46
+"Starchy roots or tubers and products thereof, sugar plants","Carbohydrates","Magnesium",0.577798334875116,46
+"Starchy roots or tubers and products thereof, sugar plants","Sugars","Magnesium",0.0985869951937793,46
+"Starchy roots or tubers and products thereof, sugar plants","Protein","Magnesium",0.610484119642306,46
+"Starchy roots or tubers and products thereof, sugar plants","Dietary Fiber","Magnesium",0.425293049226143,46
+"Starchy roots or tubers and products thereof, sugar plants","Water","Magnesium",-0.638112858464385,46
+"Starchy roots or tubers and products thereof, sugar plants","Fat","Manganese",0.459199411376416,46
+"Starchy roots or tubers and products thereof, sugar plants","Saturated Fats","Manganese",0.364696452446605,46
+"Starchy roots or tubers and products thereof, sugar plants","Monounsaturated Fats","Manganese",0.460328240856728,46
+"Starchy roots or tubers and products thereof, sugar plants","Polyunsaturated Fats","Manganese",0.422322317204705,46
+"Starchy roots or tubers and products thereof, sugar plants","Carbohydrates","Manganese",0.400974529665289,46
+"Starchy roots or tubers and products thereof, sugar plants","Sugars","Manganese",-0.0858988852385383,46
+"Starchy roots or tubers and products thereof, sugar plants","Protein","Manganese",0.273175848621376,46
+"Starchy roots or tubers and products thereof, sugar plants","Dietary Fiber","Manganese",0.34840819945288,46
+"Starchy roots or tubers and products thereof, sugar plants","Water","Manganese",-0.431937337524384,46
+"Starchy roots or tubers and products thereof, sugar plants","Fat","Phosphorus",0.630095590502621,46
+"Starchy roots or tubers and products thereof, sugar plants","Saturated Fats","Phosphorus",0.524244318584822,46
+"Starchy roots or tubers and products thereof, sugar plants","Monounsaturated Fats","Phosphorus",0.536088859555437,46
+"Starchy roots or tubers and products thereof, sugar plants","Polyunsaturated Fats","Phosphorus",0.525231363665707,46
+"Starchy roots or tubers and products thereof, sugar plants","Carbohydrates","Phosphorus",0.41745297563984,46
+"Starchy roots or tubers and products thereof, sugar plants","Sugars","Phosphorus",-0.279496633582364,46
+"Starchy roots or tubers and products thereof, sugar plants","Protein","Phosphorus",0.838297872340425,46
+"Starchy roots or tubers and products thereof, sugar plants","Dietary Fiber","Phosphorus",0.316594709693729,46
+"Starchy roots or tubers and products thereof, sugar plants","Water","Phosphorus",-0.543632439099599,46
+"Starchy roots or tubers and products thereof, sugar plants","Fat","Potassium",0.561887141535615,46
+"Starchy roots or tubers and products thereof, sugar plants","Saturated Fats","Potassium",0.538864923845425,46
+"Starchy roots or tubers and products thereof, sugar plants","Monounsaturated Fats","Potassium",0.399198044900257,46
+"Starchy roots or tubers and products thereof, sugar plants","Polyunsaturated Fats","Potassium",0.53997534956142,46
+"Starchy roots or tubers and products thereof, sugar plants","Carbohydrates","Potassium",0.486894850447117,46
+"Starchy roots or tubers and products thereof, sugar plants","Sugars","Potassium",-0.143939515190918,46
+"Starchy roots or tubers and products thereof, sugar plants","Protein","Potassium",0.691150169596053,46
+"Starchy roots or tubers and products thereof, sugar plants","Dietary Fiber","Potassium",0.307464542695547,46
+"Starchy roots or tubers and products thereof, sugar plants","Water","Potassium",-0.56941103916127,46
+"Starchy roots or tubers and products thereof, sugar plants","Fat","Selenium",0.0901341930424514,46
+"Starchy roots or tubers and products thereof, sugar plants","Saturated Fats","Selenium",0.162711819279348,46
+"Starchy roots or tubers and products thereof, sugar plants","Monounsaturated Fats","Selenium",0.0760722558043593,46
+"Starchy roots or tubers and products thereof, sugar plants","Polyunsaturated Fats","Selenium",0.083735098793588,46
+"Starchy roots or tubers and products thereof, sugar plants","Carbohydrates","Selenium",-0.152653592191842,46
+"Starchy roots or tubers and products thereof, sugar plants","Sugars","Selenium",-0.116804765261731,46
+"Starchy roots or tubers and products thereof, sugar plants","Protein","Selenium",0.0932230961624806,46
+"Starchy roots or tubers and products thereof, sugar plants","Dietary Fiber","Selenium",-0.0562971771224787,46
+"Starchy roots or tubers and products thereof, sugar plants","Water","Selenium",0.149441132947012,46
+"Starchy roots or tubers and products thereof, sugar plants","Fat","Zinc",0.329386370644465,46
+"Starchy roots or tubers and products thereof, sugar plants","Saturated Fats","Zinc",0.306724258884883,46
+"Starchy roots or tubers and products thereof, sugar plants","Monounsaturated Fats","Zinc",0.409870469837322,46
+"Starchy roots or tubers and products thereof, sugar plants","Polyunsaturated Fats","Zinc",0.345342397674492,46
+"Starchy roots or tubers and products thereof, sugar plants","Carbohydrates","Zinc",0.205673758865248,46
+"Starchy roots or tubers and products thereof, sugar plants","Sugars","Zinc",-0.201490299187286,46
+"Starchy roots or tubers and products thereof, sugar plants","Protein","Zinc",0.409435707678076,46
+"Starchy roots or tubers and products thereof, sugar plants","Dietary Fiber","Zinc",0.26514498485262,46
+"Starchy roots or tubers and products thereof, sugar plants","Water","Zinc",-0.27708911501696,46
+"Sugar and similar, confectionery and water-based sweet desserts","Fat","Calcium",0.33149159728196,113
+"Sugar and similar, confectionery and water-based sweet desserts","Saturated Fats","Calcium",0.397698062796773,113
+"Sugar and similar, confectionery and water-based sweet desserts","Monounsaturated Fats","Calcium",0.32210413107742,113
+"Sugar and similar, confectionery and water-based sweet desserts","Polyunsaturated Fats","Calcium",0.301966970025241,113
+"Sugar and similar, confectionery and water-based sweet desserts","Carbohydrates","Calcium",-0.384302653328565,113
+"Sugar and similar, confectionery and water-based sweet desserts","Sugars","Calcium",-0.243846060736114,113
+"Sugar and similar, confectionery and water-based sweet desserts","Protein","Calcium",0.488215567178353,113
+"Sugar and similar, confectionery and water-based sweet desserts","Dietary Fiber","Calcium",0.2547211714097,113
+"Sugar and similar, confectionery and water-based sweet desserts","Water","Calcium",0.0625864321135091,113
+"Sugar and similar, confectionery and water-based sweet desserts","Fat","Copper",0.240133082643578,113
+"Sugar and similar, confectionery and water-based sweet desserts","Saturated Fats","Copper",0.241839436305648,113
+"Sugar and similar, confectionery and water-based sweet desserts","Monounsaturated Fats","Copper",0.226077896718022,113
+"Sugar and similar, confectionery and water-based sweet desserts","Polyunsaturated Fats","Copper",0.160895184572761,113
+"Sugar and similar, confectionery and water-based sweet desserts","Carbohydrates","Copper",0.129318141463211,113
+"Sugar and similar, confectionery and water-based sweet desserts","Sugars","Copper",0.136495787918475,113
+"Sugar and similar, confectionery and water-based sweet desserts","Protein","Copper",0.253697063427375,113
+"Sugar and similar, confectionery and water-based sweet desserts","Dietary Fiber","Copper",0.339811194057971,113
+"Sugar and similar, confectionery and water-based sweet desserts","Water","Copper",-0.360278461548978,113
+"Sugar and similar, confectionery and water-based sweet desserts","Fat","Iron",0.588678817842419,113
+"Sugar and similar, confectionery and water-based sweet desserts","Saturated Fats","Iron",0.53757083420943,113
+"Sugar and similar, confectionery and water-based sweet desserts","Monounsaturated Fats","Iron",0.593078805812441,113
+"Sugar and similar, confectionery and water-based sweet desserts","Polyunsaturated Fats","Iron",0.516065636706956,113
+"Sugar and similar, confectionery and water-based sweet desserts","Carbohydrates","Iron",-0.113002738965647,113
+"Sugar and similar, confectionery and water-based sweet desserts","Sugars","Iron",-0.252699875535958,113
+"Sugar and similar, confectionery and water-based sweet desserts","Protein","Iron",0.495565667387895,113
+"Sugar and similar, confectionery and water-based sweet desserts","Dietary Fiber","Iron",0.628770163484847,113
+"Sugar and similar, confectionery and water-based sweet desserts","Water","Iron",-0.355831156027487,113
+"Sugar and similar, confectionery and water-based sweet desserts","Fat","Magnesium",0.55777830209165,113
+"Sugar and similar, confectionery and water-based sweet desserts","Saturated Fats","Magnesium",0.563478233423327,113
+"Sugar and similar, confectionery and water-based sweet desserts","Monounsaturated Fats","Magnesium",0.549090972024904,113
+"Sugar and similar, confectionery and water-based sweet desserts","Polyunsaturated Fats","Magnesium",0.438079885490453,113
+"Sugar and similar, confectionery and water-based sweet desserts","Carbohydrates","Magnesium",-0.225869000179641,113
+"Sugar and similar, confectionery and water-based sweet desserts","Sugars","Magnesium",-0.139675305322318,113
+"Sugar and similar, confectionery and water-based sweet desserts","Protein","Magnesium",0.551893169238801,113
+"Sugar and similar, confectionery and water-based sweet desserts","Dietary Fiber","Magnesium",0.624006410089384,113
+"Sugar and similar, confectionery and water-based sweet desserts","Water","Magnesium",-0.247800896945374,113
+"Sugar and similar, confectionery and water-based sweet desserts","Fat","Manganese",0.375489566312077,113
+"Sugar and similar, confectionery and water-based sweet desserts","Saturated Fats","Manganese",0.32663106389732,113
+"Sugar and similar, confectionery and water-based sweet desserts","Monounsaturated Fats","Manganese",0.34835081757925,113
+"Sugar and similar, confectionery and water-based sweet desserts","Polyunsaturated Fats","Manganese",0.275841499394109,113
+"Sugar and similar, confectionery and water-based sweet desserts","Carbohydrates","Manganese",0.0829787866857399,113
+"Sugar and similar, confectionery and water-based sweet desserts","Sugars","Manganese",0.0548104261456586,113
+"Sugar and similar, confectionery and water-based sweet desserts","Protein","Manganese",0.246290507822954,113
+"Sugar and similar, confectionery and water-based sweet desserts","Dietary Fiber","Manganese",0.391647595314227,113
+"Sugar and similar, confectionery and water-based sweet desserts","Water","Manganese",-0.399676752027614,113
+"Sugar and similar, confectionery and water-based sweet desserts","Fat","Phosphorus",0.615760016230394,113
+"Sugar and similar, confectionery and water-based sweet desserts","Saturated Fats","Phosphorus",0.628658615185221,113
+"Sugar and similar, confectionery and water-based sweet desserts","Monounsaturated Fats","Phosphorus",0.585201823235706,113
+"Sugar and similar, confectionery and water-based sweet desserts","Polyunsaturated Fats","Phosphorus",0.503621544693057,113
+"Sugar and similar, confectionery and water-based sweet desserts","Carbohydrates","Phosphorus",-0.426538455396436,113
+"Sugar and similar, confectionery and water-based sweet desserts","Sugars","Phosphorus",-0.37310410835751,113
+"Sugar and similar, confectionery and water-based sweet desserts","Protein","Phosphorus",0.758107831807191,113
+"Sugar and similar, confectionery and water-based sweet desserts","Dietary Fiber","Phosphorus",0.530014397297008,113
+"Sugar and similar, confectionery and water-based sweet desserts","Water","Phosphorus",-0.158990836271161,113
+"Sugar and similar, confectionery and water-based sweet desserts","Fat","Potassium",0.419140146788697,113
+"Sugar and similar, confectionery and water-based sweet desserts","Saturated Fats","Potassium",0.468922343260904,113
+"Sugar and similar, confectionery and water-based sweet desserts","Monounsaturated Fats","Potassium",0.393214524507445,113
+"Sugar and similar, confectionery and water-based sweet desserts","Polyunsaturated Fats","Potassium",0.29560746214764,113
+"Sugar and similar, confectionery and water-based sweet desserts","Carbohydrates","Potassium",-0.240197372977516,113
+"Sugar and similar, confectionery and water-based sweet desserts","Sugars","Potassium",-0.1143146960798,113
+"Sugar and similar, confectionery and water-based sweet desserts","Protein","Potassium",0.482091366923708,113
+"Sugar and similar, confectionery and water-based sweet desserts","Dietary Fiber","Potassium",0.460812396952501,113
+"Sugar and similar, confectionery and water-based sweet desserts","Water","Potassium",-0.166637902203568,113
+"Sugar and similar, confectionery and water-based sweet desserts","Fat","Selenium",0.0775620216377067,113
+"Sugar and similar, confectionery and water-based sweet desserts","Saturated Fats","Selenium",0.111295748709853,113
+"Sugar and similar, confectionery and water-based sweet desserts","Monounsaturated Fats","Selenium",0.117101517631891,113
+"Sugar and similar, confectionery and water-based sweet desserts","Polyunsaturated Fats","Selenium",0.0734130236033086,113
+"Sugar and similar, confectionery and water-based sweet desserts","Carbohydrates","Selenium",0.217904374934032,113
+"Sugar and similar, confectionery and water-based sweet desserts","Sugars","Selenium",0.229321023878903,113
+"Sugar and similar, confectionery and water-based sweet desserts","Protein","Selenium",0.0978389765632026,113
+"Sugar and similar, confectionery and water-based sweet desserts","Dietary Fiber","Selenium",0.117190486553272,113
+"Sugar and similar, confectionery and water-based sweet desserts","Water","Selenium",-0.231793764749648,113
+"Sugar and similar, confectionery and water-based sweet desserts","Fat","Zinc",0.517583725652498,113
+"Sugar and similar, confectionery and water-based sweet desserts","Saturated Fats","Zinc",0.540082069527042,113
+"Sugar and similar, confectionery and water-based sweet desserts","Monounsaturated Fats","Zinc",0.479097406442712,113
+"Sugar and similar, confectionery and water-based sweet desserts","Polyunsaturated Fats","Zinc",0.342766876078646,113
+"Sugar and similar, confectionery and water-based sweet desserts","Carbohydrates","Zinc",-0.152752044894369,113
+"Sugar and similar, confectionery and water-based sweet desserts","Sugars","Zinc",-0.0895094314114019,113
+"Sugar and similar, confectionery and water-based sweet desserts","Protein","Zinc",0.53419691775847,113
+"Sugar and similar, confectionery and water-based sweet desserts","Dietary Fiber","Zinc",0.533128496214895,113
+"Sugar and similar, confectionery and water-based sweet desserts","Water","Zinc",-0.343674425709687,113
+"Vegetables and vegetable products","Fat","Calcium",0.319257611034993,163
+"Vegetables and vegetable products","Saturated Fats","Calcium",-0.0041830458752841,163
+"Vegetables and vegetable products","Monounsaturated Fats","Calcium",0.118877187108966,163
+"Vegetables and vegetable products","Polyunsaturated Fats","Calcium",0.0418663297238085,163
+"Vegetables and vegetable products","Carbohydrates","Calcium",0.0246386741168973,163
+"Vegetables and vegetable products","Sugars","Calcium",-0.308446248332132,163
+"Vegetables and vegetable products","Protein","Calcium",0.462472835181845,163
+"Vegetables and vegetable products","Dietary Fiber","Calcium",0.304737182532482,163
+"Vegetables and vegetable products","Water","Calcium",-0.147334745653566,163
+"Vegetables and vegetable products","Fat","Copper",0.344898486558827,163
+"Vegetables and vegetable products","Saturated Fats","Copper",0.231934669699527,163
+"Vegetables and vegetable products","Monounsaturated Fats","Copper",0.18114520342756,163
+"Vegetables and vegetable products","Polyunsaturated Fats","Copper",0.216881665492106,163
+"Vegetables and vegetable products","Carbohydrates","Copper",0.166888349476775,163
+"Vegetables and vegetable products","Sugars","Copper",-0.00497769350254409,163
+"Vegetables and vegetable products","Protein","Copper",0.322292591237262,163
+"Vegetables and vegetable products","Dietary Fiber","Copper",0.0758543029078144,163
+"Vegetables and vegetable products","Water","Copper",-0.27128866378104,163
+"Vegetables and vegetable products","Fat","Iron",0.386232690761086,163
+"Vegetables and vegetable products","Saturated Fats","Iron",0.0884918440563645,163
+"Vegetables and vegetable products","Monounsaturated Fats","Iron",0.0968535569710178,163
+"Vegetables and vegetable products","Polyunsaturated Fats","Iron",0.118600254439799,163
+"Vegetables and vegetable products","Carbohydrates","Iron",0.228022849669292,163
+"Vegetables and vegetable products","Sugars","Iron",-0.18755342234009,163
+"Vegetables and vegetable products","Protein","Iron",0.597411882066061,163
+"Vegetables and vegetable products","Dietary Fiber","Iron",0.252906906276399,163
+"Vegetables and vegetable products","Water","Iron",-0.373373161873038,163
+"Vegetables and vegetable products","Fat","Magnesium",0.317376054799418,163
+"Vegetables and vegetable products","Saturated Fats","Magnesium",0.0530523463551099,163
+"Vegetables and vegetable products","Monounsaturated Fats","Magnesium",0.0677754462574238,163
+"Vegetables and vegetable products","Polyunsaturated Fats","Magnesium",0.0272033081264858,163
+"Vegetables and vegetable products","Carbohydrates","Magnesium",0.273306537759992,163
+"Vegetables and vegetable products","Sugars","Magnesium",-0.175230146337783,163
+"Vegetables and vegetable products","Protein","Magnesium",0.558511139436932,163
+"Vegetables and vegetable products","Dietary Fiber","Magnesium",0.287465605355875,163
+"Vegetables and vegetable products","Water","Magnesium",-0.402431277411371,163
+"Vegetables and vegetable products","Fat","Manganese",0.314672806229365,163
+"Vegetables and vegetable products","Saturated Fats","Manganese",0.00725157723711825,163
+"Vegetables and vegetable products","Monounsaturated Fats","Manganese",0.0670233729916159,163
+"Vegetables and vegetable products","Polyunsaturated Fats","Manganese",0.13188636218236,163
+"Vegetables and vegetable products","Carbohydrates","Manganese",0.232922740515228,163
+"Vegetables and vegetable products","Sugars","Manganese",-0.140335356749459,163
+"Vegetables and vegetable products","Protein","Manganese",0.542005961643257,163
+"Vegetables and vegetable products","Dietary Fiber","Manganese",0.336283327399126,163
+"Vegetables and vegetable products","Water","Manganese",-0.366426292260642,163
+"Vegetables and vegetable products","Fat","Phosphorus",0.469799192391495,163
+"Vegetables and vegetable products","Saturated Fats","Phosphorus",0.179761010757433,163
+"Vegetables and vegetable products","Monounsaturated Fats","Phosphorus",0.170129478064498,163
+"Vegetables and vegetable products","Polyunsaturated Fats","Phosphorus",0.101534100207324,163
+"Vegetables and vegetable products","Carbohydrates","Phosphorus",0.301603993566027,163
+"Vegetables and vegetable products","Sugars","Phosphorus",-0.0834032311873645,163
+"Vegetables and vegetable products","Protein","Phosphorus",0.69789957880736,163
+"Vegetables and vegetable products","Dietary Fiber","Phosphorus",0.267357541247896,163
+"Vegetables and vegetable products","Water","Phosphorus",-0.487423459721174,163
+"Vegetables and vegetable products","Fat","Potassium",0.228349669523852,163
+"Vegetables and vegetable products","Saturated Fats","Potassium",0.0563821399513233,163
+"Vegetables and vegetable products","Monounsaturated Fats","Potassium",0.159405069734298,163
+"Vegetables and vegetable products","Polyunsaturated Fats","Potassium",-0.0331291067104396,163
+"Vegetables and vegetable products","Carbohydrates","Potassium",0.173614016808865,163
+"Vegetables and vegetable products","Sugars","Potassium",-0.0947288716022358,163
+"Vegetables and vegetable products","Protein","Potassium",0.442340331495199,163
+"Vegetables and vegetable products","Dietary Fiber","Potassium",0.25778072722526,163
+"Vegetables and vegetable products","Water","Potassium",-0.287428742042974,163
+"Vegetables and vegetable products","Fat","Selenium",0.300579492298322,163
+"Vegetables and vegetable products","Saturated Fats","Selenium",0.238308169687387,163
+"Vegetables and vegetable products","Monounsaturated Fats","Selenium",0.337901182799406,163
+"Vegetables and vegetable products","Polyunsaturated Fats","Selenium",0.139119251431046,163
+"Vegetables and vegetable products","Carbohydrates","Selenium",0.167632140094196,163
+"Vegetables and vegetable products","Sugars","Selenium",-0.0165225850604627,163
+"Vegetables and vegetable products","Protein","Selenium",0.348515833714977,163
+"Vegetables and vegetable products","Dietary Fiber","Selenium",0.224672157138222,163
+"Vegetables and vegetable products","Water","Selenium",-0.267899314534288,163
+"Vegetables and vegetable products","Fat","Zinc",0.321387203965492,163
+"Vegetables and vegetable products","Saturated Fats","Zinc",0.0992632799053627,163
+"Vegetables and vegetable products","Monounsaturated Fats","Zinc",0.00884534387114654,163
+"Vegetables and vegetable products","Polyunsaturated Fats","Zinc",0.0942044080311718,163
+"Vegetables and vegetable products","Carbohydrates","Zinc",0.162276785259148,163
+"Vegetables and vegetable products","Sugars","Zinc",-0.133251390333757,163
+"Vegetables and vegetable products","Protein","Zinc",0.412362392440174,163
+"Vegetables and vegetable products","Dietary Fiber","Zinc",0.201698661226557,163
+"Vegetables and vegetable products","Water","Zinc",-0.270894238215785,163
+"Water and water-based beverages","Fat","Calcium",0.206728331831984,34
+"Water and water-based beverages","Saturated Fats","Calcium",0.0438600171674639,34
+"Water and water-based beverages","Monounsaturated Fats","Calcium",0.0503577974885696,34
+"Water and water-based beverages","Polyunsaturated Fats","Calcium",0.00719397106979566,34
+"Water and water-based beverages","Carbohydrates","Calcium",0.0374302418144561,34
+"Water and water-based beverages","Sugars","Calcium",-0.0490578318756964,34
+"Water and water-based beverages","Protein","Calcium",0.296290235204408,34
+"Water and water-based beverages","Dietary Fiber","Calcium",0.204031580738844,34
+"Water and water-based beverages","Water","Calcium",-0.0547533289351961,34
+"Water and water-based beverages","Fat","Copper",0.0731618720528772,34
+"Water and water-based beverages","Saturated Fats","Copper",-0.00266087163530808,34
+"Water and water-based beverages","Monounsaturated Fats","Copper",-0.0170064404517516,34
+"Water and water-based beverages","Polyunsaturated Fats","Copper",0.0181633411627551,34
+"Water and water-based beverages","Carbohydrates","Copper",-0.0472668691092853,34
+"Water and water-based beverages","Sugars","Copper",-0.100893621898905,34
+"Water and water-based beverages","Protein","Copper",0.208108650015443,34
+"Water and water-based beverages","Dietary Fiber","Copper",-0.0984342076999667,34
+"Water and water-based beverages","Water","Copper",0.0347754616122148,34
+"Water and water-based beverages","Fat","Iron",0.273735929794424,34
+"Water and water-based beverages","Saturated Fats","Iron",0.315937398875219,34
+"Water and water-based beverages","Monounsaturated Fats","Iron",0.298164458598004,34
+"Water and water-based beverages","Polyunsaturated Fats","Iron",0.270569630272856,34
+"Water and water-based beverages","Carbohydrates","Iron",0.270891722708989,34
+"Water and water-based beverages","Sugars","Iron",0.0712138838000441,34
+"Water and water-based beverages","Protein","Iron",0.385135422057192,34
+"Water and water-based beverages","Dietary Fiber","Iron",0.137386594581199,34
+"Water and water-based beverages","Water","Iron",-0.296141699164027,34
+"Water and water-based beverages","Fat","Magnesium",0.281507709303362,34
+"Water and water-based beverages","Saturated Fats","Magnesium",0.0953609535780987,34
+"Water and water-based beverages","Monounsaturated Fats","Magnesium",0.0976699355049291,34
+"Water and water-based beverages","Polyunsaturated Fats","Magnesium",0.0625734102171059,34
+"Water and water-based beverages","Carbohydrates","Magnesium",0.0783318871558623,34
+"Water and water-based beverages","Sugars","Magnesium",-0.0568159237933395,34
+"Water and water-based beverages","Protein","Magnesium",0.437963496344267,34
+"Water and water-based beverages","Dietary Fiber","Magnesium",0.265374693884482,34
+"Water and water-based beverages","Water","Magnesium",-0.0924901064453305,34
+"Water and water-based beverages","Fat","Manganese",0.268256230218415,34
+"Water and water-based beverages","Saturated Fats","Manganese",0.359775941030101,34
+"Water and water-based beverages","Monounsaturated Fats","Manganese",0.35479461958974,34
+"Water and water-based beverages","Polyunsaturated Fats","Manganese",0.358779676742029,34
+"Water and water-based beverages","Carbohydrates","Manganese",0.292330548399371,34
+"Water and water-based beverages","Sugars","Manganese",0.216872591824345,34
+"Water and water-based beverages","Protein","Manganese",0.264908977838603,34
+"Water and water-based beverages","Dietary Fiber","Manganese",0.339402588667891,34
+"Water and water-based beverages","Water","Manganese",-0.30843279893585,34
+"Water and water-based beverages","Fat","Phosphorus",0.243391850833413,34
+"Water and water-based beverages","Saturated Fats","Phosphorus",0.171964698485227,34
+"Water and water-based beverages","Monounsaturated Fats","Phosphorus",0.155519010064602,34
+"Water and water-based beverages","Polyunsaturated Fats","Phosphorus",0.127871186053118,34
+"Water and water-based beverages","Carbohydrates","Phosphorus",0.218823947545521,34
+"Water and water-based beverages","Sugars","Phosphorus",0.19109172493386,34
+"Water and water-based beverages","Protein","Phosphorus",0.310915888106087,34
+"Water and water-based beverages","Dietary Fiber","Phosphorus",0.116525493320017,34
+"Water and water-based beverages","Water","Phosphorus",-0.219141659266095,34
+"Water and water-based beverages","Fat","Potassium",0.571854310408952,34
+"Water and water-based beverages","Saturated Fats","Potassium",0.474105899857824,34
+"Water and water-based beverages","Monounsaturated Fats","Potassium",0.482924316007896,34
+"Water and water-based beverages","Polyunsaturated Fats","Potassium",0.455540813226093,34
+"Water and water-based beverages","Carbohydrates","Potassium",0.268662520792191,34
+"Water and water-based beverages","Sugars","Potassium",0.168941922633025,34
+"Water and water-based beverages","Protein","Potassium",0.516544341239043,34
+"Water and water-based beverages","Dietary Fiber","Potassium",0.392705945723152,34
+"Water and water-based beverages","Water","Potassium",-0.289388357168791,34
+"Water and water-based beverages","Fat","Selenium",0.208246065951364,34
+"Water and water-based beverages","Saturated Fats","Selenium",-0.0282575421051242,34
+"Water and water-based beverages","Monounsaturated Fats","Selenium",-0.0385776879174305,34
+"Water and water-based beverages","Polyunsaturated Fats","Selenium",-0.0307147196794828,34
+"Water and water-based beverages","Carbohydrates","Selenium",0.232063408610418,34
+"Water and water-based beverages","Sugars","Selenium",0.298637970719962,34
+"Water and water-based beverages","Protein","Selenium",0.404496137638014,34
+"Water and water-based beverages","Dietary Fiber","Selenium",-0.0189156300383437,34
+"Water and water-based beverages","Water","Selenium",-0.21732402485958,34
+"Water and water-based beverages","Fat","Zinc",0.0595464522604753,34
+"Water and water-based beverages","Saturated Fats","Zinc",0.378142689845469,34
+"Water and water-based beverages","Monounsaturated Fats","Zinc",0.369723928661525,34
+"Water and water-based beverages","Polyunsaturated Fats","Zinc",0.362708294341572,34
+"Water and water-based beverages","Carbohydrates","Zinc",0.251252852132849,34
+"Water and water-based beverages","Sugars","Zinc",0.110953774313462,34
+"Water and water-based beverages","Protein","Zinc",-0.00336804042026403,34
+"Water and water-based beverages","Dietary Fiber","Zinc",0.179076319833425,34
+"Water and water-based beverages","Water","Zinc",-0.284296031197466,34
