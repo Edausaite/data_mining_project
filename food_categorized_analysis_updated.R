@@ -43,6 +43,18 @@ food <- food %>%
     Food_Category = factor(Food_Category)
   )
 
+food <- food %>%
+  mutate(
+    Food_Category = trimws(as.character(Food_Category)),
+    Food_Category = na_if(Food_Category, ""),
+    Food_Category = factor(Food_Category)
+  )
+
+# Remove 26 foods with shifted mineral columns missed by the first rule
+food <- food %>% filter(Selenium <= 2)        
+
+cat("Number of foods loaded:", nrow(food), "\n")
+
 cat("Number of foods loaded:", nrow(food), "\n")
 cat("Number of food categories:", nlevels(droplevels(food$Food_Category)), "\n")
 print(sort(table(food$Food_Category), decreasing = TRUE))

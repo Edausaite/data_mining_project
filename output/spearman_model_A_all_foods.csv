@@ -1,82 +1,82 @@
 "macronutrient","mineral","rho"
-"Fat","Calcium",0.224407134996753
-"Saturated Fats","Calcium",0.197278861016202
-"Monounsaturated Fats","Calcium",0.188129427604889
-"Polyunsaturated Fats","Calcium",0.233590839027526
-"Carbohydrates","Calcium",0.277067651095246
-"Sugars","Calcium",0.130345966703425
-"Protein","Calcium",0.334126478873082
-"Dietary Fiber","Calcium",0.290295577819055
-"Water","Calcium",-0.221411624074071
-"Fat","Copper",0.10782917123495
-"Saturated Fats","Copper",0.0684521348445629
-"Monounsaturated Fats","Copper",0.0842915073045856
-"Polyunsaturated Fats","Copper",0.17775496838572
-"Carbohydrates","Copper",0.273861150053302
-"Sugars","Copper",0.0410711675209203
-"Protein","Copper",0.289374152091972
-"Dietary Fiber","Copper",0.287395712185407
-"Water","Copper",-0.244671057522545
-"Fat","Iron",0.302177664022382
-"Saturated Fats","Iron",0.249128540739018
-"Monounsaturated Fats","Iron",0.271845543155111
-"Polyunsaturated Fats","Iron",0.357708556571884
-"Carbohydrates","Iron",0.318939812229611
-"Sugars","Iron",-0.0477766875396909
-"Protein","Iron",0.521425125994433
-"Dietary Fiber","Iron",0.34228662113573
-"Water","Iron",-0.411783422735812
-"Fat","Magnesium",0.188537074199627
-"Saturated Fats","Magnesium",0.118413091195121
-"Monounsaturated Fats","Magnesium",0.137034156123976
-"Polyunsaturated Fats","Magnesium",0.247988933000641
-"Carbohydrates","Magnesium",0.240114450957429
-"Sugars","Magnesium",-0.0789239133871084
-"Protein","Magnesium",0.552750457733191
-"Dietary Fiber","Magnesium",0.354829851658701
-"Water","Magnesium",-0.334663859164848
-"Fat","Manganese",0.0597326424315794
-"Saturated Fats","Manganese",-0.00789200781163181
-"Monounsaturated Fats","Manganese",0.0282636947134586
-"Polyunsaturated Fats","Manganese",0.165022917762651
-"Carbohydrates","Manganese",0.504171454484601
-"Sugars","Manganese",0.173437468292445
-"Protein","Manganese",0.140888267425151
-"Dietary Fiber","Manganese",0.508523606518555
-"Water","Manganese",-0.29776416677645
-"Fat","Phosphorus",0.444754447238628
-"Saturated Fats","Phosphorus",0.398730355012187
-"Monounsaturated Fats","Phosphorus",0.40445295318037
-"Polyunsaturated Fats","Phosphorus",0.427587357863077
-"Carbohydrates","Phosphorus",-0.0230906429323696
-"Sugars","Phosphorus",-0.219521688104639
-"Protein","Phosphorus",0.836415225111383
-"Dietary Fiber","Phosphorus",0.0369478542978365
-"Water","Phosphorus",-0.375471025884016
-"Fat","Potassium",0.114145138368887
-"Saturated Fats","Potassium",0.0743567385706069
-"Monounsaturated Fats","Potassium",0.0976190813222064
-"Polyunsaturated Fats","Potassium",0.144862049063306
-"Carbohydrates","Potassium",-0.00646561843577546
-"Sugars","Potassium",-0.147727415125352
-"Protein","Potassium",0.519798955771773
-"Dietary Fiber","Potassium",0.199845353579495
-"Water","Potassium",-0.121251983332031
-"Fat","Selenium",0.119496713930926
-"Saturated Fats","Selenium",0.123042317657913
-"Monounsaturated Fats","Selenium",0.134155160379912
-"Polyunsaturated Fats","Selenium",0.13851160292122
-"Carbohydrates","Selenium",0.108617395462134
-"Sugars","Selenium",0.145338987758381
-"Protein","Selenium",0.192886069178157
-"Dietary Fiber","Selenium",0.154703891744224
-"Water","Selenium",-0.146705544401194
-"Fat","Zinc",0.449971835663837
-"Saturated Fats","Zinc",0.440076575730023
-"Monounsaturated Fats","Zinc",0.430524681161222
-"Polyunsaturated Fats","Zinc",0.392861419355709
-"Carbohydrates","Zinc",-0.01630914055485
-"Sugars","Zinc",-0.202701930814845
-"Protein","Zinc",0.760326379659079
-"Dietary Fiber","Zinc",0.0499966063434631
-"Water","Zinc",-0.36893040639497
+"Fat","Calcium",0.220013189716648
+"Saturated Fats","Calcium",0.193028845672355
+"Monounsaturated Fats","Calcium",0.183785520867867
+"Polyunsaturated Fats","Calcium",0.234520786931377
+"Carbohydrates","Calcium",0.284123031361702
+"Sugars","Calcium",0.14678309219284
+"Protein","Calcium",0.327266457213596
+"Dietary Fiber","Calcium",0.304189328119667
+"Water","Calcium",-0.219409593426563
+"Fat","Copper",0.121408252050737
+"Saturated Fats","Copper",0.0792413339881764
+"Monounsaturated Fats","Copper",0.0955819972974368
+"Polyunsaturated Fats","Copper",0.187160815746367
+"Carbohydrates","Copper",0.279228219064777
+"Sugars","Copper",0.0289191220768258
+"Protein","Copper",0.309098254213665
+"Dietary Fiber","Copper",0.286414475608505
+"Water","Copper",-0.261586407411376
+"Fat","Iron",0.296570986843831
+"Saturated Fats","Iron",0.242864255053031
+"Monounsaturated Fats","Iron",0.267027868302972
+"Polyunsaturated Fats","Iron",0.356551254420006
+"Carbohydrates","Iron",0.323241934251703
+"Sugars","Iron",-0.0397900370703798
+"Protein","Iron",0.513432659197559
+"Dietary Fiber","Iron",0.350110449639523
+"Water","Iron",-0.410203467646555
+"Fat","Magnesium",0.18173279677695
+"Saturated Fats","Magnesium",0.1106966710034
+"Monounsaturated Fats","Magnesium",0.131245315770781
+"Polyunsaturated Fats","Magnesium",0.247423650419065
+"Carbohydrates","Magnesium",0.240855221513839
+"Sugars","Magnesium",-0.0718169210027836
+"Protein","Magnesium",0.550327332747176
+"Dietary Fiber","Magnesium",0.362405881505527
+"Water","Magnesium",-0.33103144275748
+"Fat","Manganese",0.0689834380783316
+"Saturated Fats","Manganese",-0.00204145230742116
+"Monounsaturated Fats","Manganese",0.0352697933674637
+"Polyunsaturated Fats","Manganese",0.171087985296737
+"Carbohydrates","Manganese",0.514326849841826
+"Sugars","Manganese",0.167425706788132
+"Protein","Manganese",0.15208979266352
+"Dietary Fiber","Manganese",0.511434875902651
+"Water","Manganese",-0.314176806419703
+"Fat","Phosphorus",0.447474597709861
+"Saturated Fats","Phosphorus",0.400727157306576
+"Monounsaturated Fats","Phosphorus",0.406433292262079
+"Polyunsaturated Fats","Phosphorus",0.433985110860726
+"Carbohydrates","Phosphorus",-0.024221756671861
+"Sugars","Phosphorus",-0.214105738704361
+"Protein","Phosphorus",0.845069024243316
+"Dietary Fiber","Phosphorus",0.0417934689827224
+"Water","Phosphorus",-0.377547549314895
+"Fat","Potassium",0.10179262596383
+"Saturated Fats","Potassium",0.0632288040419764
+"Monounsaturated Fats","Potassium",0.0872704751004172
+"Polyunsaturated Fats","Potassium",0.13645401227441
+"Carbohydrates","Potassium",-0.00843247997298907
+"Sugars","Potassium",-0.142847406226806
+"Protein","Potassium",0.510765410038449
+"Dietary Fiber","Potassium",0.20277786726899
+"Water","Potassium",-0.110751568007808
+"Fat","Selenium",0.134132963002969
+"Saturated Fats","Selenium",0.136067277592752
+"Monounsaturated Fats","Selenium",0.147189572790371
+"Polyunsaturated Fats","Selenium",0.146934713299202
+"Carbohydrates","Selenium",0.110142274299161
+"Sugars","Selenium",0.135747834531985
+"Protein","Selenium",0.210681354878939
+"Dietary Fiber","Selenium",0.150196526106121
+"Water","Selenium",-0.161212704042606
+"Fat","Zinc",0.448433431802974
+"Saturated Fats","Zinc",0.438241279218096
+"Monounsaturated Fats","Zinc",0.429056800764778
+"Polyunsaturated Fats","Zinc",0.392082701024219
+"Carbohydrates","Zinc",-0.0181255059245467
+"Sugars","Zinc",-0.198725921887723
+"Protein","Zinc",0.7614683767051
+"Dietary Fiber","Zinc",0.0515777241790529
+"Water","Zinc",-0.366687247418605

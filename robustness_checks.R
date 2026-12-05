@@ -26,6 +26,25 @@ minerals_original <- c(
   "Phosphorus", "Potassium", "Selenium", "Zinc"
 )
 
+food <- readr::read_csv(input_file, show_col_types = FALSE) %>%
+  mutate(
+    Food_Category = trimws(as.character(Food_Category)),
+    Food_Category = na_if(Food_Category, ""),
+    Food_Category = factor(Food_Category)
+  )
+
+food <- food %>% filter(Selenium <= 2)
+
+macros_original <- c(
+  "Fat", "Saturated Fats", "Monounsaturated Fats",
+  "Polyunsaturated Fats", "Carbohydrates", "Sugars",
+  "Protein", "Dietary Fiber", "Water"
+)
+minerals_original <- c(
+  "Calcium", "Copper", "Iron", "Magnesium", "Manganese",
+  "Phosphorus", "Potassium", "Selenium", "Zinc"
+)
+
 model_columns_original <- unique(c(macros_original, minerals_original, "Food_Category"))
 food <- food[complete.cases(food[, model_columns_original]), ]
 food$Food_Category <- droplevels(food$Food_Category)
