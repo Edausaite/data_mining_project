@@ -1,0 +1,620 @@
+food,Heuristic_Category,FoodEx2_Category,FoodEx2_Term,FoodEx2_Accuracy,Review_Reason
+fruit jam,"Sugar and similar, confectionery and water-based sweet desserts",Fruit and fruit products,Jam of fruit / vegetables,0.48103028535842896,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate hazelnut spread,"Manual: Sugar and similar, confectionery and water-based sweet desserts","Sugar and similar, confectionery and water-based sweet desserts",Chocolate spread,0.9945975542068481,Multiple heuristic categories; FoodEx2 fallback used
+tahini,"Seasoning, sauces and condiments","Legumes, nuts, oilseeds and spices",Sesame paste (tahini) (sesamus indicum),0.9999977350234985,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+orange marmalade,"Manual: Sugar and similar, confectionery and water-based sweet desserts",Fruit and fruit products,"Jam, oranges",0.941262423992157,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+apricot jam,"Sugar and similar, confectionery and water-based sweet desserts",Fruit and fruit products,"Jam, apricots",0.9995871186256409,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chunky peanut butter,"Legumes, nuts, oilseeds and spices",Grains and grain-based products,"Biscuits, sweet, plain",0.27155864238739014,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ham and cheese spread,Milk and dairy products | Meat and meat products,Milk and dairy products,"Processed cheese, spreadable",0.7422808408737183,Multiple heuristic categories; FoodEx2 fallback used
+corn tamale,Composite dishes,Vegetables and vegetable products,Sweet corn,0.23202721774578094,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+baked potato with cheese sauce bacon,Manual: Composite dishes,Composite dishes,Potatoes and cheese meal,0.24510125815868378,Multiple heuristic categories; FoodEx2 fallback used
+chinese egg roll,Composite dishes,Eggs and egg products,Manufactured solid egg roll,0.21097023785114288,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+butter croissant,Animal and vegetable fats and oils and primary derivatives thereof | Grains and grain-based products,Grains and grain-based products,Croissant,0.46237117052078247,Multiple heuristic categories; FoodEx2 fallback used
+corned beef hash with potatoes,"Meat and meat products | Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Potatoes and meat meal,0.999382495880127,Multiple heuristic categories; FoodEx2 fallback used
+biscuit with egg cheese bacon,Composite dishes,Grains and grain-based products,Crackers and breadsticks,0.707538366317749,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+bagel with ham egg cheese,Milk and dairy products | Eggs and egg products | Meat and meat products | Grains and grain-based products,Composite dishes,Sandwich with processed meat topping/filling,0.5944567322731018,Multiple heuristic categories; FoodEx2 fallback used
+kung pao chicken,Manual: Composite dishes,Meat and meat products,Chicken fresh meat,0.8107810020446777,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+beef empanada,Manual: Composite dishes,Meat and meat products,Bovine fresh meat,0.5753940939903259,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+frijoles with cheese,Manual: Composite dishes,Milk and dairy products,Cheese,0.5558217763900757,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pork egg roll,Composite dishes,Eggs and egg products,Hen eggs,0.46281662583351135,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+corn on the cob with butter,Animal and vegetable fats and oils and primary derivatives thereof | Vegetables and vegetable products,Animal and vegetable fats and oils and primary derivatives thereof,Butter,0.668374240398407,Multiple heuristic categories; FoodEx2 fallback used
+pancakes with butter syrup,"Animal and vegetable fats and oils and primary derivatives thereof | Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Pancakes,0.9995391368865967,Multiple heuristic categories; FoodEx2 fallback used
+burrito with beans,Composite dishes,Animal and vegetable fats and oils and primary derivatives thereof,"Sunflower seed oil, edible",0.9733303785324097,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+baked potato with sour cream,Manual: Composite dishes,"Seasoning, sauces and condiments",Salt,0.15501271188259125,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+turkey and gravy,"Seasoning, sauces and condiments | Meat and meat products",Meat and meat products,Turkey fresh meat,0.8871493935585022,Multiple heuristic categories; FoodEx2 fallback used
+chicken egg roll,Composite dishes,Eggs and egg products,Hen eggs,0.8959643840789795,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vegetable egg roll,Composite dishes,Grains and grain-based products,Sponge cake,0.39441922307014465,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ham cheese roll,Manual: Composite dishes,Meat and meat products,Cooked other poultry meat,0.1521483063697815,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+biscuit with ham,Meat and meat products | Grains and grain-based products,Grains and grain-based products,"Biscuits, sweet, plain",0.6441017389297485,Multiple heuristic categories; FoodEx2 fallback used
+lemon chicken,Manual: Composite dishes,Fruit and fruit products,Lemons,0.3493058383464813,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+croissant with egg cheese,Composite dishes,Grains and grain-based products,Buns,0.8033205270767212,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+enchirito with cheese beef beans,Manual: Composite dishes,Animal and vegetable fats and oils and primary derivatives thereof,"Sunflower seed oil, edible",0.4548128843307495,Multiple heuristic categories; FoodEx2 fallback used
+sweet sour pork,Manual: Composite dishes,Meat and meat products,Pig fresh meat,0.5133718848228455,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+crab cake,Composite dishes,Fish and seafood,Edible crab,0.9662042856216431,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+egg dinner roll,Manual: Composite dishes,Grains and grain-based products,Sponge cake,0.24203835427761078,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+english muffin with egg cheese sausage,Milk and dairy products | Eggs and egg products | Meat and meat products | Grains and grain-based products,Grains and grain-based products,Muffins,0.9049413204193115,Multiple heuristic categories; FoodEx2 fallback used
+buttermilk pancakes,Milk and dairy products,Grains and grain-based products,Pancakes,0.8264598250389099,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+taco with chicken cheese lettuce,Composite dishes,Meat and meat products,Chicken fresh meat,0.34829214215278625,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+english muffin with cheese sausage,Milk and dairy products | Meat and meat products | Grains and grain-based products,Grains and grain-based products,Muffins,0.9461851716041565,Multiple heuristic categories; FoodEx2 fallback used
+biscuit with egg,Eggs and egg products | Grains and grain-based products,Grains and grain-based products,Waffles,0.5695652365684509,Multiple heuristic categories; FoodEx2 fallback used
+burrito with beans beef,Composite dishes,Animal and vegetable fats and oils and primary derivatives thereof,"Sunflower seed oil, edible",0.5393081903457642,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+nachos with cinnamon sugar,Manual: Composite dishes,Grains and grain-based products,"Biscuits, chocolate",0.27496111392974854,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+arroz con grandules,NA,Meat and meat products,"Ham, pork",0.39293941855430603,Low FoodEx2 relevance score; inspect manually
+arroz con abichuelas,Composite dishes,Meat and meat products,Cooked pork ham,0.4579073488712311,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+biscuit with sausage,Meat and meat products | Grains and grain-based products,Grains and grain-based products,"Biscuits, sweet, plain",0.5167429447174072,Multiple heuristic categories; FoodEx2 fallback used
+chicken sandwich with cheese,Manual: Composite dishes,Meat and meat products,Cooked other poultry meat,0.4419856369495392,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+biscuit with egg steak,Manual: Composite dishes,Food products for young population,"Biscuits, rusks and cookies for children",0.2730533182621002,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+succotash,Composite dishes,Fish and seafood,Mussels,0.10444190353155136,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+nachos with cheese jalapeno peppers,Manual: Composite dishes,Vegetables and vegetable products,Peppers and similar-,0.2631946802139282,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+biscuit with egg ham,Composite dishes,Grains and grain-based products,"Biscuit with inclusions, filling or coating",0.5726025700569153,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ladyfingers,"Sugar and similar, confectionery and water-based sweet desserts",Vegetables and vegetable products,Canned/jarred vegetables,0.6441571712493896,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tamale navajo,Composite dishes,"Legumes, nuts, oilseeds and spices",Nutmeg seed,0.6658250689506531,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+blueberry pancakes,Manual: Composite dishes,Fruit and fruit products,Compote of fruit / vegetables,0.11717312783002853,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chimichanga with beef cheese,Manual: Composite dishes,Food products for young population,Ready-to-eat meat-based meal for children,0.16979363560676575,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+egg cheese sandwich,Manual: Composite dishes,Milk and dairy products,Cheese,0.16268640756607056,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+biscuit with egg bacon,Composite dishes,Grains and grain-based products,Waffles,0.7480828166007996,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pupusas con queso,NA,Meat and meat products,Pig fresh meat,0.1914258897304535,Low FoodEx2 relevance score; inspect manually
+apple croissant,Grains and grain-based products | Fruit and fruit products,Grains and grain-based products,Croissant from puff pastry,0.31802788376808167,Multiple heuristic categories; FoodEx2 fallback used
+tostada with guacamole,Composite dishes,Milk and dairy products,"Cheese, telemea",0.2501862943172455,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pupusas del cerdo,NA,Vegetables and vegetable products,Curly endives,0.17229636013507843,Low FoodEx2 relevance score; inspect manually
+cheese croissant,Milk and dairy products | Grains and grain-based products,Grains and grain-based products,Croissant from puff pastry,0.8916114568710327,Multiple heuristic categories; FoodEx2 fallback used
+chimichanga with beef,Composite dishes,Meat and meat products,"Bovine meat, dried",0.10863383114337921,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+french toast with butter,Composite dishes,Grains and grain-based products,"Wheat bread and rolls, white (refined flour)",0.33384841680526733,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+english muffin with butter,Animal and vegetable fats and oils and primary derivatives thereof | Grains and grain-based products,Grains and grain-based products,Muffins,0.8640879988670349,Multiple heuristic categories; FoodEx2 fallback used
+ham cheese sandwich,Manual: Composite dishes,Meat and meat products,Cooked pork ham,0.4602026045322418,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tostada with beef cheese,Composite dishes,Milk and dairy products,Milk,0.11924129724502563,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tostada with beans cheese,Composite dishes,Animal and vegetable fats and oils and primary derivatives thereof,"Sunflower seed oil, edible",0.30533868074417114,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pork tamale,Composite dishes,Meat and meat products,Italian-type salami,0.24547147750854492,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pulled pork in barbecue sauce,"Seasoning, sauces and condiments | Meat and meat products",Meat and meat products,Marinated meat,0.6101776361465454,Multiple heuristic categories; FoodEx2 fallback used
+baked potato with cheese sauce,Manual: Composite dishes,Milk and dairy products,Cheese,0.1773727387189865,Multiple heuristic categories; FoodEx2 fallback used
+arroz con frijoles,Composite dishes,Meat and meat products,Cooked pork ham,0.6604614853858948,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+taco with beef cheese lettuce,Composite dishes,Meat and meat products,"Cow, ox or bull fresh meat",0.2919616103172302,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+burrito with beans cheese beef,Composite dishes,Animal and vegetable fats and oils and primary derivatives thereof,"Sunflower seed oil, edible",0.6813822388648987,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+wonton wrappers,Composite dishes,Meat and meat products,Cured ripened raw sausages,0.21934519708156586,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+hushpuppies,Grains and grain-based products,"Sugar and similar, confectionery and water-based sweet desserts",Hard candies,0.5906610488891602,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chicken pot pie,Composite dishes,Meat and meat products,Chicken fresh meat,0.28172093629837036,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+burrito with beans cheese,Composite dishes,Animal and vegetable fats and oils and primary derivatives thereof,"Sunflower seed oil, edible",0.9868677854537964,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+biscuit with egg sausage,Composite dishes,Grains and grain-based products,Waffles,0.5025754570960999,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+fruit burrito,Composite dishes,Food products for young population,Fruit and vegetable juices and nectars specific for infants and young children,0.6552179455757141,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+arroz con leche,"Sugar and similar, confectionery and water-based sweet desserts",Meat and meat products,Cooked pork ham,0.9464339017868042,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate milk dessert,Milk and dairy products,"Sugar and similar, confectionery and water-based sweet desserts",Milk chocolate,0.4067193567752838,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate mousse,"Sugar and similar, confectionery and water-based sweet desserts",Composite dishes,Other desserts spoonable,0.5236138701438904,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+dulce de leche,"Sugar and similar, confectionery and water-based sweet desserts","Products for non-standard diets, food imitates and food supplements",Milk imitates,0.5313380360603333,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+apple crisp,Composite dishes,Fruit and fruit products,Apples,0.3175596296787262,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+spinach spaghetti cooked,Grains and grain-based products | Vegetables and vegetable products,Grains and grain-based products,Dried durum pasta,0.5363296866416931,Multiple heuristic categories; FoodEx2 fallback used
+spaghetti with meat sauce,"Seasoning, sauces and condiments | Grains and grain-based products",Composite dishes,"Pasta, cooked, with mixed sauce",0.9855297207832336,Multiple heuristic categories; FoodEx2 fallback used
+pasta with meatballs in tomato sauce,"Seasoning, sauces and condiments",Composite dishes,"Pasta, cooked, with cheese/cream",0.9488805532455444,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cheese tortellini,Manual: Composite dishes,Grains and grain-based products,Dried stuffed durum pasta,0.6418419480323792,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vegetable lasagna,Composite dishes,"Seasoning, sauces and condiments",Vegetables-based cooked sauce,0.8419730067253113,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+spinach egg noodles cooked,Grains and grain-based products | Vegetables and vegetable products,Grains and grain-based products,Dried durum pasta,0.7215240001678467,Multiple heuristic categories; FoodEx2 fallback used
+cheese lasagna,Composite dishes,Milk and dairy products,Cheese,0.6295871734619141,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+spinach pasta cooked,Grains and grain-based products | Vegetables and vegetable products,Grains and grain-based products,Dried durum pasta,0.6382908821105957,Multiple heuristic categories; FoodEx2 fallback used
+vegetable chicken soup,Composite dishes,Vegetables and vegetable products,Carrots,0.27496930956840515,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+bean ham soup,Composite dishes,"Seasoning, sauces and condiments",Salt,0.1818784922361374,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+scotch broth,"Seasoning, sauces and condiments",Composite dishes,Cereal products and grains based soup,0.8710752725601196,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chili with beans canned,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Pickled / marinated vegetables,0.3609998822212219,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+beef noodle soup,Composite dishes,Grains and grain-based products,Dried durum pasta,0.3885588049888611,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+consomme dry,"Seasoning, sauces and condiments",Fruit and fruit products,"Candied fruit, mixed fruit",0.34512993693351746,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+beef vegetable soup,Composite dishes,Meat and meat products,"Cow, ox or bull fresh meat",0.4752599596977234,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+black bean soup,Composite dishes,Water and water-based beverages,Tap water,0.2975032329559326,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+green pea soup,Composite dishes,Vegetables and vegetable products,Dill leaves,0.12514503300189972,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+turkey vegetable soup,Composite dishes,Meat and meat products,Turkey fresh meat,0.6163274645805359,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+beef stock,Meat and meat products,"Seasoning, sauces and condiments","Stock cube or granulate, beef",0.7662143111228943,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pepperpot soup,Composite dishes,Water and water-based beverages,Tap water,0.771389901638031,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+bean with frankfurters soup,Composite dishes,"Legumes, nuts, oilseeds and spices",Beans (dry) and similar-,0.699846625328064,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+stockpot soup,Composite dishes,Vegetables and vegetable products,Carrots,0.7542757391929626,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+hot sour soup,Composite dishes,Vegetables and vegetable products,Tomatoes and similar-,0.3979826271533966,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+bean with bacon soup,Composite dishes,Animal and vegetable fats and oils and primary derivatives thereof,"Sunflower seed oil, edible",0.35590627789497375,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+fish stock,Fish and seafood,"Seasoning, sauces and condiments",Stock cubes or granulate (bouillon base),0.2801605463027954,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tomato soup,Composite dishes,Vegetables and vegetable products,Tomatoes and similar-,0.4386877715587616,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+fish broth,"Seasoning, sauces and condiments",Composite dishes,Fish soup,0.653685450553894,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chili without beans canned,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Canned/jarred vegetables,0.5573691725730896,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tomato vegetable soup,Composite dishes,Vegetables and vegetable products,Tomatoes and similar-,0.7938387393951416,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cream of rice coup,Milk and dairy products | Grains and grain-based products,Composite dishes,Cereal products and grains based soup,0.9914939403533936,Multiple heuristic categories; FoodEx2 fallback used
+chicken gravy,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments",Meat sauce,0.5051686763763428,Multiple heuristic categories; FoodEx2 fallback used
+tomato rice soup,Composite dishes,Grains and grain-based products,Rice grain,0.25163620710372925,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vegetable beef soup,Composite dishes,Meat and meat products,"Cow, ox or bull fresh meat",0.3218226134777069,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tomato beef noodle soup,Composite dishes,"Seasoning, sauces and condiments",Tomato-containing cooked sauces,0.5563530325889587,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+oyster stew soup,Composite dishes,Vegetables and vegetable products,Carrots,0.5163335204124451,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+bean with pork soup,Composite dishes,Animal and vegetable fats and oils and primary derivatives thereof,"Sunflower seed oil, edible",0.6005315780639648,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chicken broth,"Manual: Seasoning, sauces and condiments",Composite dishes,"Meat soup, clear",0.9761560559272766,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+split pea soup,Composite dishes,"Legumes, nuts, oilseeds and spices",Peas (dry) and similar-,0.31912553310394287,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+escarole soup,Composite dishes,Vegetables and vegetable products,Onions,0.4224247932434082,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chicken stock,Meat and meat products,"Seasoning, sauces and condiments","Stock cubes or granulate, chicken",0.5770164132118225,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tomato bisque soup,Composite dishes,Vegetables and vegetable products,Tomatoes and similar-,0.9070957899093628,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+shark fin soup,Composite dishes,"Products for non-standard diets, food imitates and food supplements",Vitamin and mineral supplements,0.09650037437677383,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chicken gumbo soup,Composite dishes,Meat and meat products,Chicken fresh meat,0.44416821002960205,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sausage mcgriddles mcdonalds,Manual: Composite dishes,Meat and meat products,Sliceable or firm cooked sausages,0.8910495638847351,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+biscuit kentucky fried chicken,Meat and meat products | Grains and grain-based products,Meat and meat products,Chicken fresh meat,0.9069445133209229,Multiple heuristic categories; FoodEx2 fallback used
+original taco with beef cheese lettuce taco bell,Composite dishes,Meat and meat products,"Cow, ox or bull fresh meat",0.6096128225326538,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+hotdog with chili,NA,"Seasoning, sauces and condiments",Herbs/spices sauces,0.20037607848644257,Low FoodEx2 relevance score; inspect manually
+french toast sticks burger king,Composite dishes,Grains and grain-based products,Sandwich bread (hamburger roll-type),0.8089524507522583,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sausage biscuit mcdonalds,Meat and meat products | Grains and grain-based products,Grains and grain-based products,Biscuits,0.5282487273216248,Multiple heuristic categories; FoodEx2 fallback used
+sausage burrito mcdonalds,Composite dishes,Meat and meat products,Sliceable or firm cooked sausages,0.8505390286445618,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+onion rings fried,Composite dishes,Vegetables and vegetable products,Onions,0.9986442923545837,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+onion rings burger king,Composite dishes,Vegetables and vegetable products,Onions,0.8189844489097595,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+hotcakes with syrup mcdonalds,"Sugar and similar, confectionery and water-based sweet desserts","Seasoning, sauces and condiments",Bechamel sauce,0.28800228238105774,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chicken box mcdonalds,Meat and meat products,Composite dishes,Meat based dishes,0.8137611746788025,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato wedges kentucky fried chicken,"Meat and meat products | Starchy roots or tubers and products thereof, sugar plants","Starchy roots or tubers and products thereof, sugar plants",Potatoes,0.6530358791351318,Multiple heuristic categories; FoodEx2 fallback used
+hotcakes sausage mcdonalds,Manual: Composite dishes,Meat and meat products,Liver-type sausage,0.42165517807006836,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+rice bowl with chicken,Composite dishes,Food products for young population,"Simple cereals for infants or children, reconstituted",0.989036500453949,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+meat ravioli canned,Manual: Composite dishes,Grains and grain-based products,Fresh stuffed egg pasta,0.7163811922073364,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+big n tasty with cheese mcdonalds,Milk and dairy products,Composite dishes,Sandwich with cheese topping/filling,0.904594898223877,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+veggie burger,Composite dishes,"Products for non-standard diets, food imitates and food supplements",Meat imitates,0.7052586674690247,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+quarter pounder with cheese mcdonalds,Milk and dairy products,Composite dishes,Hamburger with bread,0.6901936531066895,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+filet o fish mcdonalds,Fish and seafood,Composite dishes,Fish and seafood based dishes,0.43525230884552,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+roast beef sandwich with cheese,Manual: Composite dishes,Meat and meat products,Cooked cured (or seasoned) bovine meat,0.44264405965805054,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+whopper burger king,Composite dishes,Grains and grain-based products,Sandwich bread (hamburger roll-type),0.9697257876396179,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+double whopper burger king,Composite dishes,Grains and grain-based products,Sandwich bread (hamburger roll-type),0.9234482645988464,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pepperoni pizza pizza hut,Composite dishes,Grains and grain-based products,Yeast bread – pizza dough,0.16496926546096802,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sucker raw,Fish and seafood,Meat and meat products,Mammals other slaughtering products,0.14477257430553436,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+walleye pike raw,Fish and seafood,Eggs and egg products,Hen eggs,0.5142391324043274,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+roe cooked,Fish and seafood,Meat and meat products,Roe deer meat,0.4257570505142212,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+fish sandwich with cheese,Manual: Composite dishes,Fish and seafood,Fish paste or surimi,0.2138160616159439,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+lingcod raw,Fish and seafood,Eggs and egg products,Hen eggs,0.7632832527160645,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+orange roughy cooked,Fish and seafood,Fruit and fruit products,Oranges and similar-,0.715610921382904,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cisco raw,Fish and seafood,Eggs and egg products,Hen eggs,0.5088921189308167,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+florida pompano cooked,Fish and seafood,Meat and meat products,Bovine and pig fresh meat,0.14144635200500488,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+seatrout raw,Fish and seafood,Eggs and egg products,Hen eggs,0.43233534693717957,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pumpkin seed sunfish raw,"Fish and seafood | Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Pumpkin seeds,0.9997710585594177,Multiple heuristic categories; FoodEx2 fallback used
+salt mackerel,Manual: Fish and seafood,Fish and seafood,Smoked fish,0.5094812512397766,Multiple heuristic categories; FoodEx2 fallback used
+drum raw,Fish and seafood,Grains and grain-based products,Rice grain,0.24070392549037933,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pumpkin seed sunfish cooked,"Fish and seafood | Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Pumpkin seeds,0.9988344311714172,Multiple heuristic categories; FoodEx2 fallback used
+sheepshead cooked,Fish and seafood,Grains and grain-based products,Pita bread,0.6728328466415405,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+bass cooked,Fish and seafood,Vegetables and vegetable products,Summer squashes,0.2421708106994629,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+scup raw,Fish and seafood,Eggs and egg products,Hen eggs,0.3531479239463806,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sablefish cooked,Fish and seafood,Vegetables and vegetable products,Swedes,0.4296533465385437,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pout raw,Fish and seafood,Vegetables and vegetable products,Parsley,0.1748814582824707,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cusk raw,Fish and seafood,Meat and meat products,Horse fresh meat,0.900385856628418,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+orange roughy raw,Fish and seafood,Fruit and fruit products,Oranges,0.8564308285713196,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+yellowtail cooked,Fish and seafood,Meat and meat products,Frankfurt-type sausage,0.30692553520202637,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+yellowtail raw,Fish and seafood,Eggs and egg products,Hen egg yolk,0.4457927942276001,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cusk cooked,Fish and seafood,Meat and meat products,Mammals meat,0.4933001697063446,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sucker cooked,Fish and seafood,"Seasoning, sauces and condiments",Savoury extracts and sauce ingredients,0.08067343384027481,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+drum cooked,Fish and seafood,Grains and grain-based products,Rice grain,0.5340909957885742,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+seatrout cooked,Fish and seafood,Meat and meat products,Mammals meat,0.3273818790912628,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sardine canned in oil,Animal and vegetable fats and oils and primary derivatives thereof | Fish and seafood,Fish and seafood,Canned sardines,0.816363513469696,Multiple heuristic categories; FoodEx2 fallback used
+sardines in tomato sauce canned,"Seasoning, sauces and condiments",Fish and seafood,Canned tunas and similar,0.9168437719345093,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+eastern oyster canned,Fish and seafood,"Legumes, nuts, oilseeds and spices",Bitter almonds,0.2628343403339386,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tuna canned in oil,Animal and vegetable fats and oils and primary derivatives thereof | Fish and seafood,Fish and seafood,Canned tunas and similar,0.5070351958274841,Multiple heuristic categories; FoodEx2 fallback used
+abalone,Fish and seafood,"Products for non-standard diets, food imitates and food supplements",Herbal formulations and plant extracts,0.15463964641094208,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+eastern oyster cooked,Fish and seafood,"Seasoning, sauces and condiments",Oyster sauce,0.17544002830982208,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+shrimp imitation,Fish and seafood,"Products for non-standard diets, food imitates and food supplements",Imitation cream,0.9882112145423889,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+conch baked,Fish and seafood,Composite dishes,Meat based dishes,0.4328928589820862,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+eastern oyster fried,Fish and seafood,"Seasoning, sauces and condiments",Oyster sauce,0.7379111647605896,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cisco smoked,Fish and seafood,Meat and meat products,Processed whole meat products,0.2876024544239044,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+whiskey sour mix,Alcoholic beverages,Vegetables and vegetable products,Gherkins,0.2579439878463745,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tequila sunrise,Alcoholic beverages,Vegetables and vegetable products,Tomato puree,0.11895722150802612,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+coffee liqueur,"Coffee, cocoa, tea and infusions | Alcoholic beverages",Alcoholic beverages,Coffee liqueur,0.8604423999786377,Multiple heuristic categories; FoodEx2 fallback used
+late harvest white wine,Alcoholic beverages,Fruit and vegetable juices and nectars (including concentrates),Fruit nectars (min. 25-50% fruit as defined in EU legislation),0.37804481387138367,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pinot noir red wine,Alcoholic beverages,Fish and seafood,Surgeonfish,0.22883465886116028,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pinot gris grigio white wine,Alcoholic beverages,Eggs and egg products,Hen egg white,0.1585446149110794,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+riesling white wine,Alcoholic beverages,Grains and grain-based products,"Wheat bread and rolls, white (refined flour)",0.5016556978225708,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cabernet sauvignon red wine,Alcoholic beverages,Grains and grain-based products,Sorghum flour,0.41714659333229065,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+rice sake,Alcoholic beverages | Grains and grain-based products,Composite dishes,Cereal products and grains based soup,0.23743245005607605,Multiple heuristic categories; FoodEx2 fallback used
+white sugar,"Sugar and similar, confectionery and water-based sweet desserts",Fruit and fruit products,Fruit dessert thickened,0.3267647624015808,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+splenda sweetener,NA,"Sugar and similar, confectionery and water-based sweet desserts",Table-top sweeteners in liquid form,0.46660116314888,Low FoodEx2 relevance score; inspect manually
+white frosting dry,"Sugar and similar, confectionery and water-based sweet desserts","Legumes, nuts, oilseeds and spices",White pepper,0.14940719306468964,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+maple sugar,"Sugar and similar, confectionery and water-based sweet desserts",Fruit and fruit products,Fruit or fruit-vegetable puree,0.2495240420103073,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vanilla frosting,"Sugar and similar, confectionery and water-based sweet desserts",Composite dishes,Other desserts spoonable,0.333210289478302,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+aspartame sweetener,NA,"Sugar and similar, confectionery and water-based sweet desserts",Table-top sweeteners formulations,0.38932955265045166,Low FoodEx2 relevance score; inspect manually
+strawberry topping,Fruit and fruit products,"Seasoning, sauces and condiments",Dessert sauces/toppings,0.2802019417285919,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+almond paste,"Legumes, nuts, oilseeds and spices","Sugar and similar, confectionery and water-based sweet desserts",Marzipan raw mass,0.6819811463356018,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+popover dry mix,Grains and grain-based products,Fruit and fruit products,Jam of fruit / vegetables,0.5269458293914795,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tapioca pearls,"Starchy roots or tubers and products thereof, sugar plants","Major isolated ingredients, additives, flavours, baking and processing aids",Tapioca starch,0.997511625289917,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cottonseed flour low fat,"Manual: Legumes, nuts, oilseeds and spices",Grains and grain-based products,Cereal and cereal-like flours not separately listed,0.40236955881118774,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+acorn flour,"Legumes, nuts, oilseeds and spices",Grains and grain-based products,Wheat flour white,0.3014471232891083,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sesame flour low fat,NA,"Legumes, nuts, oilseeds and spices",Dried nuts/seeds and related flours and powders,0.4239988923072815,Low FoodEx2 relevance score; inspect manually
+apple pie,Composite dishes,Grains and grain-based products,Apple strudel,0.5696646571159363,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vanilla wafer pie crust,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Biscuits,0.5001546144485474,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate pie crust,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Fruit pie-tarts,0.4186844825744629,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+apple strudel,Fruit and fruit products,Grains and grain-based products,Apple strudel,0.9924324750900269,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate snack cake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Chocolate cake,0.7713825702667236,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+fruit fried pie,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Fruit pie-tarts,0.8355342745780945,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pumpkin pie,Composite dishes,"Seasoning, sauces and condiments",Condiments (including table-top formats),0.507114589214325,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+corn cake,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products",Grains and grain-based products,Puffed corn textured bread,0.40805867314338684,Multiple heuristic categories; FoodEx2 fallback used
+sponge snack cake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Sponge cake,0.9820321798324585,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+danish pastry with nuts,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Pastry based on laminated dough,0.6055898070335388,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate cream pie,"Manual: Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Rotation cooked layered cakes,0.3324151337146759,Multiple heuristic categories; FoodEx2 fallback used
+angel food cake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Sponge cake,0.3411327004432678,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+lemon meringue pie,"Sugar and similar, confectionery and water-based sweet desserts | Fruit and fruit products",Grains and grain-based products,Fruit pie-tarts,0.9768237471580505,Multiple heuristic categories; FoodEx2 fallback used
+danish pastry with cinnamon,"Sugar and similar, confectionery and water-based sweet desserts | Legumes, nuts, oilseeds and spices",Grains and grain-based products,Pastry based on laminated dough,0.9864602088928223,Multiple heuristic categories; FoodEx2 fallback used
+cinnamon coffeecake,"Legumes, nuts, oilseeds and spices",Grains and grain-based products,Cream custard cake,0.6882653832435608,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cheesecake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Cream cheese cake,0.9578072428703308,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+fruitcake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Fruit cake,0.9965332746505737,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+egg custard,"Sugar and similar, confectionery and water-based sweet desserts | Eggs and egg products",Milk and dairy products,Custard,0.9936989545822144,Multiple heuristic categories; FoodEx2 fallback used
+mince pie,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Fruit pie-tarts,0.7211578488349915,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+yellow cake with chocolate frosting,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Cakes,0.5526219606399536,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+danish pastry with fruit,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Croissant,0.3951968252658844,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+white cake with coconut frosting,"Sugar and similar, confectionery and water-based sweet desserts | Legumes, nuts, oilseeds and spices",Grains and grain-based products,Nut cream cake,0.8046714663505554,Multiple heuristic categories; FoodEx2 fallback used
+danish pastry with cheese,"Sugar and similar, confectionery and water-based sweet desserts | Milk and dairy products",Grains and grain-based products,Pastry based on laminated dough,0.8785349130630493,Multiple heuristic categories; FoodEx2 fallback used
+graham cracker pie crust,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products",Grains and grain-based products,Crackers and breadsticks,0.7308245897293091,Multiple heuristic categories; FoodEx2 fallback used
+blueberry pie,"Sugar and similar, confectionery and water-based sweet desserts | Fruit and fruit products",Grains and grain-based products,Fruit pie-tarts,0.825857400894165,Multiple heuristic categories; FoodEx2 fallback used
+yellow cake with vanilla frosting,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Cakes,0.905856192111969,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pie crust,"Sugar and similar, confectionery and water-based sweet desserts",Composite dishes,Pizza and similar with processed meat topping,0.6591562628746033,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate cake with chocolate frosting,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Chocolate cake,0.9975487589836121,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cheese coffeecake,Milk and dairy products,Grains and grain-based products,Cream cheese cake,0.4790843427181244,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vanilla cream pie,"Sugar and similar, confectionery and water-based sweet desserts | Milk and dairy products",Grains and grain-based products,Fruit pie-tarts,0.5745826363563538,Multiple heuristic categories; FoodEx2 fallback used
+pineapple cake,"Sugar and similar, confectionery and water-based sweet desserts | Fruit and fruit products",Grains and grain-based products,Fruit cake,0.9629300236701965,Multiple heuristic categories; FoodEx2 fallback used
+peach pie,"Sugar and similar, confectionery and water-based sweet desserts | Fruit and fruit products",Grains and grain-based products,Fruit pie-tarts,0.6965231895446777,Multiple heuristic categories; FoodEx2 fallback used
+pound cake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Plain cakes,0.9455897212028503,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pound cake bread,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products",Grains and grain-based products,Plain cakes,0.5676089525222778,Multiple heuristic categories; FoodEx2 fallback used
+white cake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Breadcrumbs,0.34879031777381897,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+coffeecake with chocolate frosting,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Cream cake,0.9249430298805237,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+popcorn cake,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products",Grains and grain-based products,"Popcorn (maize, popped)",0.9666913151741028,Multiple heuristic categories; FoodEx2 fallback used
+banana cream pie,"Sugar and similar, confectionery and water-based sweet desserts | Milk and dairy products | Fruit and fruit products",Grains and grain-based products,Fruit pie-tarts,0.6734876036643982,Multiple heuristic categories; FoodEx2 fallback used
+baked apple pie mcdonalds,Composite dishes,Grains and grain-based products,Fruit pie-tarts,0.9973281621932983,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sponge cake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Sponge cake,0.8107647895812988,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+yellow cake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Pastry based on laminated dough,0.5409677028656006,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+shortcake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Plain cakes,0.9735345244407654,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cherry pie,Composite dishes,Grains and grain-based products,Fruit pie-tarts,0.7502509355545044,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+dutch apple pie,Composite dishes,Grains and grain-based products,Apple strudel,0.4997464418411255,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate cake,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Chocolate cake,0.662783145904541,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+gingerbread,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Gingerbread,0.8424692749977112,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+butterscotch,"Sugar and similar, confectionery and water-based sweet desserts",Alcoholic beverages,Spirits made from fruits other than stone fruits,0.3192141056060791,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate coffee beans,"Manual: Sugar and similar, confectionery and water-based sweet desserts","Coffee, cocoa, tea and infusions","Coffee beans, roasted",0.4602821469306946,Multiple heuristic categories; FoodEx2 fallback used
+nougat with almonds,"Legumes, nuts, oilseeds and spices","Sugar and similar, confectionery and water-based sweet desserts",Nougat,0.9998063445091248,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+peanut butter fudge,"Sugar and similar, confectionery and water-based sweet desserts | Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Peanut butter,0.7753526568412781,Multiple heuristic categories; FoodEx2 fallback used
+raisins chocolate coated,"Sugar and similar, confectionery and water-based sweet desserts | Fruit and fruit products",Fruit and fruit products,Dried vine fruits (raisins etc.),0.7279161810874939,Multiple heuristic categories; FoodEx2 fallback used
+chocolate syrup,"Sugar and similar, confectionery and water-based sweet desserts","Seasoning, sauces and condiments",Chocolate sauce,0.9882915616035461,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+m ms milk chocolate mars,"Manual: Sugar and similar, confectionery and water-based sweet desserts","Sugar and similar, confectionery and water-based sweet desserts",Chocolate coated confectionery,0.518644392490387,Multiple heuristic categories; FoodEx2 fallback used
+milk chocolate with almonds,"Sugar and similar, confectionery and water-based sweet desserts | Milk and dairy products | Legumes, nuts, oilseeds and spices","Sugar and similar, confectionery and water-based sweet desserts",Milk chocolate,0.9842521548271179,Multiple heuristic categories; FoodEx2 fallback used
+m ms peanut chocolate mars,"Manual: Sugar and similar, confectionery and water-based sweet desserts","Sugar and similar, confectionery and water-based sweet desserts",Chocolate coated confectionery,0.9572442770004272,Multiple heuristic categories; FoodEx2 fallback used
+milk chocolate,"Manual: Sugar and similar, confectionery and water-based sweet desserts","Sugar and similar, confectionery and water-based sweet desserts",Milk chocolate,0.22649259865283966,Multiple heuristic categories; FoodEx2 fallback used
+skittles tropical mars,NA,"Sugar and similar, confectionery and water-based sweet desserts",Chocolate coated confectionery,0.19930601119995117,Low FoodEx2 relevance score; inspect manually
+amaranth cooked,Grains and grain-based products,Vegetables and vegetable products,Amaranth leaves,0.671785295009613,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+triticale,Grains and grain-based products,"Legumes, nuts, oilseeds and spices",Greater galangal roots,0.5979939103126526,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+barley raw,Grains and grain-based products,Vegetables and vegetable products,Parsley,0.5707533359527588,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+teff cooked,Grains and grain-based products,Vegetables and vegetable products,Spinaches,0.4883125424385071,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+popcorn oil popped,Animal and vegetable fats and oils and primary derivatives thereof | Grains and grain-based products,Grains and grain-based products,"Popcorn (maize, popped)",0.9995996356010437,Multiple heuristic categories; FoodEx2 fallback used
+cheese popcorn,Milk and dairy products | Grains and grain-based products,Grains and grain-based products,"Popcorn (maize, popped)",0.9968145489692688,Multiple heuristic categories; FoodEx2 fallback used
+teff raw,Grains and grain-based products,"Legumes, nuts, oilseeds and spices",Tamarind,0.19122330844402313,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+wheat sprouted,Grains and grain-based products,Meat and meat products,"Ham, pork",0.37651124596595764,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+caramel popcorn,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products",Grains and grain-based products,"Popcorn (maize, popped)",0.9994699358940125,Multiple heuristic categories; FoodEx2 fallback used
+amaranth raw,Grains and grain-based products,Vegetables and vegetable products,Amaranth leaves,0.9560081362724304,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cattail,Vegetables and vegetable products,Meat and meat products,Frankfurt-type sausage,0.16805952787399292,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+peanut granola bar,"Legumes, nuts, oilseeds and spices | Grains and grain-based products",Grains and grain-based products,"Biscuit with inclusions, filling or coating",0.5515966415405273,Multiple heuristic categories; FoodEx2 fallback used
+coconut granola bar,"Legumes, nuts, oilseeds and spices | Grains and grain-based products",Grains and grain-based products,"Biscuit with inclusions, filling or coating",0.6323570013046265,Multiple heuristic categories; FoodEx2 fallback used
+almond granola bar,"Legumes, nuts, oilseeds and spices | Grains and grain-based products",Grains and grain-based products,Cereal bars plain,0.7340496778488159,Multiple heuristic categories; FoodEx2 fallback used
+chocolate chip granola bar,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products",Grains and grain-based products,Cereal bars mixed,0.7353031039237976,Multiple heuristic categories; FoodEx2 fallback used
+milk cereal bar,Milk and dairy products | Grains and grain-based products,Grains and grain-based products,Cereal bars plain,0.5568491816520691,Multiple heuristic categories; FoodEx2 fallback used
+almond rice bar,"Legumes, nuts, oilseeds and spices | Grains and grain-based products",Grains and grain-based products,Cereal bars mixed,0.716581404209137,Multiple heuristic categories; FoodEx2 fallback used
+crisped rice bar,Grains and grain-based products,Composite dishes,Snacks other than chips and similar,0.5709317922592163,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+beef flavored rice raw,Meat and meat products | Grains and grain-based products,Meat and meat products,"Cow, ox or bull fresh meat",0.7284805774688721,Multiple heuristic categories; FoodEx2 fallback used
+chicken flavored rice raw,Manual: Grains and grain-based products,Composite dishes,"Rice, meat, and vegetables meal",0.6883201003074646,Multiple heuristic categories; FoodEx2 fallback used
+rice cracker cake,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products",Grains and grain-based products,Puffed cereals textured bread,0.5473777055740356,Multiple heuristic categories; FoodEx2 fallback used
+brown rice cake,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products",Grains and grain-based products,Puffed rice textured bread,0.8105288743972778,Multiple heuristic categories; FoodEx2 fallback used
+beef flavored rice cooked,Manual: Grains and grain-based products,Meat and meat products,"Ham, beef",0.3882548213005066,Multiple heuristic categories; FoodEx2 fallback used
+chicken flavored rice cooked,Manual: Grains and grain-based products,Meat and meat products,Chicken fresh meat,0.48951607942581177,Multiple heuristic categories; FoodEx2 fallback used
+cheese imitation,Milk and dairy products,"Products for non-standard diets, food imitates and food supplements",Imitation cheese,0.9421345591545105,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+kiwifruit gold,Fruit and fruit products,Grains and grain-based products,"Biscuits, sweet, plain",0.6358505487442017,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+rowan,Fruit and fruit products,"Products for non-standard diets, food imitates and food supplements",Herbal formulations and plant extracts,0.9102001786231995,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+muscadine grapes,Fruit and fruit products,"Products for non-standard diets, food imitates and food supplements",Mixed supplements/formulations,0.1923677921295166,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+honeydew melon,Fruit and fruit products,Vegetables and vegetable products,Melons,0.9802046418190002,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+yellow plantain fried,"Starchy roots or tubers and products thereof, sugar plants",Fruit and fruit products,Plantains,0.9995076656341553,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+lime,Fruit and fruit products,Fruit and vegetable juices and nectars (including concentrates),Fruit juice concentrates,0.967674732208252,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+abiyuch,NA,Vegetables and vegetable products,Amaranth leaves,0.2926011383533478,Low FoodEx2 relevance score; inspect manually
+horned melon kiwano,Fruit and fruit products,Vegetables and vegetable products,Canned/jarred vegetables,0.42472368478775024,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+fruit walnut salad mcdonalds,"Legumes, nuts, oilseeds and spices",Composite dishes,Salads,0.4740074872970581,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+plantain cooked,"Starchy roots or tubers and products thereof, sugar plants",Fruit and fruit products,Plantains,0.9988831877708435,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+crab apple,Fish and seafood | Fruit and fruit products,Fruit and fruit products,Crab apples,0.8636568188667297,Multiple heuristic categories; FoodEx2 fallback used
+plantain raw,"Starchy roots or tubers and products thereof, sugar plants",Fruit and fruit products,Plantains,0.9921860694885254,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+plantain fried,"Starchy roots or tubers and products thereof, sugar plants",Fruit and fruit products,Plantains,0.9964298605918884,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+carambola starfruit,Fruit and fruit products,Grains and grain-based products,"Biscuits, sweet, plain",0.396602600812912,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+melon balls,Fruit and fruit products,Grains and grain-based products,Muffins,0.1373790055513382,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+jeijoa,NA,Meat and meat products,Preserved or partly preserved sausages,0.4889572262763977,Low FoodEx2 relevance score; inspect manually
+groundcherries,Fruit and fruit products,Grains and grain-based products,Processed maize-based flakes,0.17940136790275574,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+rambutan canned,Fruit and fruit products,Meat and meat products,Canned meat,0.28654858469963074,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+mangosteen canned,Fruit and fruit products,"Legumes, nuts, oilseeds and spices",Peas (without pods) and similar-,0.3876851201057434,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+grapes canned,Fruit and fruit products,Vegetables and vegetable products,Canned/jarred vegetables,0.6083282232284546,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+plantain chips,"Starchy roots or tubers and products thereof, sugar plants",Fruit and fruit products,Fruit chips,0.9997766613960266,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+mamey sapote,Fruit and fruit products,Vegetables and vegetable products,Dried mushrooms,0.3521462380886078,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+naranjilla lulo pulp,Fruit and fruit products,Milk and dairy products,Cream cheese,0.6582919955253601,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+coconut meat,"Legumes, nuts, oilseeds and spices",Meat and meat products,Chicken fresh meat,0.5008106827735901,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+casaba melon,Fruit and fruit products,Vegetables and vegetable products,Melons,0.9470727443695068,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+coriander leaves raw,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Coriander leaves,1,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pasilla peppers dried,NA,"Legumes, nuts, oilseeds and spices","Peppers, dried",0.42842334508895874,Low FoodEx2 relevance score; inspect manually
+butterbur,Vegetables and vegetable products,Grains and grain-based products,Fruit pie-tarts,0.8354416489601135,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+curry powder,"Legumes, nuts, oilseeds and spices","Seasoning, sauces and condiments",Curry powder,0.9992586970329285,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+french beans raw,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Beans (with pods) and similar-,0.5995163321495056,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+black turtle beans raw,"Manual: Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Black eyed peas (without pods),0.645048975944519,Multiple heuristic categories; FoodEx2 fallback used
+fava beans raw,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Runner beans (with pods),0.42365139722824097,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+snap beans canned,Vegetables and vegetable products,"Legumes, nuts, oilseeds and spices",Canned or jarred common beans,0.4494851231575012,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+mung beans raw,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Mung bean sprouts,0.5214894413948059,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+yellow beans raw,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Runner beans (with pods),0.41153743863105774,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cranberry beans canned,"Manual: Legumes, nuts, oilseeds and spices",Fruit and vegetable juices and nectars (including concentrates),"Juice concentrate, cranberry",0.6026385426521301,Multiple heuristic categories; FoodEx2 fallback used
+mothbeans raw,NA,Meat and meat products,"Chicken, other slaughtering products",0.12758396565914154,Low FoodEx2 relevance score; inspect manually
+mothbeans cooked,NA,"Legumes, nuts, oilseeds and spices",Soyabeans and similar-,0.4303741753101349,Low FoodEx2 relevance score; inspect manually
+cranberry beans raw,"Manual: Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Beans (dry) and similar-,0.5387749671936035,Multiple heuristic categories; FoodEx2 fallback used
+meat extender,"Manual: Products for non-standard diets, food imitates and food supplements",Composite dishes,Meat based dishes,0.16229702532291412,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+poultry salad,Meat and meat products,Composite dishes,Prepared meat salad,0.9877951145172119,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ham salad,Meat and meat products,Composite dishes,Prepared mixed egg/meat/fish/vegetable salad,0.5121551752090454,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pork olive loaf,Meat and meat products,Fruit and fruit products,Table olives ready for consumption,0.6551489233970642,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+honey loaf,"Sugar and similar, confectionery and water-based sweet desserts",Composite dishes,Meat loaf,0.3563295900821686,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+peppered loaf,Manual: Meat and meat products,Grains and grain-based products,Bread and rolls with special ingredients added,0.1983237862586975,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+turkey roll,Composite dishes,Meat and meat products,Cooked turkey meat,0.5461758375167847,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+yachtwurst cooked,Meat and meat products,Vegetables and vegetable products,Sweet peppers,0.23716914653778076,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+emu fillet cooked,Meat and meat products,Fish and seafood,Tilapias and similar,0.11231750249862671,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+emu drums cooked,Manual: Meat and meat products,Milk and dairy products,Custard,0.34648552536964417,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+green turtle raw,"Amphibians, reptiles, and terrestrial invertebrates",Fruit and fruit products,Gages,0.21919836103916168,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ostrich tip cooked,Meat and meat products,Vegetables and vegetable products,Head cabbages,0.23569832742214203,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+caribou cooked,Meat and meat products,Vegetables and vegetable products,Carrots,0.1975756585597992,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ostrich round raw,Meat and meat products,Vegetables and vegetable products,Red cabbages,0.1784331500530243,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ostrich fan raw,Meat and meat products,Eggs and egg products,Hen eggs,0.4583556652069092,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ostrich top loin raw,Meat and meat products,Vegetables and vegetable products,Spring onions,0.36727866530418396,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+honey smoked ham cooked,Manual: Meat and meat products,Meat and meat products,Cured seasoned poultry meat,0.40050581097602844,Multiple heuristic categories; FoodEx2 fallback used
+boston butt steak raw,Meat and meat products,Composite dishes,Mushroom based dishes,0.237129345536232,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+salt pork raw,Manual: Meat and meat products,Eggs and egg products,Hen eggs,0.9920943379402161,Multiple heuristic categories; FoodEx2 fallback used
+quail egg,Manual: Eggs and egg products,Eggs and egg products,Quail eggs,0.9657752513885498,Multiple heuristic categories; FoodEx2 fallback used
+duck egg,Manual: Eggs and egg products,Eggs and egg products,Duck eggs,0.8691665530204773,Multiple heuristic categories; FoodEx2 fallback used
+chocolate pudding fat free,"Sugar and similar, confectionery and water-based sweet desserts",Milk and dairy products,Starchy pudding,0.7882034182548523,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tapioca pudding,"Sugar and similar, confectionery and water-based sweet desserts | Starchy roots or tubers and products thereof, sugar plants",Milk and dairy products,Starchy pudding,0.38261139392852783,Multiple heuristic categories; FoodEx2 fallback used
+tapioca pudding fat free,"Sugar and similar, confectionery and water-based sweet desserts | Starchy roots or tubers and products thereof, sugar plants",Milk and dairy products,Starchy pudding,0.9067130088806152,Multiple heuristic categories; FoodEx2 fallback used
+chocolate pudding,"Sugar and similar, confectionery and water-based sweet desserts",Milk and dairy products,Starchy pudding,0.9302024245262146,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+lemon pudding,"Manual: Sugar and similar, confectionery and water-based sweet desserts",Milk and dairy products,Starchy pudding,0.7065398693084717,Multiple heuristic categories; FoodEx2 fallback used
+vanilla pudding,"Sugar and similar, confectionery and water-based sweet desserts",Milk and dairy products,Custard,0.3563990592956543,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+profeel proteiinirahka valio,Manual: Milk and dairy products,Composite dishes,Other desserts spoonable,0.6153433322906494,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate frozen yogurt,"Sugar and similar, confectionery and water-based sweet desserts | Milk and dairy products",Milk and dairy products,Frozen yoghurt,0.9905238747596741,Multiple heuristic categories; FoodEx2 fallback used
+glucerna abbott,"Products for non-standard diets, food imitates and food supplements",Milk and dairy products,"Cheese, fourme d'ambert",0.291157066822052,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+smoothie high protein creamy chocolate slimfast,"Sugar and similar, confectionery and water-based sweet desserts","Products for non-standard diets, food imitates and food supplements",Single meal replacement for weight reduction,0.29040244221687317,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate powder for milk,"Manual: Coffee, cocoa, tea and infusions","Sugar and similar, confectionery and water-based sweet desserts",Milk chocolate,0.30890366435050964,Multiple heuristic categories; FoodEx2 fallback used
+coconut water,Water and water-based beverages,Fruit and vegetable juices and nectars (including concentrates),Coconut water,0.9871799349784851,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+instant coffee with water decaffeinated,"Water and water-based beverages | Coffee, cocoa, tea and infusions","Coffee, cocoa, tea and infusions",Instant coffee (beverage),0.9957055449485779,Multiple heuristic categories; FoodEx2 fallback used
+instant coffee with water,"Water and water-based beverages | Coffee, cocoa, tea and infusions","Coffee, cocoa, tea and infusions",Instant coffee (beverage),0.9969010353088379,Multiple heuristic categories; FoodEx2 fallback used
+energy drink sugar free red bull,"Water and water-based beverages | Sugar and similar, confectionery and water-based sweet desserts",Water and water-based beverages,Energy drinks,0.9999815225601196,Multiple heuristic categories; FoodEx2 fallback used
+amp energy pepsi,NA,Animal and vegetable fats and oils and primary derivatives thereof,Seed oils,0.362887442111969,Low FoodEx2 relevance score; inspect manually
+cranberry apricot juice,Fruit and vegetable juices and nectars (including concentrates),Water and water-based beverages,"Fruit soft drink, mixed fruit",0.573225736618042,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tamarind nectar,Fruit and vegetable juices and nectars (including concentrates) | Fruit and fruit products,Fruit and vegetable juices and nectars (including concentrates),Fruit nectars (min. 25-50% fruit as defined in EU legislation),0.8213684558868408,Multiple heuristic categories; FoodEx2 fallback used
+horchata,Water and water-based beverages,"Products for non-standard diets, food imitates and food supplements",Milk imitates,0.9839960932731628,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+fruit punch,Water and water-based beverages,Alcoholic beverages,Punch,0.8456848859786987,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+apricot nectar,Fruit and vegetable juices and nectars (including concentrates) | Fruit and fruit products,Fruit and vegetable juices and nectars (including concentrates),"Nectar, apricot",0.9997478127479553,Multiple heuristic categories; FoodEx2 fallback used
+fruit flavored water,Water and water-based beverages,"Coffee, cocoa, tea and infusions",Fruit infusion,0.5037930607795715,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ice tea lemon flavor nestle,Manual: Water and water-based beverages,Water and water-based beverages,"Soft drink, mixed flavours",0.47214585542678833,Multiple heuristic categories; FoodEx2 fallback used
+cream soda,Manual: Water and water-based beverages,Water and water-based beverages,"Soft drink, flavoured, no fruit",0.24579711258411407,Multiple heuristic categories; FoodEx2 fallback used
+chocolate soda,"Water and water-based beverages | Sugar and similar, confectionery and water-based sweet desserts","Sugar and similar, confectionery and water-based sweet desserts",Chocolate and similar,0.5498157143592834,Multiple heuristic categories; FoodEx2 fallback used
+instant lemon tea,"Coffee, cocoa, tea and infusions | Fruit and fruit products",Water and water-based beverages,Powdered drink bases,0.8927977681159973,Multiple heuristic categories; FoodEx2 fallback used
+instant lemon tea sweetened,"Coffee, cocoa, tea and infusions | Fruit and fruit products",Water and water-based beverages,Powdered drink bases,0.5235832929611206,Multiple heuristic categories; FoodEx2 fallback used
+clam tomato juice,Fruit and vegetable juices and nectars (including concentrates) | Fish and seafood,Fruit and vegetable juices and nectars (including concentrates),"Juice, tomato",0.8828623294830322,Multiple heuristic categories; FoodEx2 fallback used
+acorn dried,"Legumes, nuts, oilseeds and spices",Grains and grain-based products,Dried pasta,0.8942413330078125,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+peanut topping mcdonalds,"Legumes, nuts, oilseeds and spices","Seasoning, sauces and condiments",Tomato ketchup and related sauces,0.32958823442459106,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pumpkin squash seeds dried,Vegetables and vegetable products,"Legumes, nuts, oilseeds and spices",Pumpkin seeds,0.9998871088027954,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+lotus seeds dried,NA,"Legumes, nuts, oilseeds and spices",Anise seed,0.1672113537788391,Low FoodEx2 relevance score; inspect manually
+flaxseeds,"Legumes, nuts, oilseeds and spices",Animal and vegetable fats and oils and primary derivatives thereof,Linseed oil,0.7020259499549866,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+valencia peanuts raw,"Legumes, nuts, oilseeds and spices",Grains and grain-based products,Puffed corn textured bread,0.13865049183368683,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+dill seeds,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Dill leaves,0.9366816282272339,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+acorn raw,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Asparagus,0.3489489257335663,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+lotus seeds raw,NA,"Starchy roots or tubers and products thereof, sugar plants",Lotus roots,0.18579024076461792,Low FoodEx2 relevance score; inspect manually
+studentenfutter alnatura,"Manual: Legumes, nuts, oilseeds and spices",Grains and grain-based products,Crackers and breadsticks,0.23274415731430054,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pumpkin squash seeds roasted,Vegetables and vegetable products,"Legumes, nuts, oilseeds and spices",Pumpkin seeds,0.999681830406189,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+water chestnut raw,"Water and water-based beverages | Starchy roots or tubers and products thereof, sugar plants","Starchy roots or tubers and products thereof, sugar plants",Other tropical root and tuber vegetables,0.39459311962127686,Multiple heuristic categories; FoodEx2 fallback used
+celery seeds,Vegetables and vegetable products,"Legumes, nuts, oilseeds and spices",Celery seed,0.38205453753471375,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+hickorynuts dried,"Manual: Legumes, nuts, oilseeds and spices",Fruit and fruit products,Dried apricots,0.3279312252998352,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chinese chestnuts roasted,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Root and tuber vegetables (excluding starchy- and sugar-),0.18706566095352173,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+watermelon seed kernels dried,Fruit and fruit products,"Legumes, nuts, oilseeds and spices",Watermelon seeds,0.9996116757392883,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+water chestnut canned,"Water and water-based beverages | Starchy roots or tubers and products thereof, sugar plants","Starchy roots or tubers and products thereof, sugar plants",Other tropical root and tuber vegetables,0.8728482723236084,Multiple heuristic categories; FoodEx2 fallback used
+virginia peanuts raw,"Legumes, nuts, oilseeds and spices",Eggs and egg products,Hen eggs,0.768308699131012,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sunflower seed butter,"Animal and vegetable fats and oils and primary derivatives thereof | Legumes, nuts, oilseeds and spices","Legumes, nuts, oilseeds and spices",Sunflower seeds,0.9215931296348572,Multiple heuristic categories; FoodEx2 fallback used
+hazelnut oil,"Animal and vegetable fats and oils and primary derivatives thereof | Legumes, nuts, oilseeds and spices",Animal and vegetable fats and oils and primary derivatives thereof,Seed oils,0.9662814140319824,Multiple heuristic categories; FoodEx2 fallback used
+menhaden fish oil,Animal and vegetable fats and oils and primary derivatives thereof,"Products for non-standard diets, food imitates and food supplements","Formulations containing special fatty acids (e.g. Omega-3, essential fatty acids)",0.6197383403778076,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cod liver fish oil,Animal and vegetable fats and oils and primary derivatives thereof | Meat and meat products,"Products for non-standard diets, food imitates and food supplements","Formulations containing special fatty acids (e.g. Omega-3, essential fatty acids)",0.3865916132926941,Multiple heuristic categories; FoodEx2 fallback used
+sardine oil,Animal and vegetable fats and oils and primary derivatives thereof | Fish and seafood,Fish and seafood,Canned sardines,0.6871842741966248,Multiple heuristic categories; FoodEx2 fallback used
+cupu assu oil,Animal and vegetable fats and oils and primary derivatives thereof,"Seasoning, sauces and condiments",Salt,0.134147047996521,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sesame butter,Animal and vegetable fats and oils and primary derivatives thereof,"Legumes, nuts, oilseeds and spices",Sesame paste (tahini) (sesamus indicum),0.48223283886909485,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+margarine with salt,"Seasoning, sauces and condiments | Animal and vegetable fats and oils and primary derivatives thereof",Animal and vegetable fats and oils and primary derivatives thereof,Shortening and similar baking fats,0.860764741897583,Multiple heuristic categories; FoodEx2 fallback used
+nutmeg butter oil,Manual: Animal and vegetable fats and oils and primary derivatives thereof,Vegetables and vegetable products,Yardlong beans (with pods),0.7929866909980774,Multiple heuristic categories; FoodEx2 fallback used
+almond butter,"Legumes, nuts, oilseeds and spices","Products for non-standard diets, food imitates and food supplements",Almond drink,0.6137574315071106,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sour cream shoprite,Milk and dairy products,Composite dishes,Vegetable based dishes,0.4463251531124115,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+beef tallow,Manual: Animal and vegetable fats and oils and primary derivatives thereof,Animal and vegetable fats and oils and primary derivatives thereof,Beef tallow (including processed suet),0.9886877536773682,Multiple heuristic categories; FoodEx2 fallback used
+goose fat,Meat and meat products,Animal and vegetable fats and oils and primary derivatives thereof,"Goose fat, processed",0.903935968875885,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+duck fat,Meat and meat products,Animal and vegetable fats and oils and primary derivatives thereof,"Duck fat, processed",0.9611139297485352,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+mutton tallow,Manual: Animal and vegetable fats and oils and primary derivatives thereof,Meat and meat products,Sheep (adult) fresh meat,0.9987678527832031,Multiple heuristic categories; FoodEx2 fallback used
+almond oil,"Animal and vegetable fats and oils and primary derivatives thereof | Legumes, nuts, oilseeds and spices",Animal and vegetable fats and oils and primary derivatives thereof,Almond oil,0.8264617323875427,Multiple heuristic categories; FoodEx2 fallback used
+cashew butter,"Legumes, nuts, oilseeds and spices",Animal and vegetable fats and oils and primary derivatives thereof,Butter,0.2604411840438843,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+avocado oil,Animal and vegetable fats and oils and primary derivatives thereof | Fruit and fruit products,Animal and vegetable fats and oils and primary derivatives thereof,Other plant oils,0.9906352162361145,Multiple heuristic categories; FoodEx2 fallback used
+vegetable palm kernel oil,Animal and vegetable fats and oils and primary derivatives thereof | Vegetables and vegetable products,Animal and vegetable fats and oils and primary derivatives thereof,"Palm kernel oil, edible",0.9830566048622131,Multiple heuristic categories; FoodEx2 fallback used
+wheat germ oil,Animal and vegetable fats and oils and primary derivatives thereof | Grains and grain-based products,Animal and vegetable fats and oils and primary derivatives thereof,Wheat germ oil,0.9697996377944946,Multiple heuristic categories; FoodEx2 fallback used
+corn granola oil,Animal and vegetable fats and oils and primary derivatives thereof | Grains and grain-based products,Grains and grain-based products,Mixed breakfast cereals,0.48470398783683777,Multiple heuristic categories; FoodEx2 fallback used
+mustard oil,"Seasoning, sauces and condiments | Animal and vegetable fats and oils and primary derivatives thereof","Seasoning, sauces and condiments",Mustard and related sauces,0.5551112294197083,Multiple heuristic categories; FoodEx2 fallback used
+rice bran oil,Animal and vegetable fats and oils and primary derivatives thereof | Grains and grain-based products,Animal and vegetable fats and oils and primary derivatives thereof,Other plant oils,0.9890473484992981,Multiple heuristic categories; FoodEx2 fallback used
+vegetable macaroni dry,Manual: Grains and grain-based products,Composite dishes,"Pasta, cooked, with vegetables",0.26123297214508057,Multiple heuristic categories; FoodEx2 fallback used
+chow mein noodles,Composite dishes,Grains and grain-based products,Glass noodle,0.44830816984176636,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vegetable macaroni cooked,Manual: Grains and grain-based products,Grains and grain-based products,Dried durum pasta,0.3272894322872162,Multiple heuristic categories; FoodEx2 fallback used
+spinach spaghetti dry,Grains and grain-based products | Vegetables and vegetable products,Grains and grain-based products,Dried durum pasta,0.7041786909103394,Multiple heuristic categories; FoodEx2 fallback used
+pasta marinara and ground beef sauce,Manual: Composite dishes,Grains and grain-based products,Asian-style noodles other than glass noodles,0.36338260769844055,Multiple heuristic categories; FoodEx2 fallback used
+pasta cooked,Grains and grain-based products,Composite dishes,"Pasta, plain (not stuffed), cooked",0.4023858904838562,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+spinach egg noodles dry,Manual: Grains and grain-based products,Grains and grain-based products,Dried egg pasta,0.3803427219390869,Multiple heuristic categories; FoodEx2 fallback used
+waffle,Composite dishes,"Sugar and similar, confectionery and water-based sweet desserts",Sweet bars and other formed sweet masses,0.8513039946556091,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+baked taco shell,Manual: Grains and grain-based products,Fish and seafood,Fish (meat),0.353843629360199,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+puff pastry,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Pastry based on laminated dough,0.5538601279258728,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+warm cinnamon roll mcdonalds,"Manual: Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,"Wheat bread and rolls, white (refined flour)",0.3117327392101288,Multiple heuristic categories; FoodEx2 fallback used
+buttermilk waffle,Composite dishes,Milk and dairy products,Buttermilk,0.7064731121063232,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+glazed donut,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Doughnuts-berliner,0.9906891584396362,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+donut with jelly filling,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Doughnuts-berliner,0.9536165595054626,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sweet cinnamon rolls,"Legumes, nuts, oilseeds and spices",Grains and grain-based products,Cream cake,0.25292062759399414,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+french cruller donut,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Beignets,0.994036078453064,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pancakes,NA,Grains and grain-based products,"Biscuits, sweet, plain",0.4968097507953644,Low FoodEx2 relevance score; inspect manually
+chocolate donut,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Doughnuts-berliner,0.940883219242096,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sweet cheese rolls,Milk and dairy products,Grains and grain-based products,"Croissant, filled with cream",0.9013758897781372,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+eclair,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Éclair,0.9996930360794067,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+donut with cream filling,"Sugar and similar, confectionery and water-based sweet desserts | Milk and dairy products",Grains and grain-based products,Doughnuts-berliner,0.9985490441322327,Multiple heuristic categories; FoodEx2 fallback used
+fruit toaster pastry,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Biscuits,0.29571056365966797,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+donut,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Sponge cake,0.5875203013420105,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+keikitos,NA,Composite dishes,Corn curls,0.39130130410194397,Low FoodEx2 relevance score; inspect manually
+chocolate coated donut,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Doughnuts-berliner,0.3967491388320923,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+waffle toasted,Composite dishes,Grains and grain-based products,Waffles,0.9374310970306396,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cinnamon toaster pastry,"Manual: Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Cream custard cake,0.29544371366500854,Multiple heuristic categories; FoodEx2 fallback used
+egg bread toasted,Manual: Grains and grain-based products,Grains and grain-based products,"Wheat bread and rolls, brown or wholemeal",0.30926135182380676,Multiple heuristic categories; FoodEx2 fallback used
+banana bread,Grains and grain-based products | Fruit and fruit products,Grains and grain-based products,Sponge cake,0.6040889620780945,Multiple heuristic categories; FoodEx2 fallback used
+arepa,Grains and grain-based products,Vegetables and vegetable products,Asparagus,0.4873335659503937,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+garlic bread,Grains and grain-based products | Vegetables and vegetable products,Grains and grain-based products,Bread and rolls with special ingredients added,0.863950252532959,Multiple heuristic categories; FoodEx2 fallback used
+egg bread,Manual: Grains and grain-based products,Grains and grain-based products,Bread and rolls with special ingredients added,0.48138874769210815,Multiple heuristic categories; FoodEx2 fallback used
+cheese bread,Manual: Grains and grain-based products,Grains and grain-based products,Bread and rolls with special ingredients added,0.33168354630470276,Multiple heuristic categories; FoodEx2 fallback used
+cinnamon raisin bagel,"Legumes, nuts, oilseeds and spices | Grains and grain-based products",Grains and grain-based products,Bread and rolls with special ingredients added,0.6299213767051697,Multiple heuristic categories; FoodEx2 fallback used
+egg bagel,Manual: Grains and grain-based products,Grains and grain-based products,Pretzels,0.25874388217926025,Multiple heuristic categories; FoodEx2 fallback used
+oat bran dinner roll,Grains and grain-based products,"Products for non-standard diets, food imitates and food supplements","Imitation yoghurt, non soy",0.3266734182834625,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pecan shortbread cookies,"Sugar and similar, confectionery and water-based sweet desserts | Legumes, nuts, oilseeds and spices",Grains and grain-based products,"Biscuit with inclusions, filling or coating",0.5976224541664124,Multiple heuristic categories; FoodEx2 fallback used
+oatmeal cookies,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products",Grains and grain-based products,"Biscuits, oat meal",0.9498242139816284,Multiple heuristic categories; FoodEx2 fallback used
+chocolate wafers,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Wafers,0.9519362449645996,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vanilla wafers low fat,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Wafers,0.7800413966178894,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate chip cookies mcdonalds,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,"Biscuit with inclusions, filling or coating",0.9243495464324951,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+gingersnap cookies,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,"Biscuits, sweet, plain",0.9203372597694397,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+brownie,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Chocolate-based cakes,0.542971670627594,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+shortbread cookies,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,"Biscuits, sweet, plain",0.8829135298728943,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+oatmeal cookies with raisins,"Sugar and similar, confectionery and water-based sweet desserts | Grains and grain-based products | Fruit and fruit products",Grains and grain-based products,"Biscuit with inclusions, filling or coating",0.9111138582229614,Multiple heuristic categories; FoodEx2 fallback used
+peanut butter sandwich cookies,"Manual: Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Biscuits,0.27097195386886597,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sugar cookies,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,"Biscuits, sweet, plain",0.30554917454719543,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate covered graham crackers,"Manual: Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Chocolate cake,0.3653264343738556,Multiple heuristic categories; FoodEx2 fallback used
+raisin cookies,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,"Biscuit with inclusions, filling or coating",0.8962493538856506,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vanilla wafers,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Wafers,0.9716739654541016,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+peanut butter cookies,"Sugar and similar, confectionery and water-based sweet desserts | Legumes, nuts, oilseeds and spices",Grains and grain-based products,"Biscuits, sweet, plain",0.728155255317688,Multiple heuristic categories; FoodEx2 fallback used
+vanilla sandwich cookie,Composite dishes,Grains and grain-based products,"Biscuit with inclusions, filling or coating",0.6570965647697449,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sugar wafers with creme filling,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Wafers,0.9967722296714783,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cheese puffs,Milk and dairy products,Composite dishes,Corn curls,0.5340131521224976,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+trail mix,"Legumes, nuts, oilseeds and spices",Alcoholic beverages,Cocktail drink,0.3008430600166321,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+corn cones,Grains and grain-based products,Composite dishes,Corn curls,0.3308628797531128,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate pretzels,"Sugar and similar, confectionery and water-based sweet desserts",Grains and grain-based products,Pretzels,0.8799721002578735,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+french toast sticks,Composite dishes,Grains and grain-based products,Rusk,0.7692815661430359,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+milk crackers,Milk and dairy products,Grains and grain-based products,Crackers and breadsticks,0.4236123561859131,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+matzo crackers with egg,Eggs and egg products | Grains and grain-based products,Grains and grain-based products,Crackers and breadsticks,0.7478628158569336,Multiple heuristic categories; FoodEx2 fallback used
+tropical trail mix,"Legumes, nuts, oilseeds and spices",Fruit and fruit products,Canned fruit cocktail,0.2447102665901184,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+corn tostada shell,Manual: Grains and grain-based products,Eggs and egg products,Hen eggs,0.5431036353111267,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+trail mix with chocolate chips,"Manual: Legumes, nuts, oilseeds and spices",Grains and grain-based products,Doughnuts-berliner,0.49460920691490173,Multiple heuristic categories; FoodEx2 fallback used
+matzo crackers with egg onion,Eggs and egg products | Grains and grain-based products | Vegetables and vegetable products,Grains and grain-based products,Crackers and breadsticks,0.9684125185012817,Multiple heuristic categories; FoodEx2 fallback used
+cornnuts,Manual: Grains and grain-based products,Milk and dairy products,Fresh uncured cheese,0.655317485332489,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+bagel chips,Grains and grain-based products,Composite dishes,Potato crisps from potato slices,0.43700531125068665,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato sticks,"Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Potato starch-based snacks,0.449532151222229,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+french fries,"Starchy roots or tubers and products thereof, sugar plants",Animal and vegetable fats and oils and primary derivatives thereof,Butter,0.5138056874275208,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato scalloped,"Starchy roots or tubers and products thereof, sugar plants","Major isolated ingredients, additives, flavours, baking and processing aids",Potato starch,0.22119346261024475,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cottage fries,"Manual: Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Vegetable based dishes,0.3269386887550354,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+mashed potatoes,"Starchy roots or tubers and products thereof, sugar plants",Milk and dairy products,Milk,0.6598480343818665,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+mashed potato with milk and butter,Composite dishes,Animal and vegetable fats and oils and primary derivatives thereof,Butter,0.7474531531333923,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato pancake,Composite dishes,Grains and grain-based products,Pancakes,0.9392853379249573,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato puffs,"Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Puffs/curls-type extruded snack,0.9534854888916016,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potatoes canned,"Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Pan-fried potato,0.46736666560173035,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+nacho cheese tortilla chips low fat,Manual: Grains and grain-based products,Composite dishes,Tortilla chips,0.9889088273048401,Multiple heuristic categories; FoodEx2 fallback used
+corn chips barbecue,Grains and grain-based products,Composite dishes,Corn chips,0.9983658194541931,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+corn chips unsalted,Grains and grain-based products,Composite dishes,Corn chips,0.99446868896484375,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato chips fat free,"Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Potato crisps or sticks,0.7689423561096191,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato chips reduced fat,"Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Potato crisps from potato slices,0.7644385099411011,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato chips cheese,"Manual: Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Potato crisps or sticks,0.6481502652168274,Multiple heuristic categories; FoodEx2 fallback used
+tortilla chips low fat,Grains and grain-based products,Composite dishes,Tortilla chips,0.9623971581459045,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+ranch flavor tortilla chips,Grains and grain-based products,Composite dishes,Corn chips,0.9093133807182312,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato chips,"Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Potato crisps from potato slices,0.6299306154251099,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sweet potato chips,"Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Chips/crisps,0.5456253886222839,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vegetable chips,Vegetables and vegetable products,Composite dishes,"Fried or extruded cereal, seed or root-based products",0.6443487405776978,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+taco flavor tortilla chips,Manual: Grains and grain-based products,Composite dishes,Tortilla chips,0.9591484665870667,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato chips barbecue,"Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Potato crisps or sticks,0.886843740940094,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+potato chips sour cream and onion,"Manual: Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Potato crisps or sticks,0.9450101852416992,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+adobo fresco,"Seasoning, sauces and condiments",Vegetables and vegetable products,Sweet peppers,0.2020266354084015,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chili pepper sauce red,"Manual: Seasoning, sauces and condiments",Vegetables and vegetable products,Chili peppers,0.7471606135368347,Multiple heuristic categories; FoodEx2 fallback used
+chili pepper sauce green,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments",Vegetables-based cooked sauce,0.36109140515327454,Multiple heuristic categories; FoodEx2 fallback used
+red wine vinegar,"Alcoholic beverages | Seasoning, sauces and condiments","Seasoning, sauces and condiments","Vinegar, wine",0.9688666462898254,Multiple heuristic categories; FoodEx2 fallback used
+coleslaw dressing reduced fat,Composite dishes,"Seasoning, sauces and condiments",Salad dressing,0.5722810626029968,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+guava sauce cooked,"Manual: Seasoning, sauces and condiments",Fruit and fruit products,Guavas,0.18124933540821075,Multiple heuristic categories; FoodEx2 fallback used
+peppercorn dressing,NA,"Seasoning, sauces and condiments",Salad dressing,0.3851189911365509,Low FoodEx2 relevance score; inspect manually
+sorghum syrup,"Sugar and similar, confectionery and water-based sweet desserts",Water and water-based beverages,Liquid drink bases (including concentrates and home-made preparations),0.9955160021781921,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sweet sour dressing,"Manual: Seasoning, sauces and condiments",Composite dishes,Salads,0.3124960958957672,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sofrito,"Seasoning, sauces and condiments",Composite dishes,Fish and seafood based dishes,0.3512093126773834,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+turkey gravy instant,"Manual: Seasoning, sauces and condiments",Meat and meat products,Turkey fresh meat,0.7893229722976685,Multiple heuristic categories; FoodEx2 fallback used
+cranberry sauce sweetened,"Manual: Seasoning, sauces and condiments",Fruit and vegetable juices and nectars (including concentrates),"Juice concentrate, cranberry",0.9057323932647705,Multiple heuristic categories; FoodEx2 fallback used
+coleslaw dressing,Composite dishes,"Seasoning, sauces and condiments",Salad dressing,0.6658943295478821,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+onion gravy dry,"Manual: Seasoning, sauces and condiments",Vegetables and vegetable products,Onions,0.5935277342796326,Multiple heuristic categories; FoodEx2 fallback used
+bacon tomato dressing,Meat and meat products | Vegetables and vegetable products,Meat and meat products,Bacon,0.24606743454933167,Multiple heuristic categories; FoodEx2 fallback used
+pancake syrup,Composite dishes,Grains and grain-based products,Pancakes,0.8719403743743896,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vinegar oil dressing,"Seasoning, sauces and condiments | Animal and vegetable fats and oils and primary derivatives thereof","Seasoning, sauces and condiments",Salad dressing,0.9926375150680542,Multiple heuristic categories; FoodEx2 fallback used
+honey mustard dressing,"Seasoning, sauces and condiments | Sugar and similar, confectionery and water-based sweet desserts","Seasoning, sauces and condiments",Salad dressing,0.6829966306686401,Multiple heuristic categories; FoodEx2 fallback used
+honey mustard dressing fat free,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments","Salad dressing, low fat",0.3671684265136719,Multiple heuristic categories; FoodEx2 fallback used
+mushroom gravy,"Manual: Seasoning, sauces and condiments",Vegetables and vegetable products,Cultivated fungi and similar-,0.38577866554260254,Multiple heuristic categories; FoodEx2 fallback used
+marinara pasta sauce,"Manual: Seasoning, sauces and condiments",Grains and grain-based products,Dried egg pasta,0.33645373582839966,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pork gravy powder,"Manual: Seasoning, sauces and condiments",Composite dishes,Meat stew,0.3668026924133301,Multiple heuristic categories; FoodEx2 fallback used
+beef gravy,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments",Meat sauce,0.791213870048523,Multiple heuristic categories; FoodEx2 fallback used
+green goddess dressing,NA,"Legumes, nuts, oilseeds and spices",Peas (without pods) and similar-,0.20155246555805206,Low FoodEx2 relevance score; inspect manually
+salsa con queso,"Seasoning, sauces and condiments",Meat and meat products,Miscellaneous cooked sausages,0.7229300141334534,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+blue cheese dressing light,"Manual: Seasoning, sauces and condiments",Milk and dairy products,"Soft-ripened cheese veined with blue mould (blue bavarian, blue de graven type )",0.6530113816261292,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cheese sauce,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments",Cheese sauce,0.9650039076805115,Multiple heuristic categories; FoodEx2 fallback used
+tomato sauce with herbs cheese,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments",Tomato-containing cooked sauces,0.8806357979774475,Multiple heuristic categories; FoodEx2 fallback used
+malt syrup,"Sugar and similar, confectionery and water-based sweet desserts","Seasoning, sauces and condiments",Malt extract,0.5808419585227966,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+cranberry orange relish,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments",Fruit sauce,0.7722720503807068,Multiple heuristic categories; FoodEx2 fallback used
+roquefort cheese dressing,"Manual: Seasoning, sauces and condiments",Milk and dairy products,"Cheese, roquefort",0.9946129322052002,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+blue cheese dressing,"Manual: Seasoning, sauces and condiments",Milk and dairy products,Firm-ripened blue mould-veined cheese,0.5222986340522766,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+duck sauce,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments","Continental european brown cooked sauce, gravy",0.3723265826702118,Multiple heuristic categories; FoodEx2 fallback used
+au jus,"Seasoning, sauces and condiments",Grains and grain-based products,Dried durum pasta,0.3581862151622772,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tomato chili sauce,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments",Tomato ketchup and related sauces,0.9315905570983887,Multiple heuristic categories; FoodEx2 fallback used
+turkey gravy dry,"Manual: Seasoning, sauces and condiments",Meat and meat products,Turkey fresh meat,0.5860099196434021,Multiple heuristic categories; FoodEx2 fallback used
+plum sauce,"Manual: Seasoning, sauces and condiments","Seasoning, sauces and condiments",Sweet and sour sauce,0.8096181154251099,Multiple heuristic categories; FoodEx2 fallback used
+beef gravy instant,"Manual: Seasoning, sauces and condiments",Composite dishes,Meat stew,0.39513134956359863,Multiple heuristic categories; FoodEx2 fallback used
+sprouted soybean cooked,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Soyabeans sprouts,0.9298396706581116,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+soy flour low fat,NA,"Major isolated ingredients, additives, flavours, baking and processing aids",Soya proteins,0.49333202838897705,Low FoodEx2 relevance score; inspect manually
+azumaya tofu vitasoy,"Legumes, nuts, oilseeds and spices","Products for non-standard diets, food imitates and food supplements",Tofu,0.9640728235244751,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+bacon meatless,"Manual: Products for non-standard diets, food imitates and food supplements",Meat and meat products,Bacon,0.9904029369354248,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+meatless chicken fried,"Manual: Products for non-standard diets, food imitates and food supplements",Meat and meat products,Chicken fresh meat,0.8938395380973816,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+soy vermicelli,NA,"Products for non-standard diets, food imitates and food supplements",Textured soy protein,0.44640472531318665,Low FoodEx2 relevance score; inspect manually
+tempeh,"Legumes, nuts, oilseeds and spices","Products for non-standard diets, food imitates and food supplements",Textured soy protein,0.8165778517723083,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+meatless meatloaf,"Manual: Products for non-standard diets, food imitates and food supplements",Milk and dairy products,Dairy desserts spoonable,0.08371923863887787,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+soybean curd cheese,"Manual: Legumes, nuts, oilseeds and spices",Milk and dairy products,Cottage cheese,0.41656816005706787,Multiple heuristic categories; FoodEx2 fallback used
+meatless chicken,"Manual: Products for non-standard diets, food imitates and food supplements",Meat and meat products,Chicken fresh meat,0.6396231651306152,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+soybean lecithin oil,"Animal and vegetable fats and oils and primary derivatives thereof | Major isolated ingredients, additives, flavours, baking and processing aids | Legumes, nuts, oilseeds and spices",Animal and vegetable fats and oils and primary derivatives thereof,"Soya bean oil, refined",0.8984084129333496,Multiple heuristic categories; FoodEx2 fallback used
+tofu raw,"Legumes, nuts, oilseeds and spices","Products for non-standard diets, food imitates and food supplements",Tofu,0.9997487664222717,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+soy chips,"Manual: Legumes, nuts, oilseeds and spices",Composite dishes,Potato crisps from potato slices,0.742579460144043,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+chocolate soymilk nonfat,"Sugar and similar, confectionery and water-based sweet desserts","Products for non-standard diets, food imitates and food supplements",Soya drink,0.47477442026138306,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+meatless meatballs,NA,Grains and grain-based products,Muesli plain,0.13203230500221252,Low FoodEx2 relevance score; inspect manually
+jute cooked,Manual: Vegetables and vegetable products,Meat and meat products,Cooked salami,0.8222652673721313,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sour pickles,"Seasoning, sauces and condiments",Meat and meat products,Head cheese,0.3042972683906555,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tomatillos,Vegetables and vegetable products,Grains and grain-based products,Cakes,0.4484321177005768,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+taro shoots raw,Manual: Vegetables and vegetable products,"Starchy roots or tubers and products thereof, sugar plants",Taros,0.9983820915222168,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+peas onions cooked,Manual: Vegetables and vegetable products,"Legumes, nuts, oilseeds and spices",Canned or jarred peas,0.30947166681289673,Multiple heuristic categories; FoodEx2 fallback used
+taro shoots cooked,Manual: Vegetables and vegetable products,"Starchy roots or tubers and products thereof, sugar plants",Taros,0.984488844871521,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+navy bean sprouts raw,Manual: Vegetables and vegetable products,"Legumes, nuts, oilseeds and spices",Navy beans (dry seeds),0.7250969409942627,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+sweet pickles,"Seasoning, sauces and condiments",Vegetables and vegetable products,Canned/jarred vegetables,0.687798023223877,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+oriental radish cooked,Vegetables and vegetable products,Composite dishes,"Pasta based dishes, cooked",0.3452768623828888,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+salsify cooked,"Starchy roots or tubers and products thereof, sugar plants",Vegetables and vegetable products,Scorzonera,0.9659557342529297,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+burdock root raw,"Starchy roots or tubers and products thereof, sugar plants",Vegetables and vegetable products,"Burdock, greater or edible",0.9614514112472534,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+arrowhead,"Starchy roots or tubers and products thereof, sugar plants",Grains and grain-based products,Bread and rolls with special ingredients added,0.7145697474479675,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+japanese cabbage,Vegetables and vegetable products,Grains and grain-based products,Profiterole,0.24184709787368774,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+mung bean sprouts cooked,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Mung bean sprouts,0.9989750385284424,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+scallop squash cooked,Fish and seafood | Vegetables and vegetable products,Fish and seafood,"Scallop, great",0.7688239812850952,Multiple heuristic categories; FoodEx2 fallback used
+yam bean jicama,"Starchy roots or tubers and products thereof, sugar plants | Legumes, nuts, oilseeds and spices",Grains and grain-based products,Maize grain,0.5940415263175964,Multiple heuristic categories; FoodEx2 fallback used
+tahitian taro raw,"Starchy roots or tubers and products thereof, sugar plants","Sugar and similar, confectionery and water-based sweet desserts",Toffee,0.4201655089855194,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+agar,"Major isolated ingredients, additives, flavours, baking and processing aids",Meat and meat products,Processed whole meat products,0.43216022849082947,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+yautia tannier,NA,Vegetables and vegetable products,Celeries,0.4655180871486664,Low FoodEx2 relevance score; inspect manually
+mustard spinach cooked,Manual: Vegetables and vegetable products,Vegetables and vegetable products,Spinaches,0.34614700078964233,Multiple heuristic categories; FoodEx2 fallback used
+drumstick pods raw,Vegetables and vegetable products,Composite dishes,"Sandwiches, pizza and other stuffed bread-like cereal products",0.22363950312137604,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+baby zucchini,Vegetables and vegetable products,Food products for young population,Ready-to-eat vegetable-based meal for children,0.9885203242301941,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+amaranth leaves,Grains and grain-based products,Vegetables and vegetable products,Amaranth leaves,0.8563911318778992,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+spaghetti squash raw,Manual: Vegetables and vegetable products,Grains and grain-based products,Pasta wholemeal,0.45153674483299255,Multiple heuristic categories; FoodEx2 fallback used
+drumstick pods cooked,Vegetables and vegetable products,Meat and meat products,Pig fresh meat,0.08895976841449738,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+lentil sprouts,"Legumes, nuts, oilseeds and spices",Vegetables and vegetable products,Lentil sprouts,0.9910041093826294,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+taro leaves raw,Manual: Vegetables and vegetable products,"Starchy roots or tubers and products thereof, sugar plants",Taros,0.9942255616188049,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+roselle,NA,Grains and grain-based products,Pastry based on laminated dough,0.354871928691864,Low FoodEx2 relevance score; inspect manually
+scallop squash raw,Fish and seafood | Vegetables and vegetable products,Fish and seafood,"Scallops, pectens",0.5912612676620483,Multiple heuristic categories; FoodEx2 fallback used
+burdock root cooked,"Starchy roots or tubers and products thereof, sugar plants",Vegetables and vegetable products,"Burdock, greater or edible",0.9246407151222229,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+peas carrots cooked,Manual: Vegetables and vegetable products,Composite dishes,"Mixed vegetables, boiled",0.7336030602455139,Multiple heuristic categories; FoodEx2 fallback used
+chowchow pickles,"Seasoning, sauces and condiments",Meat and meat products,Chorizo and similar,0.263887882232666,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+mustard spinach raw,Manual: Vegetables and vegetable products,"Legumes, nuts, oilseeds and spices",Mustard seeds,0.44818487763404846,Multiple heuristic categories; FoodEx2 fallback used
+white icicle radish,Vegetables and vegetable products,Grains and grain-based products,"Wheat bread and rolls, white (refined flour)",0.31132280826568604,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+spaghetti squash cooked,Manual: Vegetables and vegetable products,Composite dishes,"Pasta, plain (not stuffed), cooked",0.557711124420166,Multiple heuristic categories; FoodEx2 fallback used
+lambs quarters cooked,Manual: Vegetables and vegetable products,Meat and meat products,Lamb fresh meat,0.8820452094078064,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+prairie turnips boiled,"Manual: Starchy roots or tubers and products thereof, sugar plants",Composite dishes,Legumes based dishes,0.6143607497215271,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+dill pickled cucumber,"Legumes, nuts, oilseeds and spices | Vegetables and vegetable products",Vegetables and vegetable products,Pickled / marinated vegetables,0.7684997320175171,Multiple heuristic categories; FoodEx2 fallback used
+banana pepper,Fruit and fruit products,"Seasoning, sauces and condiments",Vegetables-based cooked sauce,0.1593301147222519,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+swamp cabbage,Vegetables and vegetable products,Grains and grain-based products,Choux pastry,0.09771469235420227,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+taro leaves cooked,Manual: Vegetables and vegetable products,"Starchy roots or tubers and products thereof, sugar plants",Taros,0.9979273080825806,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tahitian taro cooked,"Starchy roots or tubers and products thereof, sugar plants",Grains and grain-based products,Groats,0.14981688559055328,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+peas onions canned,Manual: Vegetables and vegetable products,"Legumes, nuts, oilseeds and spices",Canned or jarred peas,0.4962795376777649,Multiple heuristic categories; FoodEx2 fallback used
+hominy canned,Manual: Grains and grain-based products,Fruit and fruit products,Canned or jarred fruit,0.6572169661521912,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+capers canned,"Seasoning, sauces and condiments","Legumes, nuts, oilseeds and spices",Capers buds,0.6341264247894287,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tomatoes in tomato juice canned,Manual: Vegetables and vegetable products,Fruit and vegetable juices and nectars (including concentrates),"Juice, tomato",0.9335070252418518,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+corn canned,Grains and grain-based products,Vegetables and vegetable products,Sweet corn canned,0.9778048396110535,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+pimento canned,Manual: Vegetables and vegetable products,Water and water-based beverages,"Soft drink, flavoured, no fruit",0.2212194949388504,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+tomato paste canned,"Manual: Seasoning, sauces and condiments",Vegetables and vegetable products,Tomato paste,0.9092267751693726,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+bacon ranch salad mcdonalds,Meat and meat products,Composite dishes,Prepared meat salad,0.5468827486038208,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+caesar salad with grilled chicken mcdonalds,Meat and meat products,Composite dishes,Ceasar salad,0.6647859215736389,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vegetable salad with chicken,Meat and meat products | Vegetables and vegetable products,Composite dishes,Mixed vegetable salad,0.767037570476532,Multiple heuristic categories; FoodEx2 fallback used
+potato salad with egg,Composite dishes,Vegetables and vegetable products,Onions,0.8798121213912964,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+caesar salad with crispy chicken mcdonalds,Meat and meat products,Eggs and egg products,Hen eggs,0.34401804208755493,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+grape apple salad with walnuts,"Legumes, nuts, oilseeds and spices | Fruit and fruit products",Fruit and fruit products,Apples,0.7349828481674194,Multiple heuristic categories; FoodEx2 fallback used
+celtuce,Vegetables and vegetable products,"Seasoning, sauces and condiments",Mushrooms cooked sauce,0.9303160905838013,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+vegetable salad with shrimp,Fish and seafood | Vegetables and vegetable products,Composite dishes,Mixed vegetable salad,0.9910222291946411,Multiple heuristic categories; FoodEx2 fallback used
+cloud ear fungus dried,Manual: Vegetables and vegetable products,"Sugar and similar, confectionery and water-based sweet desserts",Marzipan,0.16963930428028107,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+truffles,Manual: Vegetables and vegetable products,"Sugar and similar, confectionery and water-based sweet desserts",Pralines,0.49432486295700073,FoodEx2 highest-accuracy candidate disagrees with manual/heuristic
+oyster mushroom,Fish and seafood | Vegetables and vegetable products,Vegetables and vegetable products,Pleurotus,0.8306295871734619,Multiple heuristic categories; FoodEx2 fallback used
